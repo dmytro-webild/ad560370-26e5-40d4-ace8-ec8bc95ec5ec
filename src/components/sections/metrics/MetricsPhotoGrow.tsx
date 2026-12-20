@@ -78,8 +78,8 @@ const MetricCell = ({ item, index, count, hold, live }: { item: Metric; index: n
 const MetricsPhotoGrow = ({
   tag = "05 / METRICS",
   title = "From Call to Launch in 7 Days",
-  imageSrc = "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/b6fb85b4-f352-4207-b3bd-c1b61fba24a1.webp?_wi=1",
-  imageAlt = "The Launch demo website on a laptop in a modern coffee shop",
+  imageSrc = "https://img.b2bpic.net/free-photo/male-general-manager-looking-mockup-screen-solving-tasks_482257-119557.jpg",
+  imageAlt = "Male general manager looking at mockup screen and solving tasks",
   items = defaults,
   ariaLabel,
   className,

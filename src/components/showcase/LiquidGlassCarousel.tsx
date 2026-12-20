@@ -27,34 +27,34 @@ export interface LiquidGlassCarouselProps {
 
 const defaultItems: LiquidGlassItem[] = [
   {
-    image: "https://img.b2bpic.net/free-photo/sales-consultant-using-e-commerce-statistics-computer-monitor-develop-financial-growth-business-development-manager-working-with-data-analysis-diagrams-research-tripod-shot_482257-40942.jpg",
+    image: "https://img.b2bpic.net/free-photo/business-graphs-figures-laptop-left-open-desk-empty-office_482257-84546.jpg",
     title: "Executive Dashboard",
     subtitle: "Real-Time Operations & Web Management",
-    alt: "Sales consultant using e commerce statistics on computer monitor to develop financial growth and business development. M"
+    alt: "Business graphs and figures on laptop left open on desk in empty office"
   },
   {
-    image: "https://img.b2bpic.net/free-photo/representation-user-experience-interface-design_23-2150169856.jpg",
+    image: "https://img.b2bpic.net/free-photo/top-view-nutritional-counter-app-composition_23-2149880600.jpg",
     title: "Mobile App Suite",
     subtitle: "High-Performance iOS & Android Apps",
-    alt: "Representation of user experience and interface design"
+    alt: "Top view nutritional counter app composition"
   },
   {
-    image: "https://img.b2bpic.net/free-photo/african-american-videographer-works-editing-film-footage-home_482257-120281.jpg",
+    image: "https://img.b2bpic.net/free-photo/woman-listens-video-her-laptop_482257-76564.jpg",
     title: "Cinematic Commercial Ads",
     subtitle: "Social & Digital High-Converting Clips",
-    alt: "African american videographer works on editing film footage at home"
+    alt: "Woman listens to a video on her laptop"
   },
   {
-    image: "https://img.b2bpic.net/free-photo/laptop-smartphones-arrangement_23-2149554987.jpg",
+    image: "https://img.b2bpic.net/free-photo/still-life-fashion-designer-s-office_23-2151272900.jpg",
     title: "Launch & Pro Templates",
     subtitle: "Modern Tailored Web Solutions",
-    alt: "Laptop and smartphones arrangement"
+    alt: "Still life of fashion designers office"
   },
   {
-    image: "https://img.b2bpic.net/free-photo/junior-developer-sitting-down-desk-showing-laptop-with-source-code-senior-dev-asking-opinion-programer-writing-algorithm-interrupted-by-colleague-wanting-help-with-fixing-errors_482257-41823.jpg",
+    image: "https://img.b2bpic.net/free-photo/tech-engineer-observing-multiple-system-security-breaches-caused-by-overloaded-storage-servers-software-developers-detecting-cloud-leak-solve-it-with-improved-application-coding_482257-41734.jpg",
     title: "Digital Business Infrastructure",
     subtitle: "100% Human Reviewed & Tested Deliverables",
-    alt: "Junior developer sitting down on desk showing laptop with source code to senior dev asking for opinion. Programer writin"
+    alt: "Tech engineer observing multiple system security breaches caused by overloaded storage servers. Software developers dete"
   }
 ];
 

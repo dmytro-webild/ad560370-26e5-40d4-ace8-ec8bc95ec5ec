@@ -7,6 +7,8 @@ import FaqHairlineIndex from "@/components/sections/faq/FaqHairlineIndex";
 import ContactUnderlineForm from "@/components/sections/contact/ContactUnderlineForm";
 import ModelStage from "@/components/kit/ModelStage";
 import LoaderWordmarkHandoff from "@/components/loaders/LoaderWordmarkHandoff";
+import LaptopScroll from "@/components/showcase/LaptopScroll";
+import LiquidGlassCarousel from "@/components/showcase/LiquidGlassCarousel";
 
 export default function HomePage() {
   return (
@@ -82,17 +84,25 @@ export default function HomePage() {
         />
       </div>
 
+      {/* Component 1: Laptop Scroll */}
+      <div id="laptop" data-webild-section="LaptopScroll" data-webild-section-id="LaptopScroll-1" data-section="laptop" className="relative z-[45]">
+        <LaptopScroll
+          tag="01 / Interactive 3D Showcase"
+          title="See your website on screen before launch."
+          imageSrc="https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/791a8898-d906-4808-8a0f-f34a3d86b112.webp"
+          imageAlt="Casey Consolidated Media website running on a laptop"
+        />
+      </div>
+
       <div id="pricing" data-webild-section="PricingScopeColumns" data-webild-section-id="PricingScopeColumns-1" data-section="pricing" className="relative z-[45]">
         <PricingScopeColumns
-          tag="Pricing"
-          title="Three Website Levels, One Flat Price"
-          description="Select the level that fits your business needs."
+          tag="Packages"
+          title="Three Website Packages"
+          description="Select the level that fits your business needs. Preview live interactive demo sites for each package below."
           items={[
             {
               title: "Launch",
-              description: "Launch Website",
-              price: "$1,500",
-              period: "one time",
+              description: "Launch Website Package — Live Interactive Template Demo",
               specs: [
                 {
                   label: "Design",
@@ -111,6 +121,7 @@ export default function HomePage() {
                   value: "100% human reviewed"
                 }
               ],
+              demoHref: "/demo/launch",
               button: {
                 text: "Select Launch",
                 href: "#contact"
@@ -118,9 +129,7 @@ export default function HomePage() {
             },
             {
               title: "Pro",
-              description: "Pro Website",
-              price: "$2,500",
-              period: "one time",
+              description: "Pro Website Package — Live Interactive Template Demo",
               specs: [
                 {
                   label: "Design",
@@ -139,6 +148,7 @@ export default function HomePage() {
                   value: "Advanced features"
                 }
               ],
+              demoHref: "/demo/pro",
               button: {
                 text: "Select Pro",
                 href: "#contact"
@@ -146,9 +156,7 @@ export default function HomePage() {
             },
             {
               title: "Max",
-              description: "Max Website",
-              price: "$3,500",
-              period: "one time",
+              description: "Max Website Package — Live Interactive Template Demo",
               specs: [
                 {
                   label: "Design",
@@ -167,6 +175,7 @@ export default function HomePage() {
                   value: "Extended support"
                 }
               ],
+              demoHref: "/demo/max",
               button: {
                 text: "Select Max",
                 href: "#contact"
@@ -210,6 +219,14 @@ export default function HomePage() {
               imageAlt: "The Pro demo website on a laptop in an office at dusk"
             }
           ]}
+        />
+      </div>
+
+      {/* Component 2: Liquid Glass Carousel */}
+      <div id="glass-lens" data-webild-section="LiquidGlassCarousel" data-webild-section-id="LiquidGlassCarousel-1" data-section="carousel" className="relative z-[45]">
+        <LiquidGlassCarousel
+          tag="04 / Refraction Showcase"
+          heading="Visual Glass Lens Media"
         />
       </div>
 

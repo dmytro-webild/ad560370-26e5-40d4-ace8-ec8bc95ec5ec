@@ -11,9 +11,10 @@ type Spec = { label: string; value: string };
 type Plan = {
   title: string;
   description?: string;
-  price: string;
+  price?: string;
   period?: string;
   specs?: Spec[];
+  demoHref?: string;
   button?: { text: string; href: string };
 };
 
@@ -27,15 +28,13 @@ type PricingScopeColumnsProps = {
 };
 
 const PricingScopeColumns = ({
-  tag = "09 / Pricing",
-  title = "Clear scope. Fixed price.",
+  tag = "09 / Packages",
+  title = "Clear scope. Fixed deliverables.",
   description = "Choose a starting point. We shape the brief, define the deliverables and build something worth noticing.",
   items = [
     {
       title: "Launch",
       description: "A sharp first impression for a new venture.",
-      price: "$4,000",
-      period: "USD / Project",
       specs: [
         { label: "Scope", value: "Up to 3 key pages" },
         { label: "Timeline", value: "2 to 3 weeks" },
@@ -123,7 +122,7 @@ const PricingScopeColumns = ({
               >
                 <h3 className="text-balance text-[length:var(--text-h3)] leading-[1.1] [overflow-wrap:anywhere]">{item.title}</h3>
                 {item.description && <p className="mt-[1rem] text-[length:var(--text-body)] leading-[1.5] text-muted-foreground">{item.description}</p>}
-                <p className="mt-[clamp(2rem,3vw,3rem)] whitespace-nowrap text-[length:min(var(--text-h2),17cqi)] leading-[1] tracking-[var(--heading-tracking)]">{item.price}</p>
+                {item.price && <p className="mt-[clamp(2rem,3vw,3rem)] whitespace-nowrap text-[length:min(var(--text-h2),17cqi)] leading-[1] tracking-[var(--heading-tracking)]">{item.price}</p>}
                 {item.period && <p className="mt-[0.75rem] whitespace-nowrap font-[family-name:var(--font-label)] text-[length:var(--text-label)] uppercase leading-[1.5] text-muted-foreground">{item.period}</p>}
                 {item.specs && item.specs.length > 0 && (
                   <ul className="mt-[clamp(1.75rem,2.5vw,2.5rem)] flex flex-col gap-[1.5rem] border-t border-border pt-[1.5rem]">
@@ -135,16 +134,24 @@ const PricingScopeColumns = ({
                     ))}
                   </ul>
                 )}
-                {item.button && (
-                  <div className="mt-auto pt-[clamp(2rem,3vw,2.5rem)]">
-                    <a href={item.button.href} className="btn-secondary w-full justify-between !px-[1.25rem] !py-[1rem]">
-                      <p className="btn-label">{item.button.text}</p>
+                <div className="mt-auto pt-[clamp(2rem,3vw,2.5rem)] flex flex-col gap-2">
+                  {item.demoHref && (
+                    <a href={item.demoHref} className="btn-primary w-full justify-between !px-[1.25rem] !py-[0.875rem]">
+                      <span className="btn-label">View Demo Site</span>
                       <svg aria-hidden="true" viewBox="0 0 12 12" className="size-[0.75rem]" fill="none" stroke="currentColor" strokeWidth="1.3">
                         <path d="M2.5 9.5l7-7M4 2.5h5.5V8" />
                       </svg>
                     </a>
-                  </div>
-                )}
+                  )}
+                  {item.button && (
+                    <a href={item.button.href} className="btn-secondary w-full justify-between !px-[1.25rem] !py-[0.875rem]">
+                      <span className="btn-label">{item.button.text}</span>
+                      <svg aria-hidden="true" viewBox="0 0 12 12" className="size-[0.75rem]" fill="none" stroke="currentColor" strokeWidth="1.3">
+                        <path d="M2.5 9.5l7-7M4 2.5h5.5V8" />
+                      </svg>
+                    </a>
+                  )}
+                </div>
               </motion.div>
             </motion.li>
           ))}

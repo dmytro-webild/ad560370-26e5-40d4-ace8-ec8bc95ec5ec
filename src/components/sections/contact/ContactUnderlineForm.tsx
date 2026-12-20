@@ -181,6 +181,48 @@ const ContactUnderlineForm = ({
                 +1 (720) 772-7517
               </span>
             </a>
+
+            <div className="flex flex-col gap-2 pt-2 border-t border-border/40">
+              <span className="font-mono text-xs uppercase text-accent font-semibold">Business Profile & Socials</span>
+              <div className="grid grid-cols-2 gap-2">
+                <a
+                  href="https://maps.google.com/?q=Casey+Consolidated+Media"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-2 rounded-lg border border-border/60 bg-card/40 p-2.5 text-xs text-foreground hover:border-accent hover:bg-card transition-all"
+                >
+                  <span className="text-accent font-mono">📍</span>
+                  <span className="truncate">Google Maps</span>
+                </a>
+                <a
+                  href="https://linkedin.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-2 rounded-lg border border-border/60 bg-card/40 p-2.5 text-xs text-foreground hover:border-accent hover:bg-card transition-all"
+                >
+                  <span className="text-accent font-mono">💼</span>
+                  <span className="truncate">LinkedIn</span>
+                </a>
+                <a
+                  href="https://x.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-2 rounded-lg border border-border/60 bg-card/40 p-2.5 text-xs text-foreground hover:border-accent hover:bg-card transition-all"
+                >
+                  <span className="text-accent font-mono">🐦</span>
+                  <span className="truncate">Twitter / X</span>
+                </a>
+                <a
+                  href="https://instagram.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-2 rounded-lg border border-border/60 bg-card/40 p-2.5 text-xs text-foreground hover:border-accent hover:bg-card transition-all"
+                >
+                  <span className="text-accent font-mono">📸</span>
+                  <span className="truncate">Instagram</span>
+                </a>
+              </div>
+            </div>
           </div>
         </div>
       </div>

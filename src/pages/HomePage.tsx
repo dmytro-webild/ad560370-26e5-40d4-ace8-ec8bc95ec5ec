@@ -1,5 +1,6 @@
 import HeroShapeSplit from "@/components/sections/hero/HeroShapeSplit";
 import ServicesGhostList from "@/components/sections/features/ServicesGhostList";
+import AboutFounderSection from "@/components/sections/about/AboutFounderSection";
 import PricingScopeColumns from "@/components/sections/pricing/PricingScopeColumns";
 import DemoPreviewSection from "@/components/sections/demo/DemoPreviewSection";
 import GalleryWordPanels from "@/components/sections/gallery/GalleryWordPanels";
@@ -64,6 +65,11 @@ export default function HomePage() {
         />
       </div>
 
+      {/* Section: Everything About Zach Casey & Founder Profile */}
+      <div id="about" data-webild-section="AboutFounderSection" data-webild-section-id="AboutFounderSection-1" data-section="about" className="relative z-[45]">
+        <AboutFounderSection />
+      </div>
+
       {/* Component 1: Laptop Scroll */}
       <div id="laptop" data-webild-section="LaptopScroll" data-webild-section-id="LaptopScroll-1" data-section="laptop" className="relative z-[45]">
         <LaptopScroll
@@ -87,57 +93,43 @@ export default function HomePage() {
           items={[
             {
               title: "Launch",
-              description: "Launch Website Package — Live Interactive Template Demo",
+              description: "Launch Package — Clean fast website, mobile app platform, and video ad setup delivered in 7 days.",
               price: "$1999",
+              period: "1-Time Payment (or 24mo flex)",
               specs: [
-                {
-                  label: "Design",
-                  value: "Modern design"
-                },
-                {
-                  label: "Performance",
-                  value: "Fast performance"
-                },
-                {
-                  label: "Optimization",
-                  value: "Mobile optimized"
-                },
-                {
-                  label: "Review",
-                  value: "100% human reviewed"
-                }
+                { label: "Web Platform", value: "Custom Fast Website" },
+                { label: "Mobile Apps", value: "Responsive Web & Mobile" },
+                { label: "Video Ads", value: "Promotional Ad Included" },
+                { label: "1-Time Option", value: "$1,999 Pay Once" },
+                { label: "Turnaround", value: "7 Days Guaranteed" },
+                { label: "Guarantee", value: "100% Money Back If Late" },
+                { label: "Code Review", value: "100% Human Reviewed" },
+                { label: "Consultation", value: "Call with Zach Included" }
               ],
               demoHref: "/demo/launch",
               button: {
-                text: "Select Launch",
+                text: "Book Launch Consultation",
                 href: "#contact"
               }
             },
             {
               title: "Pro",
-              description: "Pro Website Package — Live Interactive Template Demo",
+              description: "Pro Package — Custom UI/3D elements, native iOS & Android apps, and monthly video ad campaigns.",
               price: "$3499",
+              period: "1-Time Payment (or 24mo flex)",
               specs: [
-                {
-                  label: "Design",
-                  value: "Custom UI elements"
-                },
-                {
-                  label: "Performance",
-                  value: "SEO focused"
-                },
-                {
-                  label: "Optimization",
-                  value: "Priority testing"
-                },
-                {
-                  label: "Review",
-                  value: "Advanced features"
-                }
+                { label: "Web Platform", value: "Custom 3D & Motion Site" },
+                { label: "Mobile Apps", value: "Native iOS & Android Apps" },
+                { label: "Video Ads", value: "Monthly Video Ad Suite" },
+                { label: "1-Time Option", value: "$3,499 Pay Once" },
+                { label: "Turnaround", value: "7 Days Guaranteed" },
+                { label: "Guarantee", value: "100% Money Back If Late" },
+                { label: "Code Review", value: "100% Human Reviewed" },
+                { label: "Consultation", value: "Strategy Session Included" }
               ],
               demoHref: "/demo/pro",
               button: {
-                text: "Select Pro",
+                text: "Book Pro Consultation",
                 href: "#contact"
               }
             }

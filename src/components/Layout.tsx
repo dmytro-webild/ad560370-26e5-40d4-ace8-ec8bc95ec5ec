@@ -14,6 +14,10 @@ export default function Layout() {
               href: "#services"
             },
             {
+              name: "About Founder",
+              href: "#about"
+            },
+            {
               name: "Demo Previews",
               href: "#demo-previews"
             },
@@ -50,6 +54,10 @@ export default function Layout() {
             {
               text: "Services",
               href: "#services"
+            },
+            {
+              text: "About Founder",
+              href: "#about"
             },
             {
               text: "Demo Previews",

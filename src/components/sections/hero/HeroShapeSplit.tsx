@@ -40,7 +40,7 @@ const HERO_MARQUEE_ITEMS = [
     title: "Video Ads",
     imageSrc: "https://img.b2bpic.net/free-photo/african-american-filmmaker-man-works-professional-video-shoot_482257-116618.jpg",
     alt: "African american filmmaker man works on a professional video shoot",
-    href: "#gallery"
+    href: "#pricing"
   },
   {
     title: "Launch Tier ($1,999)",

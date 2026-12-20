@@ -26,7 +26,7 @@ const CLIENT_DEMOS: DemoClientNiche[] = [
     tagline: "High-converting single origin cafe experience with online ordering.",
     recommendedPackage: "Launch ($1999)",
     demoHref: "/demo/launch",
-    imageSrc: "photo://online ordering web menu interface for cafe on mobile and desktop",
+    imageSrc: "https://img.b2bpic.net/free-photo/traditional-spanish-food-world-tourism-day_23-2149114036.jpg",
     features: [
       { name: "Fast 7-Day Launch", tag: "Speed", description: "Complete brand layout ready in days." },
       { name: "Mobile Menu & Orders", tag: "UX", description: "Instant tap-to-order interface." },
@@ -40,7 +40,7 @@ const CLIENT_DEMOS: DemoClientNiche[] = [
     tagline: "Immersive 3D laptop screen zoom & weight-shifting typography for tech leaders.",
     recommendedPackage: "Pro ($3499)",
     demoHref: "/demo/pro",
-    imageSrc: "photo://3D interactive laptop screen zoom showcase on client SaaS website",
+    imageSrc: "https://img.b2bpic.net/free-photo/businessman-working-freelance-with-greenscreen-laptop-company-office-looking-pc-display-with-blank-chroma-key-template-isolated-copyspace-mockup-background_482257-46253.jpg",
     features: [
       { name: "3D Laptop Screen Zoom", tag: "Interactive 3D", description: "Seamless camera zoom straight into live web app." },
       { name: "Kinetic Font Weight Shifts", tag: "Typography", description: "Headline letters shift dynamically on scroll." },
@@ -54,7 +54,7 @@ const CLIENT_DEMOS: DemoClientNiche[] = [
     tagline: "Before & after interactive image comparison and visual glass lens showcase.",
     recommendedPackage: "Pro ($3499)",
     demoHref: "/demo/pro",
-    imageSrc: "photo://interactive before after split comparison slider website component",
+    imageSrc: "https://img.b2bpic.net/free-photo/flat-lay-black-arrows-blue-background-with-copy-space_23-2148459908.jpg",
     features: [
       { name: "Before & After Slider", tag: "Gallery", description: "Drag handle comparison for renovation work." },
       { name: "Tilted Photo Marquee", tag: "Motion", description: "Dual-row continuous visual strip." },
@@ -68,7 +68,7 @@ const CLIENT_DEMOS: DemoClientNiche[] = [
     tagline: "Full custom client dashboard, video ad campaigns & mobile app integration.",
     recommendedPackage: "Pro ($3499)",
     demoHref: "/demo/pro",
-    imageSrc: "photo://custom client portal dashboard with video ad player and mobile app",
+    imageSrc: "https://img.b2bpic.net/free-photo/male-worker-holding-smartphone-with-horizontal-green-screen-business-office-young-adult-working-with-blank-chroma-key-isolated-template-with-mockup-background-mobile-phone-display_482257-40952.jpg",
     features: [
       { name: "Monthly AI Video Ads", tag: "Commercials", description: "Fresh monthly promo ad suite." },
       { name: "Owner Control Suite", tag: "Software", description: "Custom admin dashboard built-in." },

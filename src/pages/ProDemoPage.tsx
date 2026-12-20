@@ -17,7 +17,7 @@ export default function ProDemoPage() {
         <HeroShapeSplit
           tag="Pro Level / Demo Site"
           title="Custom UI Elements & SEO-Focused Performance"
-          description="Designed for growth-focused Denver businesses. Features custom motion components, advanced gallery showcases, and priority testing."
+          description="Designed for growth-focused businesses. Features custom motion components, advanced gallery showcases, and priority testing."
           primaryButton={{
             text: "Choose Pro Plan",
             href: "/#contact"

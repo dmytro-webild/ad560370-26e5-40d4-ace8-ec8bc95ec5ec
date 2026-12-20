@@ -18,7 +18,7 @@ export default function MaxDemoPage() {
         <HeroShapeSplit
           tag="Max Level / Enterprise Demo Site"
           title="Full Scale Custom Build & Business Suite"
-          description="The complete digital flagship package for Denver leaders. Includes custom owner dashboard, monthly AI video ads, mobile app suites, and ongoing support."
+          description="The complete digital flagship package for market leaders. Includes custom owner dashboard, monthly AI video ads, mobile app suites, and ongoing support."
           primaryButton={{
             text: "Choose Max Plan",
             href: "/#contact"
@@ -94,7 +94,7 @@ export default function MaxDemoPage() {
       <div id="metrics" className="py-[var(--section-space)]">
         <MetricsPhotoGrow
           tag="Enterprise Impact Metrics"
-          title="Built for Scaling Denver Enterprises"
+          title="Built for Scaling Enterprises"
           imageSrc="https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/b6fb85b4-f352-4207-b3bd-c1b61fba24a1.webp"
           imageAlt="Max package metrics dashboard"
           items={[

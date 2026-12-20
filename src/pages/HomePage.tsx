@@ -9,12 +9,13 @@ import ModelStage from "@/components/kit/ModelStage";
 import LoaderWordmarkHandoff from "@/components/loaders/LoaderWordmarkHandoff";
 import LaptopScroll from "@/components/showcase/LaptopScroll";
 import LiquidGlassCarousel from "@/components/showcase/LiquidGlassCarousel";
+import CLogoModel from "@/components/models/CLogoModel";
 
 export default function HomePage() {
   return (
     <>
       <ModelStage
-        shape="arcs"
+        model={<CLogoModel />}
         fixed={{
           sm: {
             y: 0.8,
@@ -34,14 +35,14 @@ export default function HomePage() {
       />
 
       <LoaderWordmarkHandoff
-        brand="Casey Consolidated LLC"
+        brand="Casey Consolidated Media"
       />
 
       <div id="hero" data-webild-section="HeroShapeSplit" data-webild-section-id="HeroShapeSplit-1" data-section="hero" className="relative z-[45]">
         <HeroShapeSplit
-          tag="00 / Denver"
-          title="Websites, Apps and Video Ads in Denver"
-          description="See your site before you pay. We build clean, fast websites for small Denver businesses."
+          tag="00 / Media & Web"
+          title="Casey Consolidated Media"
+          description="See your site before you pay. We build clean, fast websites, mobile apps, and video ads for ambitious businesses."
           primaryButton={{
             text: "See Free Mockup",
             href: "#pricing"
@@ -65,7 +66,7 @@ export default function HomePage() {
             },
             {
               title: "Mobile Apps",
-              description: "Apps for iPhone and Android for businesses in Denver."
+              description: "Apps for iPhone and Android for modern growing businesses."
             },
             {
               title: "Video Ads",
@@ -80,7 +81,7 @@ export default function HomePage() {
               }
             }
           ]}
-          description="Clean, fast websites, apps, and video ads for Denver businesses."
+          description="Clean, fast websites, apps, and video ads for growing businesses."
         />
       </div>
 
@@ -193,9 +194,9 @@ export default function HomePage() {
             {
               title: "Dashboard",
               category: "Web Application",
-              description: "Custom owner dashboard view built for real-time operation tracking and Denver business management.",
+              description: "Custom owner dashboard view built for real-time operation tracking and business management.",
               imageSrc: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/791a8898-d906-4808-8a0f-f34a3d86b112.webp?_wi=2",
-              imageAlt: "The Casey Consolidated website on a laptop in a meeting room above Denver"
+              imageAlt: "The Casey Consolidated Media website on a laptop in a meeting room"
             },
             {
               title: "Mobile",
@@ -209,7 +210,7 @@ export default function HomePage() {
               category: "AI Development",
               description: "AI-assisted backend architecture optimized for rapid loading and scalable small business web solutions.",
               imageSrc: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/4458b096-7c9c-4f73-a518-7340fb2fff39.webp",
-              imageAlt: "A Denver main street of brick shops at golden hour"
+              imageAlt: "A main street of brick shops at golden hour"
             },
             {
               title: "Video",
@@ -235,7 +236,7 @@ export default function HomePage() {
           tag="05 / METRICS"
           title="From Call to Launch in 7 Days"
           imageSrc="https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/b6fb85b4-f352-4207-b3bd-c1b61fba24a1.webp"
-          imageAlt="The Launch demo website on a laptop in a Denver coffee shop"
+          imageAlt="The Launch demo website on a laptop in a modern coffee shop"
           items={[
             {
               value: 7,
@@ -283,7 +284,7 @@ export default function HomePage() {
               description: "Yes, see a free mockup before you pay."
             },
             {
-              title: "Who operates Casey Consolidated?",
+              title: "Who operates Casey Consolidated Media?",
               description: "Casey Consolidated Media is a trade name of CaseyConsolidated LLC, run by founder and CEO Zach Casey. Plenty of good local businesses are held back by their websites."
             }
           ]}

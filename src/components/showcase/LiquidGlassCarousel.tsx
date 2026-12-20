@@ -52,9 +52,9 @@ const defaultItems: LiquidGlassItem[] = [
   },
   {
     image: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/4458b096-7c9c-4f73-a518-7340fb2fff39.webp",
-    title: "Denver Business Solutions",
+    title: "Digital Business Solutions",
     subtitle: "100% Human Reviewed Deliverables",
-    alt: "Denver business preview"
+    alt: "Digital business preview"
   }
 ];
 

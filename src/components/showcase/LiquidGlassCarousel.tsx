@@ -27,34 +27,34 @@ export interface LiquidGlassCarouselProps {
 
 const defaultItems: LiquidGlassItem[] = [
   {
-    image: "photo://executive client analytics dashboard view on desktop monitor",
+    image: "https://img.b2bpic.net/free-photo/business-graphs-figures-laptop-left-open-desk-empty-office_482257-84546.jpg",
     title: "Executive Dashboard",
     subtitle: "Real-Time Operations & Web Management",
-    alt: "Executive client analytics dashboard view on desktop monitor"
+    alt: "Business graphs and figures on laptop left open on desk in empty office"
   },
   {
-    image: "photo://iOS and Android mobile app interface design showcase",
+    image: "https://img.b2bpic.net/free-photo/top-view-nutritional-counter-app-composition_23-2149880600.jpg",
     title: "Mobile App Suite",
     subtitle: "High-Performance iOS & Android Apps",
-    alt: "iOS and Android mobile app interface design showcase"
+    alt: "Top view nutritional counter app composition"
   },
   {
-    image: "photo://videographer editing cinematic commercial ad project timeline",
+    image: "https://img.b2bpic.net/free-photo/woman-listens-video-her-laptop_482257-76564.jpg",
     title: "Cinematic Commercial Ads",
     subtitle: "Social & Digital High-Converting Clips",
-    alt: "Videographer editing cinematic commercial ad project timeline"
+    alt: "Woman listens to a video on her laptop"
   },
   {
-    image: "photo://launch and pro website template design setup on laptop and phone",
+    image: "https://img.b2bpic.net/free-photo/still-life-fashion-designer-s-office_23-2151272900.jpg",
     title: "Launch & Pro Templates",
     subtitle: "Modern Tailored Web Solutions",
-    alt: "Launch and pro website template design setup on laptop and phone"
+    alt: "Still life of fashion designers office"
   },
   {
-    image: "photo://software developer performing human code review on modern workspace",
+    image: "https://img.b2bpic.net/free-photo/tech-engineer-observing-multiple-system-security-breaches-caused-by-overloaded-storage-servers-software-developers-detecting-cloud-leak-solve-it-with-improved-application-coding_482257-41734.jpg",
     title: "Digital Business Infrastructure",
     subtitle: "100% Human Reviewed & Tested Deliverables",
-    alt: "Software developer performing human code review on modern workspace"
+    alt: "Tech engineer observing multiple system security breaches caused by overloaded storage servers. Software developers dete"
   }
 ];
 

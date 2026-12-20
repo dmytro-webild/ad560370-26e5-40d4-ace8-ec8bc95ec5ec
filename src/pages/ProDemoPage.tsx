@@ -40,21 +40,21 @@ export default function ProDemoPage() {
               title: "Interactive UI",
               category: "Custom Components",
               description: "Tailored micro-interactions and smooth scroll triggers engineered for engagement.",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/791a8898-d906-4808-8a0f-f34a3d86b112.webp",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/791a8898-d906-4808-8a0f-f34a3d86b112.webp?_wi=2",
               imageAlt: "Custom UI component preview"
             },
             {
               title: "SEO Engine",
               category: "Organic Growth",
               description: "Structured metadata, schema markup, and high-score performance optimization.",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/88149443-0bfc-4e33-b4be-806ee87301a0.webp",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/88149443-0bfc-4e33-b4be-806ee87301a0.webp?_wi=3",
               imageAlt: "SEO optimization preview"
             },
             {
               title: "Video Ads Integration",
               category: "Social Media Campaign",
               description: "High-resolution video embeds with zero impact on page load speed.",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/d51014d7-19f6-4ed3-9d08-557fd95459c0.webp",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/d51014d7-19f6-4ed3-9d08-557fd95459c0.webp?_wi=3",
               imageAlt: "Video ads preview"
             }
           ]}
@@ -65,7 +65,7 @@ export default function ProDemoPage() {
         <MetricsPhotoGrow
           tag="Pro Performance Stats"
           title="Engineered for Peak Speeds"
-          imageSrc="https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/b6fb85b4-f352-4207-b3bd-c1b61fba24a1.webp"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/b6fb85b4-f352-4207-b3bd-c1b61fba24a1.webp?_wi=3"
           imageAlt="Pro performance dashboard"
           items={[
             { value: 99, suffix: "%", label: "Lighthouse Score" },

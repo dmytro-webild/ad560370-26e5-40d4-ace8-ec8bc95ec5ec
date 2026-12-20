@@ -37,24 +37,24 @@ export default function CLogoModel() {
       whiteBadge: new THREE.MeshPhysicalMaterial({
         name: "whiteBadge",
         color: "#ffffff",
-        roughness: 0.15,
-        metalness: 0.05,
-        clearcoat: 0.8,
-        clearcoatRoughness: 0.1,
+        roughness: 0.1,
+        metalness: 0.1,
+        clearcoat: 1.0,
+        clearcoatRoughness: 0.02,
       }),
       blackC: new THREE.MeshPhysicalMaterial({
         name: "blackC",
         color: "#050505",
-        roughness: 0.1,
-        metalness: 0.8,
+        roughness: 0.05,
+        metalness: 0.9,
         clearcoat: 1.0,
-        clearcoatRoughness: 0.05,
+        clearcoatRoughness: 0.02,
       }),
       silverRim: new THREE.MeshStandardMaterial({
         name: "silverRim",
-        color: "#d0d4dc",
+        color: "#f1f5f9",
         metalness: 0.95,
-        roughness: 0.15,
+        roughness: 0.1,
       }),
     }),
     []
@@ -62,37 +62,54 @@ export default function CLogoModel() {
 
   const geometries = useParts(
     () => ({
-      cLogo: extrudeProfile(cShape(), 0.24, 0.04),
+      cLogo: extrudeProfile(cShape(), 0.22, 0.04),
       badge: extrudeProfile(badgeShape(), 0.16, 0.03),
-      ring: new THREE.TorusGeometry(1.78, 0.05, 32, 100),
+      ring: new THREE.TorusGeometry(1.78, 0.06, 32, 100),
     }),
     []
   );
 
   return (
     <group name="c-logo-symbol">
+      {/* Front and Back Lights for 360-degree visibility */}
+      <ambientLight intensity={1.8} />
+      <directionalLight position={[0, 0, 8]} intensity={2.2} />
+      <directionalLight position={[0, 0, -8]} intensity={2.2} />
+
       <group name="part-badge">
         <mesh
           name="white-badge"
           geometry={geometries.badge}
           material={materials.whiteBadge}
-          position={[0, 0, -0.08]}
+          position={[0, 0, 0]}
         />
         <mesh
           name="rim"
           geometry={geometries.ring}
           material={materials.silverRim}
-          position={[0, 0, 0.02]}
+          position={[0, 0, 0]}
         />
       </group>
+
       <group name="part-logo">
+        {/* Front C Symbol */}
         <mesh
-          name="black-c-symbol"
+          name="black-c-symbol-front"
           geometry={geometries.cLogo}
           material={materials.blackC}
-          position={[0, 0, 0.08]}
+          position={[0, 0, 0.09]}
+          rotation={[0, 0, 0]}
+        />
+        {/* Back C Symbol - Double-sided & upright when rotated 180 deg */}
+        <mesh
+          name="black-c-symbol-back"
+          geometry={geometries.cLogo}
+          material={materials.blackC}
+          position={[0, 0, -0.09]}
+          rotation={[0, Math.PI, 0]}
         />
       </group>
     </group>
   );
 }
+

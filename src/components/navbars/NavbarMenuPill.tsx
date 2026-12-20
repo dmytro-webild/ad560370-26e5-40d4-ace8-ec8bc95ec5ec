@@ -57,14 +57,33 @@ const NavbarMenuPill = ({
         className={`fixed inset-x-0 top-0 flex items-center justify-between py-[1.25rem] pl-[0.75rem] pr-[1.25rem] text-foreground lg:pl-[1.5rem] ${open ? "z-[56]" : "z-50"}`}
       >
         <a href="#" className="flex min-w-0 items-center gap-[0.625rem] group" aria-label={`${brand} Home`}>
-          {/* Black on White C Logo Persistent Top-Left Circle */}
-          <div className="flex size-[2.5rem] shrink-0 items-center justify-center rounded-full bg-white text-black shadow-lg border border-black/10 ring-2 ring-white/30 transition-transform duration-300 group-hover:scale-105">
+          {/* Defined Black & Silver Persistent Top-Left Spinning C Logo */}
+          <div className="flex size-[2.65rem] shrink-0 items-center justify-center rounded-full bg-slate-100 border-2 border-slate-300 shadow-md ring-2 ring-black/20 [perspective:600px] overflow-hidden transition-transform duration-300 group-hover:scale-105">
             {logoSrc ? (
-              <img src={logoSrc} alt="" loading="eager" decoding="async" className="size-[1.25rem] object-contain" />
+              <img src={logoSrc} alt="" loading="eager" decoding="async" className="size-[1.35rem] object-contain animate-[spin_10s_linear_infinite]" />
             ) : (
-              <svg aria-hidden="true" viewBox="0 0 24 24" className="size-[1.35rem] fill-black shrink-0">
-                <path d="M16.5 8.5 C15.2 6.9 13.2 6 11 6 C6.6 6 3 9.6 3 14 C3 18.4 6.6 22 11 22 C13.2 22 15.2 21.1 16.5 19.5 C17 18.9 16.5 18 15.6 18 C15.1 18 14.7 18.2 14.4 18.5 C13.5 19.4 12.3 20 11 20 C7.7 20 5 17.3 5 14 C5 10.7 7.7 8 11 8 C12.3 8 13.5 8.6 14.4 9.5 C14.7 9.8 15.1 10 15.6 10 C16.5 10 17 9.1 16.5 8.5 Z" />
-              </svg>
+              <motion.div
+                animate={{ rotateY: 360 }}
+                transition={{ repeat: Infinity, duration: 6, ease: "linear" }}
+                className="relative flex items-center justify-center size-[1.5rem] [transform-style:preserve-3d]"
+              >
+                {/* Front Black C Symbol */}
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  className="size-full fill-black drop-shadow-[0_1px_2px_rgba(0,0,0,0.4)] [backface-visibility:hidden]"
+                >
+                  <path d="M16.5 8.5 C15.2 6.9 13.2 6 11 6 C6.6 6 3 9.6 3 14 C3 18.4 6.6 22 11 22 C13.2 22 15.2 21.1 16.5 19.5 C17 18.9 16.5 18 15.6 18 C15.1 18 14.7 18.2 14.4 18.5 C13.5 19.4 12.3 20 11 20 C7.7 20 5 17.3 5 14 C5 10.7 7.7 8 11 8 C12.3 8 13.5 8.6 14.4 9.5 C14.7 9.8 15.1 10 15.6 10 C16.5 10 17 9.1 16.5 8.5 Z" />
+                </svg>
+                {/* Back Black C Symbol - Double Sided */}
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  className="size-full fill-black drop-shadow-[0_1px_2px_rgba(0,0,0,0.4)] absolute inset-0 [transform:rotateY(180deg)] [backface-visibility:hidden]"
+                >
+                  <path d="M16.5 8.5 C15.2 6.9 13.2 6 11 6 C6.6 6 3 9.6 3 14 C3 18.4 6.6 22 11 22 C13.2 22 15.2 21.1 16.5 19.5 C17 18.9 16.5 18 15.6 18 C15.1 18 14.7 18.2 14.4 18.5 C13.5 19.4 12.3 20 11 20 C7.7 20 5 17.3 5 14 C5 10.7 7.7 8 11 8 C12.3 8 13.5 8.6 14.4 9.5 C14.7 9.8 15.1 10 15.6 10 C16.5 10 17 9.1 16.5 8.5 Z" />
+                </svg>
+              </motion.div>
             )}
           </div>
           <div className="flex items-start">

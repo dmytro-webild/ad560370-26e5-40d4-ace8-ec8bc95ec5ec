@@ -1,11 +1,14 @@
-import { useEffect, useState } from "react";
+import { Suspense, useEffect, useRef, useState } from "react";
 import { motion, useReducedMotion } from "motion/react";
+import { Canvas, useFrame } from "@react-three/fiber";
+import * as THREE from "three";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
 import { useKitMotion } from "@/components/kit/kitMotion";
 import WeightShiftHeading from "@/components/showcase/WeightShiftHeading";
 import ButtonExpand from "@/components/buttons/ButtonExpand";
 import TiltedMarqueeRows from "@/components/showcase/TiltedMarqueeRows";
+import CLogoModel from "@/components/models/CLogoModel";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
@@ -23,42 +26,93 @@ type HeroShapeSplitProps = {
   className?: string;
 };
 
+function SpinningHeroCLogo() {
+  const ref = useRef<THREE.Group>(null);
+  useFrame((_, delta) => {
+    if (ref.current) {
+      ref.current.rotation.y += delta * 0.95;
+      ref.current.rotation.x = Math.sin(Date.now() * 0.001) * 0.12;
+    }
+  });
+  return (
+    <group ref={ref} scale={1.35}>
+      <CLogoModel />
+    </group>
+  );
+}
+
 const HERO_MARQUEE_ITEMS = [
   {
-    title: "Websites",
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/791a8898-d906-4808-8a0f-f34a3d86b112.webp?_wi=1",
-    alt: "Casey Consolidated Media Website Demo",
+    title: "Web Platforms",
+    imageSrc: "photo://modern responsive agency website on desktop desk",
+    alt: "Casey Consolidated Media Web Platform",
     href: "#pricing"
   },
   {
     title: "Mobile Apps",
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/88149443-0bfc-4e33-b4be-806ee87301a0.webp?_wi=1",
-    alt: "Mobile App Interface",
+    imageSrc: "photo://sleek dark mobile application interface on smartphone",
+    alt: "Mobile App Build",
     href: "#services"
   },
   {
     title: "Video Ads",
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/d51014d7-19f6-4ed3-9d08-557fd95459c0.webp?_wi=1",
-    alt: "Commercial Video Ad",
+    imageSrc: "photo://cinema camera commercial ad production set",
+    alt: "Commercial Video Ad Campaign",
     href: "#gallery"
   },
   {
-    title: "Launch Package",
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/b6fb85b4-f352-4207-b3bd-c1b61fba24a1.webp?_wi=1",
+    title: "Launch Tier ($1999)",
+    imageSrc: "photo://clean business desktop site layout dark mode",
     alt: "Launch Package Showcase",
     href: "/demo/launch"
   },
   {
-    title: "Pro Package",
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/791a8898-d906-4808-8a0f-f34a3d86b112.webp?_wi=2",
+    title: "Pro Tier ($3499)",
+    imageSrc: "photo://futuristic analytical dashboard interface UI",
     alt: "Pro Package Showcase",
     href: "/demo/pro"
   },
   {
-    title: "Max Package",
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/4458b096-7c9c-4f73-a518-7340fb2fff39.webp?_wi=2",
+    title: "Max Tier",
+    imageSrc: "photo://futuristic technology workspace dual monitors",
     alt: "Max Package Showcase",
     href: "/demo/max"
+  },
+  {
+    title: "7-Day Delivery",
+    imageSrc: "photo://creative web developer working at dark minimalist desk",
+    alt: "Fast 7-Day Turnaround",
+    href: "#pricing"
+  },
+  {
+    title: "100% On-Time Guarantee",
+    imageSrc: "photo://luxury architectural office interior desk",
+    alt: "100% Money Back Guarantee",
+    href: "#pricing"
+  },
+  {
+    title: "1-Time Payment",
+    imageSrc: "photo://minimalist office desk workspace dark theme",
+    alt: "1-Time Payment Options",
+    href: "#pricing"
+  },
+  {
+    title: "Human Code Review",
+    imageSrc: "photo://software developer code editor dark screen",
+    alt: "100% Human Reviewed Code",
+    href: "#contact"
+  },
+  {
+    title: "Consultation Calls",
+    imageSrc: "photo://modern executive meeting room consultation",
+    alt: "Book Consultation Call",
+    href: "#contact"
+  },
+  {
+    title: "Client Portal",
+    imageSrc: "photo://custom client dashboard software overview",
+    alt: "Client Operations Dashboard",
+    href: "/demo/pro"
   }
 ];
 
@@ -94,6 +148,22 @@ const HeroShapeSplit = ({
       className={cn("relative overflow-x-clip text-foreground", className)}
     >
       <div className="relative min-h-svh overflow-hidden">
+        {/* Constrained 3D Canvas Container - Bounded inside Hero section */}
+        <div className="absolute right-[2vw] top-[14%] z-20 hidden lg:flex w-[40%] h-[420px] max-h-[50vh] items-center justify-center overflow-hidden rounded-3xl border border-border/40 bg-card/20 backdrop-blur-md shadow-2xl pointer-events-none">
+          <Canvas
+            camera={{ position: [0, 0, 7.2], fov: 25 }}
+            gl={{ antialias: true, alpha: true }}
+            style={{ width: "100%", height: "100%", pointerEvents: "none" }}
+          >
+            <ambientLight intensity={1.6} />
+            <directionalLight position={[6, 6, 6]} intensity={2.6} />
+            <directionalLight position={[-6, -6, -6]} intensity={1.2} />
+            <Suspense fallback={null}>
+              <SpinningHeroCLogo />
+            </Suspense>
+          </Canvas>
+        </div>
+
         <div className="relative mx-auto flex min-h-svh w-[var(--container)] flex-col justify-between pb-[clamp(3rem,8svh,5rem)] pt-[clamp(6.5rem,15svh,10rem)] lg:pt-[clamp(7rem,17svh,10rem)]">
           
           <div className="relative z-10 flex flex-col items-start lg:w-3/5 lg:pr-[var(--gap)]">

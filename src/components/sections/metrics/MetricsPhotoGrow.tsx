@@ -24,7 +24,7 @@ const defaults: Metric[] = [
   { value: 7, suffix: "d", label: "Days to launch", href: "#pricing" },
   { value: 24, suffix: "mo", label: "Payment plan terms", href: "#pricing" },
   { value: 100, suffix: "%", label: "Human reviewed code", href: "#contact" },
-  { value: 50, suffix: "%", label: "Money back guarantee", href: "#contact" },
+  { value: 100, suffix: "%", label: "Money back if not on time", href: "#contact" },
 ];
 
 const clamp01 = (value: number) => Math.min(1, Math.max(0, value));

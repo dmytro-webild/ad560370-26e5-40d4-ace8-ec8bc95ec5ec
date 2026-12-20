@@ -6,35 +6,13 @@ import GalleryWordPanels from "@/components/sections/gallery/GalleryWordPanels";
 import MetricsPhotoGrow from "@/components/sections/metrics/MetricsPhotoGrow";
 import FaqHairlineIndex from "@/components/sections/faq/FaqHairlineIndex";
 import ContactUnderlineForm from "@/components/sections/contact/ContactUnderlineForm";
-import ModelStage from "@/components/kit/ModelStage";
 import LoaderWordmarkHandoff from "@/components/loaders/LoaderWordmarkHandoff";
 import LaptopScroll from "@/components/showcase/LaptopScroll";
 import LiquidGlassCarousel from "@/components/showcase/LiquidGlassCarousel";
-import CLogoModel from "@/components/models/CLogoModel";
 
 export default function HomePage() {
   return (
     <>
-      <ModelStage
-        model={<CLogoModel />}
-        fixed={{
-          sm: {
-            y: 0.8,
-            scale: 0.7
-          },
-          scroll: {
-            rotate: 540,
-            tilt: 14,
-            scale: 0.08,
-            x: 0.05
-          }
-        }}
-        dpr={{
-          lg: 1.5,
-          sm: 1.25
-        }}
-      />
-
       <LoaderWordmarkHandoff
         brand="Casey Consolidated Media"
       />
@@ -214,30 +192,30 @@ export default function HomePage() {
 
       <div id="metrics" data-webild-section="MetricsPhotoGrow" data-webild-section-id="MetricsPhotoGrow-1" data-section="metrics" className="relative z-[45]">
         <MetricsPhotoGrow
-          tag="05 / METRICS"
-          title="From Call to Launch in 7 Days"
-          imageSrc="https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/b6fb85b4-f352-4207-b3bd-c1b61fba24a1.webp?_wi=1"
-          imageAlt="The Launch demo website on a laptop in a modern coffee shop"
+          tag="05 / METRICS & GUARANTEE"
+          title="From Consultation Call to Launch in 7 Days"
+          imageSrc="photo://creative web developer working at modern dark desk"
+          imageAlt="Casey Consolidated Media 7-day client launch guarantee"
           items={[
             {
               value: 7,
               suffix: "d",
-              label: "Days to launch"
+              label: "Days to launch guarantee"
+            },
+            {
+              value: 1999,
+              prefix: "$",
+              label: "1-time payment option ($1999/$3499)"
             },
             {
               value: 24,
               suffix: "mo",
-              label: "Payment plan terms"
+              label: "Flex payment plan terms"
             },
             {
               value: 100,
               suffix: "%",
-              label: "Human reviewed code"
-            },
-            {
-              value: 50,
-              suffix: "%",
-              label: "Money back guarantee"
+              label: "Money back if not on time"
             }
           ]}
         />

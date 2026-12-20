@@ -27,78 +27,78 @@ const DEFAULT_ITEMS: Work[] = [
   {
     title: "Dashboard",
     category: "Web Application",
-    description: "Custom owner dashboard view built for real-time operation tracking and business management.",
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/791a8898-d906-4808-8a0f-f34a3d86b112.webp?_wi=2",
-    imageAlt: "The Casey Consolidated Media website on a laptop in a meeting room",
+    description: "Custom owner dashboard view built for real-time operation tracking, analytics, and business management.",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/791a8898-d906-4808-8a0f-f34a3d86b112.webp?_wi=1",
+    imageAlt: "Executive dashboard interface showcase",
     href: "/demo/pro"
   },
   {
-    title: "Mobile",
+    title: "Mobile App",
     category: "iOS & Android",
-    description: "High-speed mobile app interface designed for seamless client engagement and quick navigation.",
+    description: "High-speed mobile app interface with formatted content boxes, client booking links, and seamless touch navigation.",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/88149443-0bfc-4e33-b4be-806ee87301a0.webp?_wi=1",
-    imageAlt: "Smartphone displaying a mobile app interface.",
+    imageAlt: "Mobile application interface showcase with formatted content boxes",
     href: "/demo/max"
   },
   {
-    title: "Codebase",
-    category: "AI Development",
-    description: "AI-assisted backend architecture optimized for rapid loading and scalable small business web solutions.",
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/4458b096-7c9c-4f73-a518-7340fb2fff39.webp?_wi=1",
-    imageAlt: "A main street of brick shops at golden hour",
-    href: "/demo/launch"
+    title: "Payment Plans",
+    category: "Launch & Pro Tiers",
+    description: "Launch & Pro plans featuring 1-time payment options and a 100% money-back guarantee if not delivered on time in 7 days.",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/4458b096-7c9c-4f73-a518-7340fb2fff39.webp",
+    imageAlt: "Launch and Pro payment plans with 100% money back guarantee",
+    href: "#pricing"
   },
   {
-    title: "Video",
-    category: "Commercial Ads",
+    title: "Video Ads",
+    category: "Commercial Campaigns",
     description: "Cinematic promotional video assets crafted for high-converting social media and digital ad campaigns.",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/d51014d7-19f6-4ed3-9d08-557fd95459c0.webp?_wi=1",
-    imageAlt: "The Pro demo website on a laptop in an office at dusk",
+    imageAlt: "Commercial video ads production showcase",
     href: "#contact"
   }
 ];
 
 const MOSAIC_IMAGES: MosaicImage[] = [
   {
-    src: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/791a8898-d906-4808-8a0f-f34a3d86b112.webp?_wi=1",
-    alt: "Casey Consolidated Media Main Laptop",
+    src: "photo://futuristic digital agency workspace screen dark aesthetic",
+    alt: "Web Platforms Showcase",
     title: "Web Platforms",
     href: "/demo/pro"
   },
   {
-    src: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/88149443-0bfc-4e33-b4be-806ee87301a0.webp?_wi=1",
-    alt: "Mobile App Interface",
+    src: "photo://modern mobile app interface on smartphone dark mode",
+    alt: "Mobile Solutions Showcase",
     title: "Mobile Solutions",
     href: "/demo/max"
   },
   {
-    src: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/b6fb85b4-f352-4207-b3bd-c1b61fba24a1.webp?_wi=1",
-    alt: "Launch Demo Site",
-    title: "Launch Tier",
+    src: "photo://sleek web design layout preview on laptop desk",
+    alt: "Launch Tier Showcase ($1999)",
+    title: "Launch Tier ($1999)",
     href: "/demo/launch"
   },
   {
-    src: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/791a8898-d906-4808-8a0f-f34a3d86b112.webp?_wi=2",
-    alt: "Pro Demo Site",
-    title: "Pro Tier",
+    src: "photo://high performance tech startup website design preview",
+    alt: "Pro Tier Showcase ($3499)",
+    title: "Pro Tier ($3499)",
     href: "/demo/pro"
   },
   {
-    src: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/4458b096-7c9c-4f73-a518-7340fb2fff39.webp",
-    alt: "Max Demo Site",
+    src: "photo://minimalist office desk with laptop analytics dashboard UI",
+    alt: "Max Tier Showcase",
     title: "Max Tier",
     href: "/demo/max"
   },
   {
-    src: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/d51014d7-19f6-4ed3-9d08-557fd95459c0.webp?_wi=1",
-    alt: "Video Media Production",
+    src: "photo://commercial video production camera monitor display screen",
+    alt: "Video Commercial Production",
     title: "Video Ads",
     href: "#contact"
   },
   {
-    src: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/b6fb85b4-f352-4207-b3bd-c1b61fba24a1.webp?_wi=1",
-    alt: "Client Experience",
-    title: "7-Day Delivery",
+    src: "photo://creative web developer working at dark minimalist desk",
+    alt: "7-Day Fast Delivery & 100% Guarantee",
+    title: "7-Day Delivery Guarantee",
     href: "#pricing"
   }
 ];
@@ -289,12 +289,74 @@ export default function GalleryWordPanels({
         </div>
 
         <BeforeAfterSplitSlider
-          beforeSrc="https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/791a8898-d906-4808-8a0f-f34a3d86b112.webp?_wi=2"
-          afterSrc="https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/88149443-0bfc-4e33-b4be-806ee87301a0.webp?_wi=1"
-          beforeAlt="Legacy site layout before redesign"
-          afterAlt="Casey Consolidated Media modern responsive site"
-          beforeLabel="Standard Site"
-          afterLabel="Casey Consolidated Media"
+          beforeLabel="Outdated Bad Website"
+          afterLabel="Casey Consolidated Media Build"
+          beforeNode={
+            <div className="relative size-full bg-[#000080] p-6 text-white font-mono flex flex-col justify-between overflow-hidden select-none border-4 border-red-500">
+              <div className="bg-[#c0c0c0] text-black p-2 border-2 border-white flex justify-between items-center text-xs">
+                <span className="font-bold">⚠️ OUTDATED BAD SITE — NOT MOBILE OPTIMIZED</span>
+                <span className="text-red-700 underline cursor-pointer">[X] CLOSE</span>
+              </div>
+              <div className="my-auto text-center space-y-4">
+                <div className="bg-yellow-300 text-black font-bold p-1 border border-black text-xs animate-pulse">
+                  *** WELCOME TO MY WEBPAGE! BEST VIEWED AT 800x600 IN NETSCAPE NAVIGATOR ***
+                </div>
+                <h4 className="text-2xl lg:text-3xl font-extrabold text-yellow-400 font-serif tracking-widest drop-shadow-[2px_2px_0px_#ff0000]">
+                  OUTDATED UNPROFESSIONAL WEBSITE
+                </h4>
+                <p className="text-xs text-red-200 max-w-md mx-auto">
+                  Slow loading times • Broken links • No security (HTTP) • Bad layout alignment • Zero mobile support • Outdated design
+                </p>
+                <div className="flex justify-center items-center gap-4 text-xs">
+                  <button type="button" className="bg-[#c0c0c0] text-black border-2 border-b-black border-r-black border-t-white border-l-white px-3 py-1 font-bold">
+                    CLICK HERE TO ENTER!
+                  </button>
+                  <span className="border border-dashed border-red-400 p-1 text-[10px] text-yellow-200">
+                    [X] image_error_404.jpg
+                  </span>
+                </div>
+              </div>
+              <div className="bg-black/60 p-2 text-[11px] text-gray-300 text-center border-t border-gray-500">
+                Visitor Counter • Copyright 1999 All Rights Reserved
+              </div>
+            </div>
+          }
+          afterNode={
+            <div className="relative size-full bg-slate-950 p-6 text-foreground font-sans flex flex-col justify-between overflow-hidden select-none border border-accent/40 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-indigo-900/30 via-slate-950 to-slate-950">
+              <div className="flex items-center justify-between">
+                <div className="flex items-center gap-2">
+                  <div className="size-6 rounded-full bg-black border border-accent/60 flex items-center justify-center font-bold text-accent text-xs">C</div>
+                  <span className="font-mono text-xs uppercase tracking-wider text-accent font-semibold">Casey Consolidated Media</span>
+                </div>
+                <span className="rounded-full bg-accent/20 text-accent text-[11px] font-mono px-2.5 py-0.5 border border-accent/30 flex items-center gap-1.5">
+                  <span className="size-1.5 rounded-full bg-accent animate-ping" />
+                  60 FPS Ultra Performance
+                </span>
+              </div>
+              <div className="my-auto space-y-3 max-w-lg">
+                <span className="inline-block rounded-md bg-accent/10 text-accent font-mono text-xs px-2 py-1 border border-accent/20">
+                  Custom Next-Gen Web Architecture
+                </span>
+                <h4 className="text-2xl lg:text-3xl font-bold tracking-tight text-white leading-tight">
+                  Cinematic, High-Converting Web Platforms & Apps
+                </h4>
+                <p className="text-sm text-slate-300 leading-relaxed">
+                  100% human-reviewed code • Mobile-first responsive • Lightning fast 7-day delivery • Integrated 3D showcases & video ads.
+                </p>
+                <div className="flex items-center gap-3 pt-1">
+                  <a href="#contact" className="rounded-full bg-accent text-black font-semibold text-xs px-4 py-2 flex items-center gap-2 shadow-lg shadow-accent/20 hover:scale-105 transition-transform">
+                    <span>Book Consultation Call</span>
+                    <span>→</span>
+                  </a>
+                  <span className="text-xs font-mono text-slate-400">100% On-Time Guarantee</span>
+                </div>
+              </div>
+              <div className="flex items-center justify-between pt-3 border-t border-slate-800 text-xs font-mono text-slate-400">
+                <span>7-Day Turnaround Guarantee</span>
+                <span>100% Human Reviewed Code</span>
+              </div>
+            </div>
+          }
         />
       </div>
 

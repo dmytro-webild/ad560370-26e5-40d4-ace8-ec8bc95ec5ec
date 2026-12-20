@@ -18,6 +18,8 @@ export interface BeforeAfterSplitSliderProps {
   afterAlt?: string;
   beforeLabel?: string;
   afterLabel?: string;
+  beforeNode?: React.ReactNode;
+  afterNode?: React.ReactNode;
   initial?: number;
   ariaLabel?: string;
   className?: string;
@@ -28,8 +30,10 @@ const BeforeAfterSplitSlider = ({
   afterSrc = "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/88149443-0bfc-4e33-b4be-806ee87301a0.webp?_wi=1",
   beforeAlt = "Before Casey Consolidated Media transformation",
   afterAlt = "After Casey Consolidated Media custom digital product",
-  beforeLabel = "Before Redesign",
-  afterLabel = "Casey Consolidated Media Live",
+  beforeLabel = "Outdated Website",
+  afterLabel = "Casey Consolidated Media Build",
+  beforeNode,
+  afterNode,
   initial = 50,
   ariaLabel = "Compare before and after project transformation",
   className,
@@ -97,19 +101,32 @@ const BeforeAfterSplitSlider = ({
   );
 
   return (
-    <div ref={ref} className={cn("relative aspect-[16/9] w-full max-w-[65em] overflow-hidden rounded-[var(--radius-card)] border border-border bg-card select-none shadow-2xl", className)}>
+    <div ref={ref} className={cn("relative aspect-[16/9] min-h-[360px] w-full max-w-[65em] overflow-hidden rounded-[var(--radius-card)] border border-border bg-card select-none shadow-2xl", className)}>
+      {/* BEFORE VIEW (Left side / default under layer) */}
       <div className="absolute inset-0 z-0">
-        <img src={beforeSrc} alt={beforeAlt} draggable={false} loading="lazy" className="h-full w-full object-cover" />
-        <span className="absolute top-4 left-4 z-10 rounded-full bg-black/70 px-3 py-1 font-mono text-xs uppercase text-white backdrop-blur-md">
+        {beforeNode ? (
+          beforeNode
+        ) : (
+          <img src={beforeSrc} alt={beforeAlt} draggable={false} loading="lazy" className="h-full w-full object-cover" />
+        )}
+        <span className="absolute top-4 left-4 z-20 rounded-full bg-red-600/90 px-3 py-1 font-mono text-xs uppercase text-white shadow-md backdrop-blur-md">
           {beforeLabel}
         </span>
       </div>
-      <div ref={afterRef} className="absolute inset-0 z-0" style={{ clipPath: `inset(0 0 0 ${initial}%)` }}>
-        <img src={afterSrc} alt={afterAlt} draggable={false} loading="lazy" className="h-full w-full object-cover" />
-        <span className="absolute top-4 right-4 z-10 rounded-full bg-accent px-3 py-1 font-mono text-xs uppercase text-black font-semibold shadow-md">
+
+      {/* AFTER VIEW (Right side / clipped overlay layer) */}
+      <div ref={afterRef} className="absolute inset-0 z-10" style={{ clipPath: `inset(0 0 0 ${initial}%)` }}>
+        {afterNode ? (
+          afterNode
+        ) : (
+          <img src={afterSrc} alt={afterAlt} draggable={false} loading="lazy" className="h-full w-full object-cover" />
+        )}
+        <span className="absolute top-4 right-4 z-20 rounded-full bg-accent px-3.5 py-1 font-mono text-xs uppercase text-black font-semibold shadow-lg">
           {afterLabel}
         </span>
       </div>
+
+      {/* DRAG HANDLE */}
       <div
         ref={handleRef}
         role="slider"
@@ -118,7 +135,7 @@ const BeforeAfterSplitSlider = ({
         aria-valuemin={0}
         aria-valuemax={100}
         aria-valuenow={initial}
-        className="group absolute top-0 bottom-0 z-[2] -ml-[0.125em] flex h-full w-[0.25em] cursor-ew-resize touch-none items-center justify-center bg-accent focus-visible:outline-none"
+        className="group absolute top-0 bottom-0 z-[30] -ml-[0.125em] flex h-full w-[0.25em] cursor-ew-resize touch-none items-center justify-center bg-accent focus-visible:outline-none"
         style={{ left: `${initial}%` }}
       >
         <div className="relative flex h-[2.75em] w-[2.75em] flex-none items-center justify-center rounded-full bg-accent text-accent-foreground shadow-lg group-focus-visible:ring-2 group-focus-visible:ring-accent">

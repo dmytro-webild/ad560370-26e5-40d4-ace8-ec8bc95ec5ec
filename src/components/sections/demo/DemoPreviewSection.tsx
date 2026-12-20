@@ -26,7 +26,7 @@ const CLIENT_DEMOS: DemoClientNiche[] = [
     tagline: "High-converting single origin cafe experience with online ordering.",
     recommendedPackage: "Launch ($1999)",
     demoHref: "/demo/launch",
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/b6fb85b4-f352-4207-b3bd-c1b61fba24a1.webp?_wi=1",
+    imageSrc: "photo://modern cafe interior specialty coffee roasters",
     features: [
       { name: "Fast 7-Day Launch", tag: "Speed", description: "Complete brand layout ready in days." },
       { name: "Mobile Menu & Orders", tag: "UX", description: "Instant tap-to-order interface." },
@@ -40,7 +40,7 @@ const CLIENT_DEMOS: DemoClientNiche[] = [
     tagline: "Immersive 3D laptop screen zoom & weight-shifting typography for tech leaders.",
     recommendedPackage: "Pro ($3499)",
     demoHref: "/demo/pro",
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/791a8898-d906-4808-8a0f-f34a3d86b112.webp?_wi=1",
+    imageSrc: "photo://modern SaaS dashboard analytics user interface dark mode",
     features: [
       { name: "3D Laptop Screen Zoom", tag: "Interactive 3D", description: "Seamless camera zoom straight into live web app." },
       { name: "Kinetic Font Weight Shifts", tag: "Typography", description: "Headline letters shift dynamically on scroll." },
@@ -54,7 +54,7 @@ const CLIENT_DEMOS: DemoClientNiche[] = [
     tagline: "Before & after interactive image comparison and visual glass lens showcase.",
     recommendedPackage: "Pro ($3499)",
     demoHref: "/demo/pro",
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/88149443-0bfc-4e33-b4be-806ee87301a0.webp?_wi=1",
+    imageSrc: "photo://architectural design studio office workspace dark minimal",
     features: [
       { name: "Before & After Slider", tag: "Gallery", description: "Drag handle comparison for renovation work." },
       { name: "Tilted Photo Marquee", tag: "Motion", description: "Dual-row continuous visual strip." },
@@ -68,7 +68,7 @@ const CLIENT_DEMOS: DemoClientNiche[] = [
     tagline: "Full custom client dashboard, video ad campaigns & mobile app integration.",
     recommendedPackage: "Pro ($3499)",
     demoHref: "/demo/pro",
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/d51014d7-19f6-4ed3-9d08-557fd95459c0.webp?_wi=1",
+    imageSrc: "photo://luxury minimalist ecommerce flagship store layout",
     features: [
       { name: "Monthly AI Video Ads", tag: "Commercials", description: "Fresh monthly promo ad suite." },
       { name: "Owner Control Suite", tag: "Software", description: "Custom admin dashboard built-in." },

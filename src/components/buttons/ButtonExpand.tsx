@@ -91,7 +91,7 @@ const ButtonExpand = ({
       <div className="absolute inset-0.5 z-0 overflow-hidden rounded-full pointer-events-none">
         <div
           className={cn(
-            "h-full w-full rounded-full -translate-x-[calc(100%-2rem)] transition-transform duration-500 ease-out group-hover:translate-x-0",
+            "h-full w-full rounded-full origin-right scale-x-0 opacity-0 transition-all duration-500 ease-out group-hover:scale-x-100 group-hover:opacity-100",
             styles.slide
           )}
         />

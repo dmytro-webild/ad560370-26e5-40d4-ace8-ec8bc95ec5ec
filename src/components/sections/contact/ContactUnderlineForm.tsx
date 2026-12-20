@@ -24,16 +24,16 @@ type ContactUnderlineFormProps = {
 };
 
 const ContactUnderlineForm = ({
-  title = "See your site before you pay.",
+  title = "Book a Consultation Call with Zach Casey.",
   fields = [
     { name: "name", label: "Your Name", placeholder: "Zach Casey", required: true },
     { name: "email", label: "Your Email", type: "email", placeholder: "zachcasey@caseyconsolidatedmedia.com", required: true },
     { name: "phone", label: "Phone Number", type: "tel", placeholder: "+17207727517" },
-    { name: "message", label: "Project Details", type: "textarea", placeholder: "Tell us about your business goals.", required: true },
+    { name: "message", label: "Project Details & Goals", type: "textarea", placeholder: "Tell us about your business goals or preferred consultation time.", required: true },
   ],
   servicesLabel = "Select Service",
-  services = ["Custom Website", "Mobile App", "Video Ads", "Full Package"],
-  button = { text: "Contact Zach" },
+  services = ["Custom Website", "Mobile App", "Video Ads", "Full Package Consultation"],
+  button = { text: "Book Consultation Call" },
   successText = "Sent, thank you",
   sendingText = "Sending...",
   errorText = "Not sent, please try again",

@@ -31,18 +31,19 @@ type PricingScopeColumnsProps = {
 const PricingScopeColumns = ({
   tag = "09 / Packages",
   title = "Website Packages & Payment Plans",
-  description = "Select the package level that fits your business goals. All plans include 1-time payment options, flexible monthly terms, and our 100% Money-Back On-Time Delivery Guarantee.",
+  description = "Select the package level that fits your business goals. All plans include 1-time payment options ($1,999 / $3,499), 12-month flex payment options ($199/mo / $349/mo), and our 100% Money-Back On-Time Delivery Guarantee.",
   items = [
     {
       title: "Launch",
       description: "Launch Website Package — Complete modern web platform, mobile app foundation, and video ads ready in 7 days.",
-      price: "$1999",
-      period: "1-Time Payment (or 24mo flex)",
+      price: "$1,999",
+      period: "1-Time Payment or $199/mo (12-Month Flex)",
       specs: [
         { label: "Web Platform", value: "Custom Fast Website" },
         { label: "Mobile Apps", value: "Responsive Web & Mobile" },
         { label: "Video Ads", value: "Promotional Video Included" },
         { label: "1-Time Option", value: "$1,999 Pay Once" },
+        { label: "12-Mo Flex Option", value: "$199/mo (12-Month Flex)" },
         { label: "Turnaround", value: "7 Days Guaranteed" },
         { label: "Guarantee", value: "100% Money Back If Late" },
         { label: "Code Review", value: "100% Human Reviewed" },
@@ -54,13 +55,14 @@ const PricingScopeColumns = ({
     {
       title: "Pro",
       description: "Pro Website Package — Custom UI/3D elements, native iOS/Android mobile apps, and monthly video ad campaigns.",
-      price: "$3499",
-      period: "1-Time Payment (or 24mo flex)",
+      price: "$3,499",
+      period: "1-Time Payment or $349/mo (12-Month Flex)",
       specs: [
         { label: "Web Platform", value: "Custom 3D & Motion Website" },
         { label: "Mobile Apps", value: "Native iOS & Android Apps" },
         { label: "Video Ads", value: "Monthly Video Ad Suite" },
         { label: "1-Time Option", value: "$3,499 Pay Once" },
+        { label: "12-Mo Flex Option", value: "$349/mo (12-Month Flex)" },
         { label: "Turnaround", value: "7 Days Guaranteed" },
         { label: "Guarantee", value: "100% Money Back If Late" },
         { label: "Code Review", value: "100% Human Reviewed" },
@@ -132,8 +134,8 @@ const PricingScopeColumns = ({
 
         <ul className={cn("mt-[clamp(1.5rem,3vw,3rem)] grid grid-cols-1 gap-[1rem]", items.length === 2 ? "lg:grid-cols-2" : "lg:grid-cols-3")}>
           {items.map((item, index) => {
-            const priceDisplay = item.price || (index === 0 ? "$1999" : "$3499");
-            const periodDisplay = item.period || "One-Time Payment";
+            const priceDisplay = item.price || (index === 0 ? "$1,999" : "$3,499");
+            const periodDisplay = item.period || "One-Time Payment or 12-Month Flex";
             const demoHref = item.demoHref || (index === 0 ? "/demo/launch" : "/demo/pro");
 
             return (

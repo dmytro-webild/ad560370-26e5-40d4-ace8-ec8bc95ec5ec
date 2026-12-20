@@ -7,15 +7,15 @@ import GalleryWordPanels from "@/components/sections/gallery/GalleryWordPanels";
 import MetricsPhotoGrow from "@/components/sections/metrics/MetricsPhotoGrow";
 import FaqHairlineIndex from "@/components/sections/faq/FaqHairlineIndex";
 import ContactUnderlineForm from "@/components/sections/contact/ContactUnderlineForm";
-import LoaderWordmarkHandoff from "@/components/loaders/LoaderWordmarkHandoff";
+import NameWipeLoader from "@/components/showcase/NameWipeLoader";
 import LaptopScroll from "@/components/showcase/LaptopScroll";
 import LiquidGlassCarousel from "@/components/showcase/LiquidGlassCarousel";
 
 export default function HomePage() {
   return (
     <>
-      <LoaderWordmarkHandoff
-        brand="Casey Consolidated Media"
+      <NameWipeLoader
+        name="Casey Consolidated Media"
       />
 
       <div id="hero" data-webild-section="HeroShapeSplit" data-webild-section-id="HeroShapeSplit-1" data-section="hero" className="relative z-[45]">
@@ -94,13 +94,14 @@ export default function HomePage() {
             {
               title: "Launch",
               description: "Launch Package — Clean fast website, mobile app platform, and video ad setup delivered in 7 days.",
-              price: "$1999",
-              period: "1-Time Payment (or 24mo flex)",
+              price: "$1,999",
+              period: "1-Time Payment or $199/mo (12-Month Flex)",
               specs: [
                 { label: "Web Platform", value: "Custom Fast Website" },
                 { label: "Mobile Apps", value: "Responsive Web & Mobile" },
                 { label: "Video Ads", value: "Promotional Ad Included" },
                 { label: "1-Time Option", value: "$1,999 Pay Once" },
+                { label: "12-Mo Flex Option", value: "$199/mo (12-Month Flex)" },
                 { label: "Turnaround", value: "7 Days Guaranteed" },
                 { label: "Guarantee", value: "100% Money Back If Late" },
                 { label: "Code Review", value: "100% Human Reviewed" },
@@ -115,13 +116,14 @@ export default function HomePage() {
             {
               title: "Pro",
               description: "Pro Package — Custom UI/3D elements, native iOS & Android apps, and monthly video ad campaigns.",
-              price: "$3499",
-              period: "1-Time Payment (or 24mo flex)",
+              price: "$3,499",
+              period: "1-Time Payment or $349/mo (12-Month Flex)",
               specs: [
                 { label: "Web Platform", value: "Custom 3D & Motion Site" },
                 { label: "Mobile Apps", value: "Native iOS & Android Apps" },
                 { label: "Video Ads", value: "Monthly Video Ad Suite" },
                 { label: "1-Time Option", value: "$3,499 Pay Once" },
+                { label: "12-Mo Flex Option", value: "$349/mo (12-Month Flex)" },
                 { label: "Turnaround", value: "7 Days Guaranteed" },
                 { label: "Guarantee", value: "100% Money Back If Late" },
                 { label: "Code Review", value: "100% Human Reviewed" },
@@ -197,7 +199,7 @@ export default function HomePage() {
             {
               value: 1999,
               prefix: "$",
-              label: "1-time payment option ($1999/$3499)"
+              label: "1-time payment option ($1,999 / $3,499)"
             },
             {
               value: 24,

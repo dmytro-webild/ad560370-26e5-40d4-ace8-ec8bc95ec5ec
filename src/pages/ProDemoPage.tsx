@@ -9,7 +9,7 @@ export default function ProDemoPage() {
       {/* Demo Top Banner */}
       <div className="bg-accent/10 border-b border-accent/20 py-3 px-4 text-center">
         <p className="font-[family-name:var(--font-label)] text-[length:var(--text-label)] uppercase tracking-wider text-accent">
-          ⚡ Interactive Demo Site — Pro Package ($3499)
+          ⚡ Interactive Demo Site — Pro Package ($3,499)
         </p>
       </div>
 

@@ -74,13 +74,13 @@ const MOSAIC_IMAGES: MosaicImage[] = [
   {
     src: "https://img.b2bpic.net/free-photo/person-analyzing-checking-finance-graphs-office_23-2150377153.jpg",
     alt: "Person analyzing and checking finance graphs in the office",
-    title: "Launch Tier ($1999)",
+    title: "Launch Tier ($1,999)",
     href: "/demo/launch"
   },
   {
     src: "https://img.b2bpic.net/free-photo/side-view-hands-holding-paper_23-2149930960.jpg",
     alt: "Side view hands holding paper",
-    title: "Pro Tier ($3499)",
+    title: "Pro Tier ($3,499)",
     href: "/demo/pro"
   },
   {

@@ -202,7 +202,7 @@ export default function HomePage() {
               title: "Mobile",
               category: "iOS & Android",
               description: "High-speed mobile app interface designed for seamless client engagement and quick navigation.",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/88149443-0bfc-4e33-b4be-806ee87301a0.webp",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/88149443-0bfc-4e33-b4be-806ee87301a0.webp?_wi=1",
               imageAlt: "Smartphone displaying a mobile app interface."
             },
             {
@@ -216,7 +216,7 @@ export default function HomePage() {
               title: "Video",
               category: "Commercial Ads",
               description: "Cinematic promotional video assets crafted for high-converting social media and digital ad campaigns.",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/d51014d7-19f6-4ed3-9d08-557fd95459c0.webp",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/d51014d7-19f6-4ed3-9d08-557fd95459c0.webp?_wi=1",
               imageAlt: "The Pro demo website on a laptop in an office at dusk"
             }
           ]}
@@ -235,7 +235,7 @@ export default function HomePage() {
         <MetricsPhotoGrow
           tag="05 / METRICS"
           title="From Call to Launch in 7 Days"
-          imageSrc="https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/b6fb85b4-f352-4207-b3bd-c1b61fba24a1.webp"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/b6fb85b4-f352-4207-b3bd-c1b61fba24a1.webp?_wi=1"
           imageAlt="The Launch demo website on a laptop in a modern coffee shop"
           items={[
             {

@@ -56,7 +56,7 @@ const HERO_MARQUEE_ITEMS = [
   },
   {
     title: "Max Package",
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/4458b096-7c9c-4f73-a518-7340fb2fff39.webp",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/4458b096-7c9c-4f73-a518-7340fb2fff39.webp?_wi=2",
     alt: "Max Package Showcase",
     href: "/demo/max"
   }

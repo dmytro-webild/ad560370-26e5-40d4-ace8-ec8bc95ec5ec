@@ -5,7 +5,7 @@ import * as THREE from "three";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
 import { useKitMotion } from "@/components/kit/kitMotion";
-import WeightShiftHeading from "@/components/showcase/WeightShiftHeading";
+import GrainTitle from "@/components/kit/GrainTitle";
 import ButtonExpand from "@/components/buttons/ButtonExpand";
 import TiltedMarqueeRows from "@/components/showcase/TiltedMarqueeRows";
 import CLogoModel from "@/components/models/CLogoModel";
@@ -130,6 +130,7 @@ const HeroShapeSplit = ({
   const reduce = useReducedMotion();
   const { slow } = useKitMotion();
   const [go, setGo] = useState(introDelay <= 0);
+  const mainTitleRef = useRef<HTMLHeadingElement>(null);
 
   useEffect(() => {
     if (go) return;
@@ -184,17 +185,15 @@ const HeroShapeSplit = ({
               </span>
             </motion.a>
 
-            {/* Component 3: Weight Shift Heading on Main Headline */}
-            <div className="mt-[1.5rem] lg:mt-[2rem] w-full">
-              <WeightShiftHeading
-                lines={[title]}
-                as="h1"
-                min={300}
-                max={900}
-                reach={2.5}
-                speed={1.2}
+            {/* Particle Dust Title Effect on Main Headline */}
+            <div className="relative mt-[1.5rem] lg:mt-[2rem] w-full min-h-[4.5rem]">
+              <h1
+                ref={mainTitleRef}
                 className="text-[length:calc(var(--text-h1)*0.85)] font-bold text-foreground leading-[1.05]"
-              />
+              >
+                {title}
+              </h1>
+              <GrainTitle titleRef={mainTitleRef} text={title} />
             </div>
 
             {/* Clickable Info Description Card */}

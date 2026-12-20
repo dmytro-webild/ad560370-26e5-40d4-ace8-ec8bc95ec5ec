@@ -101,7 +101,7 @@ export default function MaxDemoPage() {
             { value: 100, suffix: "%", label: "Custom Solution" },
             { value: 24, suffix: "/7", label: "Priority Support" },
             { value: 12, suffix: "mo", label: "Video Production" },
-            { value: 50, suffix: "%", label: "Money-Back Guarantee" }
+            { value: 100, suffix: "%", label: "Money-Back Guarantee If Not On Time" }
           ]}
         />
       </div>

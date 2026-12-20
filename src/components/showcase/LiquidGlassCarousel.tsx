@@ -27,34 +27,34 @@ export interface LiquidGlassCarouselProps {
 
 const defaultItems: LiquidGlassItem[] = [
   {
-    image: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/791a8898-d906-4808-8a0f-f34a3d86b112.webp",
+    image: "https://img.b2bpic.net/free-photo/sales-consultant-using-e-commerce-statistics-computer-monitor-develop-financial-growth-business-development-manager-working-with-data-analysis-diagrams-research-tripod-shot_482257-40942.jpg",
     title: "Executive Dashboard",
     subtitle: "Real-Time Operations & Web Management",
-    alt: "Executive Dashboard preview"
+    alt: "Sales consultant using e commerce statistics on computer monitor to develop financial growth and business development. M"
   },
   {
-    image: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/88149443-0bfc-4e33-b4be-806ee87301a0.webp",
+    image: "https://img.b2bpic.net/free-photo/representation-user-experience-interface-design_23-2150169856.jpg",
     title: "Mobile App Suite",
     subtitle: "High-Performance iOS & Android Apps",
-    alt: "Mobile App preview"
+    alt: "Representation of user experience and interface design"
   },
   {
-    image: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/d51014d7-19f6-4ed3-9d08-557fd95459c0.webp",
+    image: "https://img.b2bpic.net/free-photo/african-american-videographer-works-editing-film-footage-home_482257-120281.jpg",
     title: "Cinematic Commercial Ads",
     subtitle: "Social & Digital High-Converting Clips",
-    alt: "Video Commercial preview"
+    alt: "African american videographer works on editing film footage at home"
   },
   {
-    image: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/b6fb85b4-f352-4207-b3bd-c1b61fba24a1.webp",
+    image: "https://img.b2bpic.net/free-photo/laptop-smartphones-arrangement_23-2149554987.jpg",
     title: "Launch & Pro Templates",
-    subtitle: "Modern Webild Palettes & Designs",
-    alt: "Launch package preview"
+    subtitle: "Modern Tailored Web Solutions",
+    alt: "Laptop and smartphones arrangement"
   },
   {
-    image: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/4458b096-7c9c-4f73-a518-7340fb2fff39.webp",
-    title: "Digital Business Solutions",
-    subtitle: "100% Human Reviewed Deliverables",
-    alt: "Digital business preview"
+    image: "https://img.b2bpic.net/free-photo/junior-developer-sitting-down-desk-showing-laptop-with-source-code-senior-dev-asking-opinion-programer-writing-algorithm-interrupted-by-colleague-wanting-help-with-fixing-errors_482257-41823.jpg",
+    title: "Digital Business Infrastructure",
+    subtitle: "100% Human Reviewed & Tested Deliverables",
+    alt: "Junior developer sitting down on desk showing laptop with source code to senior dev asking for opinion. Programer writin"
   }
 ];
 

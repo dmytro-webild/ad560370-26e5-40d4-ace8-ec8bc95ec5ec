@@ -44,7 +44,7 @@ const DEFAULT_ITEMS: Work[] = [
     title: "Codebase",
     category: "AI Development",
     description: "AI-assisted backend architecture optimized for rapid loading and scalable small business web solutions.",
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/4458b096-7c9c-4f73-a518-7340fb2fff39.webp",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/4458b096-7c9c-4f73-a518-7340fb2fff39.webp?_wi=1",
     imageAlt: "A main street of brick shops at golden hour",
     href: "/demo/launch"
   },

@@ -89,7 +89,7 @@ export default function HomePage() {
         <LaptopScroll
           tag="01 / Interactive 3D Showcase"
           title="See your website on screen before launch."
-          imageSrc="https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/791a8898-d906-4808-8a0f-f34a3d86b112.webp"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/791a8898-d906-4808-8a0f-f34a3d86b112.webp?_wi=1"
           imageAlt="Casey Consolidated Media website running on a laptop"
         />
       </div>
@@ -194,7 +194,7 @@ export default function HomePage() {
               title: "Dashboard",
               category: "Web Application",
               description: "Custom owner dashboard view built for real-time operation tracking and Denver business management.",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/791a8898-d906-4808-8a0f-f34a3d86b112.webp",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/791a8898-d906-4808-8a0f-f34a3d86b112.webp?_wi=2",
               imageAlt: "The Casey Consolidated website on a laptop in a meeting room above Denver"
             },
             {

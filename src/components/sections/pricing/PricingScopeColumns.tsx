@@ -30,13 +30,13 @@ type PricingScopeColumnsProps = {
 
 const PricingScopeColumns = ({
   tag = "09 / Packages",
-  title = "Three Website Packages",
+  title = "Website Packages",
   description = "Select the level that fits your business needs. Preview live interactive demo sites for each package below.",
   items = [
     {
       title: "Launch",
       description: "Launch Website Package — Live Interactive Template Demo",
-      price: "$1,499",
+      price: "$1999",
       period: "One-Time Payment",
       specs: [
         { label: "Design", value: "Modern design" },
@@ -50,7 +50,7 @@ const PricingScopeColumns = ({
     {
       title: "Pro",
       description: "Pro Website Package — Live Interactive Template Demo",
-      price: "$2,999",
+      price: "$3499",
       period: "One-Time Payment",
       specs: [
         { label: "Design", value: "Custom UI elements" },
@@ -60,20 +60,6 @@ const PricingScopeColumns = ({
       ],
       demoHref: "/demo/pro",
       button: { text: "Select Pro", href: "#contact" },
-    },
-    {
-      title: "Max",
-      description: "Max Website Package — Live Interactive Template Demo",
-      price: "$4,999",
-      period: "One-Time Payment",
-      specs: [
-        { label: "Design", value: "Full scale build" },
-        { label: "Performance", value: "Advanced integrations" },
-        { label: "Optimization", value: "Owner dashboard" },
-        { label: "Review", value: "Extended support" },
-      ],
-      demoHref: "/demo/max",
-      button: { text: "Select Max", href: "#contact" },
     },
   ],
   ariaLabel,
@@ -136,11 +122,11 @@ const PricingScopeColumns = ({
           </div>
         </div>
 
-        <ul className="mt-[clamp(1.5rem,3vw,3rem)] grid grid-cols-1 gap-[1rem] lg:grid-cols-3">
+        <ul className={cn("mt-[clamp(1.5rem,3vw,3rem)] grid grid-cols-1 gap-[1rem]", items.length === 2 ? "lg:grid-cols-2" : "lg:grid-cols-3")}>
           {items.map((item, index) => {
-            const priceDisplay = item.price || (index === 0 ? "$1,499" : index === 1 ? "$2,999" : "$4,999");
+            const priceDisplay = item.price || (index === 0 ? "$1999" : "$3499");
             const periodDisplay = item.period || "One-Time Payment";
-            const demoHref = item.demoHref || (index === 0 ? "/demo/launch" : index === 1 ? "/demo/pro" : "/demo/max");
+            const demoHref = item.demoHref || (index === 0 ? "/demo/launch" : "/demo/pro");
 
             return (
               <motion.li

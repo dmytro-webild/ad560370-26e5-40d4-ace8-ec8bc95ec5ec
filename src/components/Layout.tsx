@@ -14,6 +14,10 @@ export default function Layout() {
               href: "#services"
             },
             {
+              name: "Demo Previews",
+              href: "#demo-previews"
+            },
+            {
               name: "Pricing",
               href: "#pricing"
             },
@@ -48,6 +52,10 @@ export default function Layout() {
               href: "#services"
             },
             {
+              text: "Demo Previews",
+              href: "#demo-previews"
+            },
+            {
               text: "Pricing",
               href: "#pricing"
             },
@@ -60,7 +68,7 @@ export default function Layout() {
               href: "#contact"
             }
           ]}
-          tagline="See your site before you pay. Clean, fast websites and video ads for ambitious companies."
+          tagline="See your site before you pay. Clean, fast websites, client demos, and video ads for ambitious companies."
           copyright="© 2026 Casey Consolidated Media. All rights reserved."
         />
       </footer>

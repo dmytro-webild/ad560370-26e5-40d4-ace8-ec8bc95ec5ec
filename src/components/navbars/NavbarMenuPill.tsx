@@ -41,34 +41,34 @@ const NavbarMenuPill = ({
   const { scrollY } = useScroll();
   useMenuDialog(open, panelRef, () => setOpen(false));
 
-  useMotionValueEvent(scrollY, "change", (v) => {
-    const prev = scrollY.getPrevious() ?? 0;
-    const hide = v > 120 && v > prev;
-    if (hide === hidden.current) return;
-    hidden.current = hide;
-    animate(y, hide ? "-110%" : "0%", { duration: reduce ? 0 : 0.6, ease: EXPO_OUT });
+  useMotionValueEvent(scrollY, "change", () => {
+    // Keep top-left logo and persistent menu visible at all times
+    if (hidden.current) {
+      hidden.current = false;
+      animate(y, "0%", { duration: reduce ? 0 : 0.4, ease: EXPO_OUT });
+    }
   });
 
   return (
     <>
       <motion.nav
         aria-label="Main"
-        style={{ y: open ? "0%" : y }}
+        style={{ y: "0%" }}
         className={`fixed inset-x-0 top-0 flex items-center justify-between py-[1.25rem] pl-[0.75rem] pr-[1.25rem] text-foreground lg:pl-[1.5rem] ${open ? "z-[56]" : "z-50"}`}
       >
-        <a href="#" className="flex min-w-0 items-center gap-[0.375rem]">
-          {logoSrc ? (
-            <img src={logoSrc} alt="" loading="eager" decoding="async" className="size-[1.125rem] object-contain" />
-          ) : (
-            <svg aria-hidden="true" viewBox="0 0 18 18" className="size-[1.125rem] shrink-0 fill-current">
-              <path d="M0 9a9 9 0 0 1 9-9v5.5A3.5 3.5 0 0 0 5.5 9Z" />
-              <path d="M9 0a9 9 0 0 1 9 9h-5.5A3.5 3.5 0 0 0 9 5.5Z" opacity="0.55" />
-              <path d="M18 9a9 9 0 0 1-9 9v-5.5A3.5 3.5 0 0 0 12.5 9Z" />
-              <path d="M9 18a9 9 0 0 1-9-9h5.5A3.5 3.5 0 0 0 9 12.5Z" opacity="0.55" />
-            </svg>
-          )}
+        <a href="#" className="flex min-w-0 items-center gap-[0.625rem] group" aria-label={`${brand} Home`}>
+          {/* Black on White C Logo Persistent Top-Left Circle */}
+          <div className="flex size-[2.5rem] shrink-0 items-center justify-center rounded-full bg-white text-black shadow-lg border border-black/10 ring-2 ring-white/30 transition-transform duration-300 group-hover:scale-105">
+            {logoSrc ? (
+              <img src={logoSrc} alt="" loading="eager" decoding="async" className="size-[1.25rem] object-contain" />
+            ) : (
+              <svg aria-hidden="true" viewBox="0 0 24 24" className="size-[1.35rem] fill-black shrink-0">
+                <path d="M16.5 8.5 C15.2 6.9 13.2 6 11 6 C6.6 6 3 9.6 3 14 C3 18.4 6.6 22 11 22 C13.2 22 15.2 21.1 16.5 19.5 C17 18.9 16.5 18 15.6 18 C15.1 18 14.7 18.2 14.4 18.5 C13.5 19.4 12.3 20 11 20 C7.7 20 5 17.3 5 14 C5 10.7 7.7 8 11 8 C12.3 8 13.5 8.6 14.4 9.5 C14.7 9.8 15.1 10 15.6 10 C16.5 10 17 9.1 16.5 8.5 Z" />
+              </svg>
+            )}
+          </div>
           <div className="flex items-start">
-            <p className="truncate text-[length:var(--text-body)] leading-[1.5] tracking-[-0.025em]">{brand}</p>
+            <p className="truncate text-[length:var(--text-body)] font-semibold leading-[1.3] tracking-[-0.025em]">{brand}</p>
             {mark && <p className="text-[length:var(--text-label)] leading-none text-accent">{mark}</p>}
           </div>
         </a>

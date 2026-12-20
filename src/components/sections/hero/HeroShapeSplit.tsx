@@ -26,74 +26,74 @@ type HeroShapeSplitProps = {
 const HERO_MARQUEE_ITEMS = [
   {
     title: "Web Platforms",
-    imageSrc: "photo://interactive custom 3D web application layout on clean white laptop",
-    alt: "Interactive custom 3D web application layout",
+    imageSrc: "https://img.b2bpic.net/free-photo/training-study-knowledge-e-learning-concept_53876-120707.jpg",
+    alt: "Training Study Knowledge E-learning Concept",
     href: "#pricing"
   },
   {
     title: "Mobile Apps",
-    imageSrc: "photo://ios android mobile application interface with analytics cards",
-    alt: "iOS and Android mobile application interface",
+    imageSrc: "https://img.b2bpic.net/free-photo/businessman-checking-stock-market-online_53876-163988.jpg",
+    alt: "Businessman checking stock market online",
     href: "#services"
   },
   {
     title: "Video Ads",
-    imageSrc: "photo://commercial video ad editing timeline with player controls",
-    alt: "Commercial video ad editing timeline",
+    imageSrc: "https://img.b2bpic.net/free-photo/african-american-filmmaker-man-works-professional-video-shoot_482257-116618.jpg",
+    alt: "African american filmmaker man works on a professional video shoot",
     href: "#gallery"
   },
   {
     title: "Launch Tier ($1999)",
-    imageSrc: "photo://fast website lighthouse speed benchmark 100 on desktop screen",
-    alt: "Fast website speed benchmark score on desktop screen",
+    imageSrc: "https://img.b2bpic.net/free-photo/top-view-statistics-presentation-with-pie-chart_23-2149023803.jpg",
+    alt: "Top view of statistics presentation with pie chart",
     href: "/demo/launch"
   },
   {
     title: "Pro Tier ($3499)",
-    imageSrc: "photo://custom e-commerce client portal dashboard with real time metrics",
-    alt: "Custom e-commerce client portal dashboard",
+    imageSrc: "https://img.b2bpic.net/free-photo/woman-entrepreneur-using-computer-tablet-checking-statistic-datas-business-start-up-office_482257-2400.jpg",
+    alt: "Woman entrepreneur using computer and tablet checking statistic datas in business start-up office",
     href: "/demo/pro"
   },
   {
     title: "Max Tier",
-    imageSrc: "photo://interactive before after split comparison slider website component",
-    alt: "Interactive before and after comparison slider website component",
+    imageSrc: "https://img.b2bpic.net/free-photo/side-view-woman-posing-cube_23-2149448560.jpg",
+    alt: "Side view woman posing on cube",
     href: "/demo/max"
   },
   {
     title: "7-Day Delivery",
-    imageSrc: "photo://calendar countdown schedule interface showing 7 day delivery",
-    alt: "7-day delivery schedule guarantee interface",
+    imageSrc: "https://img.b2bpic.net/free-photo/time-smartphone-screen_53876-16162.jpg",
+    alt: "Time on a smartphone screen",
     href: "#pricing"
   },
   {
     title: "100% On-Time Guarantee",
-    imageSrc: "photo://guarantee badge on modern SaaS software dashboard",
-    alt: "100% money back guarantee badge on software dashboard",
+    imageSrc: "https://img.b2bpic.net/free-photo/female-african-american-young-entrepreneur-looking-revenue-statistics-data-laptop-screen-accountant-analyzing-diagrams-computer-home-office-remote-bookkeeping-service_482257-48386.jpg",
+    alt: "Female african american young entrepreneur looking at revenue statistics data on laptop screen. Accountant analyzing dia",
     href: "#pricing"
   },
   {
     title: "1-Time Payment",
-    imageSrc: "photo://checkout payment gateway interface with credit card",
-    alt: "Checkout payment gateway interface with credit card",
+    imageSrc: "https://img.b2bpic.net/free-photo/contactless-cashless-payment-through-qr-code-mobile-banking_53876-101160.jpg",
+    alt: "Contactless and cashless payment through qr code and mobile banking",
     href: "#pricing"
   },
   {
     title: "Human Code Review",
-    imageSrc: "photo://clean React typescript code editor with passing unit tests",
-    alt: "Clean React TypeScript code editor with unit tests",
+    imageSrc: "https://img.b2bpic.net/free-photo/close-up-still-life-hard-exams_23-2149314080.jpg",
+    alt: "Close up on still life of hard exams",
     href: "#contact"
   },
   {
     title: "Consultation Calls",
-    imageSrc: "photo://Zach Casey consultation video call booking calendar widget",
-    alt: "Consultation video call booking calendar widget",
+    imageSrc: "https://img.b2bpic.net/free-photo/woman-talking-her-long-distance-lover_23-2149289472.jpg",
+    alt: "Woman talking to her long distance lover",
     href: "#contact"
   },
   {
     title: "Client Portal",
-    imageSrc: "photo://client management control panel software with user profiles",
-    alt: "Client management control panel software with user profiles",
+    imageSrc: "https://img.b2bpic.net/free-photo/desktop-pc-wooden-desk-showcases-infographics-client-reach-data_482257-126876.jpg",
+    alt: "Desktop PC on the wooden desk showcases infographics and client reach data",
     href: "/demo/pro"
   }
 ];

@@ -60,44 +60,44 @@ const DEFAULT_ITEMS: Work[] = [
 
 const MOSAIC_IMAGES: MosaicImage[] = [
   {
-    src: "https://img.b2bpic.net/free-photo/headphones-with-microphone-call-center-office-desk_482257-125977.jpg",
-    alt: "Headphones with microphone on call center office desk",
+    src: "photo://3D web graphics custom components on light background website",
+    alt: "3D web graphics custom components showcase",
     title: "Web Platforms",
     href: "/demo/pro"
   },
   {
-    src: "https://img.b2bpic.net/free-photo/ui-ux-representations-with-smartphone_23-2150201868.jpg",
-    alt: "Ui and ux representations with smartphone",
+    src: "photo://native mobile iOS Android app interface dashboard",
+    alt: "Native mobile iOS Android app interface dashboard",
     title: "Mobile Solutions",
     href: "/demo/max"
   },
   {
-    src: "https://img.b2bpic.net/free-photo/still-life-graphic-design-office_23-2151345398.jpg",
-    alt: "Still life of graphic design office",
+    src: "photo://launch package pricing dashboard with fast 7 day guarantee badge",
+    alt: "Launch package pricing dashboard with fast 7 day guarantee",
     title: "Launch Tier ($1999)",
     href: "/demo/launch"
   },
   {
-    src: "https://img.b2bpic.net/free-photo/online-startup-business_53876-101275.jpg",
-    alt: "Online startup business",
+    src: "photo://pro package custom website layout with interactive animations",
+    alt: "Pro package custom website layout with interactive animations",
     title: "Pro Tier ($3499)",
     href: "/demo/pro"
   },
   {
-    src: "https://img.b2bpic.net/free-photo/close-up-accounting-sales-statistics-computer-display_482257-122982.jpg",
-    alt: "Close up of accounting sales statistics on computer display",
+    src: "photo://high performance lighthouse score dashboard on laptop screen",
+    alt: "High performance lighthouse score dashboard on laptop screen",
     title: "Max Tier",
     href: "/demo/max"
   },
   {
-    src: "https://img.b2bpic.net/free-photo/press-reporter-fallowing-leads-case_23-2149579746.jpg",
-    alt: "Press reporter fallowing leads in a case",
+    src: "photo://commercial video ad editing timeline with player controls",
+    alt: "Commercial video ad editing timeline with player controls",
     title: "Video Ads",
     href: "#contact"
   },
   {
-    src: "https://img.b2bpic.net/free-photo/male-programmer-coding-laptop_482257-87912.jpg",
-    alt: "Male programmer coding on laptop",
+    src: "photo://Zach Casey consultation call booking calendar interface",
+    alt: "Zach Casey consultation call booking calendar interface",
     title: "7-Day Delivery Guarantee",
     href: "#pricing"
   }

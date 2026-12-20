@@ -27,34 +27,34 @@ export interface LiquidGlassCarouselProps {
 
 const defaultItems: LiquidGlassItem[] = [
   {
-    image: "https://img.b2bpic.net/free-photo/sales-consultant-using-e-commerce-statistics-computer-monitor-develop-financial-growth-business-development-manager-working-with-data-analysis-diagrams-research-tripod-shot_482257-40942.jpg",
+    image: "photo://executive client analytics dashboard view on desktop monitor",
     title: "Executive Dashboard",
     subtitle: "Real-Time Operations & Web Management",
-    alt: "Sales consultant using e commerce statistics on computer monitor to develop financial growth and business development. M"
+    alt: "Executive client analytics dashboard view on desktop monitor"
   },
   {
-    image: "https://img.b2bpic.net/free-photo/representation-user-experience-interface-design_23-2150169856.jpg",
+    image: "photo://iOS and Android mobile app interface design showcase",
     title: "Mobile App Suite",
     subtitle: "High-Performance iOS & Android Apps",
-    alt: "Representation of user experience and interface design"
+    alt: "iOS and Android mobile app interface design showcase"
   },
   {
-    image: "https://img.b2bpic.net/free-photo/african-american-videographer-works-editing-film-footage-home_482257-120281.jpg",
+    image: "photo://videographer editing cinematic commercial ad project timeline",
     title: "Cinematic Commercial Ads",
     subtitle: "Social & Digital High-Converting Clips",
-    alt: "African american videographer works on editing film footage at home"
+    alt: "Videographer editing cinematic commercial ad project timeline"
   },
   {
-    image: "https://img.b2bpic.net/free-photo/laptop-smartphones-arrangement_23-2149554987.jpg",
+    image: "photo://launch and pro website template design setup on laptop and phone",
     title: "Launch & Pro Templates",
     subtitle: "Modern Tailored Web Solutions",
-    alt: "Laptop and smartphones arrangement"
+    alt: "Launch and pro website template design setup on laptop and phone"
   },
   {
-    image: "https://img.b2bpic.net/free-photo/junior-developer-sitting-down-desk-showing-laptop-with-source-code-senior-dev-asking-opinion-programer-writing-algorithm-interrupted-by-colleague-wanting-help-with-fixing-errors_482257-41823.jpg",
+    image: "photo://software developer performing human code review on modern workspace",
     title: "Digital Business Infrastructure",
     subtitle: "100% Human Reviewed & Tested Deliverables",
-    alt: "Junior developer sitting down on desk showing laptop with source code to senior dev asking for opinion. Programer writin"
+    alt: "Software developer performing human code review on modern workspace"
   }
 ];
 

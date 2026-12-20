@@ -26,7 +26,7 @@ const CLIENT_DEMOS: DemoClientNiche[] = [
     tagline: "High-converting single origin cafe experience with online ordering.",
     recommendedPackage: "Launch ($1999)",
     demoHref: "/demo/launch",
-    imageSrc: "https://img.b2bpic.net/free-photo/empty-wood-chair_1339-6716.jpg",
+    imageSrc: "photo://online ordering web menu interface for cafe on mobile and desktop",
     features: [
       { name: "Fast 7-Day Launch", tag: "Speed", description: "Complete brand layout ready in days." },
       { name: "Mobile Menu & Orders", tag: "UX", description: "Instant tap-to-order interface." },
@@ -40,7 +40,7 @@ const CLIENT_DEMOS: DemoClientNiche[] = [
     tagline: "Immersive 3D laptop screen zoom & weight-shifting typography for tech leaders.",
     recommendedPackage: "Pro ($3499)",
     demoHref: "/demo/pro",
-    imageSrc: "https://img.b2bpic.net/free-photo/business-person-looking-finance-graphs_23-2150461315.jpg",
+    imageSrc: "photo://3D interactive laptop screen zoom showcase on client SaaS website",
     features: [
       { name: "3D Laptop Screen Zoom", tag: "Interactive 3D", description: "Seamless camera zoom straight into live web app." },
       { name: "Kinetic Font Weight Shifts", tag: "Typography", description: "Headline letters shift dynamically on scroll." },
@@ -54,7 +54,7 @@ const CLIENT_DEMOS: DemoClientNiche[] = [
     tagline: "Before & after interactive image comparison and visual glass lens showcase.",
     recommendedPackage: "Pro ($3499)",
     demoHref: "/demo/pro",
-    imageSrc: "https://img.b2bpic.net/free-photo/armchair-furniture-sketch-plan-draft_53876-120332.jpg",
+    imageSrc: "photo://interactive before after split comparison slider website component",
     features: [
       { name: "Before & After Slider", tag: "Gallery", description: "Drag handle comparison for renovation work." },
       { name: "Tilted Photo Marquee", tag: "Motion", description: "Dual-row continuous visual strip." },
@@ -68,7 +68,7 @@ const CLIENT_DEMOS: DemoClientNiche[] = [
     tagline: "Full custom client dashboard, video ad campaigns & mobile app integration.",
     recommendedPackage: "Pro ($3499)",
     demoHref: "/demo/pro",
-    imageSrc: "https://img.b2bpic.net/free-photo/elegant-display-black-ceramic-vases_23-2151984822.jpg",
+    imageSrc: "photo://custom client portal dashboard with video ad player and mobile app",
     features: [
       { name: "Monthly AI Video Ads", tag: "Commercials", description: "Fresh monthly promo ad suite." },
       { name: "Owner Control Suite", tag: "Software", description: "Custom admin dashboard built-in." },

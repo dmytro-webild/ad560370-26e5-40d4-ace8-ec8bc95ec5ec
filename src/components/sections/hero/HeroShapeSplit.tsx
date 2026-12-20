@@ -43,13 +43,13 @@ const HERO_MARQUEE_ITEMS = [
     href: "#gallery"
   },
   {
-    title: "Launch Tier ($1999)",
+    title: "Launch Tier ($1,999)",
     imageSrc: "https://img.b2bpic.net/free-photo/top-view-statistics-presentation-with-pie-chart_23-2149023803.jpg",
     alt: "Top view of statistics presentation with pie chart",
     href: "/demo/launch"
   },
   {
-    title: "Pro Tier ($3499)",
+    title: "Pro Tier ($3,499)",
     imageSrc: "https://img.b2bpic.net/free-photo/woman-entrepreneur-using-computer-tablet-checking-statistic-datas-business-start-up-office_482257-2400.jpg",
     alt: "Woman entrepreneur using computer and tablet checking statistic datas in business start-up office",
     href: "/demo/pro"

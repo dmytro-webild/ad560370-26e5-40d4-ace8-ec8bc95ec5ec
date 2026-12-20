@@ -12,7 +12,7 @@ type DemoClientNiche = {
   niche: string;
   clientName: string;
   tagline: string;
-  recommendedPackage: "Launch ($1999)" | "Pro ($3499)";
+  recommendedPackage: "Launch ($1,999)" | "Pro ($3,499)";
   demoHref: string;
   imageSrc: string;
   features: { name: string; tag: string; description: string }[];
@@ -24,7 +24,7 @@ const CLIENT_DEMOS: DemoClientNiche[] = [
     niche: "Cafe & Culinary",
     clientName: "Solstice Coffee Roasters",
     tagline: "High-converting single origin cafe experience with online ordering.",
-    recommendedPackage: "Launch ($1999)",
+    recommendedPackage: "Launch ($1,999)",
     demoHref: "/demo/launch",
     imageSrc: "https://img.b2bpic.net/free-photo/traditional-spanish-food-world-tourism-day_23-2149114036.jpg",
     features: [
@@ -38,7 +38,7 @@ const CLIENT_DEMOS: DemoClientNiche[] = [
     niche: "SaaS & AI Platform",
     clientName: "Keel Cloud AI",
     tagline: "Immersive 3D laptop screen zoom & weight-shifting typography for tech leaders.",
-    recommendedPackage: "Pro ($3499)",
+    recommendedPackage: "Pro ($3,499)",
     demoHref: "/demo/pro",
     imageSrc: "https://img.b2bpic.net/free-photo/businessman-working-freelance-with-greenscreen-laptop-company-office-looking-pc-display-with-blank-chroma-key-template-isolated-copyspace-mockup-background_482257-46253.jpg",
     features: [
@@ -52,7 +52,7 @@ const CLIENT_DEMOS: DemoClientNiche[] = [
     niche: "Architecture & Studio",
     clientName: "Apex Design & Build",
     tagline: "Before & after interactive image comparison and visual glass lens showcase.",
-    recommendedPackage: "Pro ($3499)",
+    recommendedPackage: "Pro ($3,499)",
     demoHref: "/demo/pro",
     imageSrc: "https://img.b2bpic.net/free-photo/flat-lay-black-arrows-blue-background-with-copy-space_23-2148459908.jpg",
     features: [
@@ -66,7 +66,7 @@ const CLIENT_DEMOS: DemoClientNiche[] = [
     niche: "E-Commerce Flagship",
     clientName: "Velorn Goods",
     tagline: "Full custom client dashboard, video ad campaigns & mobile app integration.",
-    recommendedPackage: "Pro ($3499)",
+    recommendedPackage: "Pro ($3,499)",
     demoHref: "/demo/pro",
     imageSrc: "https://img.b2bpic.net/free-photo/male-worker-holding-smartphone-with-horizontal-green-screen-business-office-young-adult-working-with-blank-chroma-key-isolated-template-with-mockup-background-mobile-phone-display_482257-40952.jpg",
     features: [
@@ -155,12 +155,12 @@ export default function DemoPreviewSection({
           <div className="mt-6 flex flex-wrap items-center gap-3">
             <ButtonExpand
               variant="primary"
-              text="Explore Launch Demo ($1999)"
+              text="Explore Launch Demo ($1,999)"
               href="/demo/launch"
             />
             <ButtonExpand
               variant="secondary"
-              text="Explore Pro Demo ($3499)"
+              text="Explore Pro Demo ($3,499)"
               href="/demo/pro"
             />
           </div>

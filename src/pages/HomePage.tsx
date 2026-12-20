@@ -194,8 +194,8 @@ export default function HomePage() {
         <MetricsPhotoGrow
           tag="05 / METRICS & GUARANTEE"
           title="From Consultation Call to Launch in 7 Days"
-          imageSrc="photo://creative web developer working at modern dark desk"
-          imageAlt="Casey Consolidated Media 7-day client launch guarantee"
+          imageSrc="https://img.b2bpic.net/free-photo/interior-designer-working-out-office_23-2150379241.jpg"
+          imageAlt="Interior designer working out of the office"
           items={[
             {
               value: 7,

@@ -70,21 +70,21 @@ export default function MaxDemoPage() {
               title: "Custom Portal",
               category: "Web Application",
               description: "Real-time owner controls and client management modules.",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/791a8898-d906-4808-8a0f-f34a3d86b112.webp",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/791a8898-d906-4808-8a0f-f34a3d86b112.webp?_wi=1",
               imageAlt: "Custom portal dashboard"
             },
             {
               title: "App Store Publishing",
               category: "iOS & Android",
               description: "Native swift & kotlin mobile apps fully configured and published.",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/88149443-0bfc-4e33-b4be-806ee87301a0.webp",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/88149443-0bfc-4e33-b4be-806ee87301a0.webp?_wi=2",
               imageAlt: "Mobile application preview"
             },
             {
               title: "AI & Human Video Ads",
               category: "Content Pipeline",
               description: "Fresh cinematic video creatives produced monthly to drive ad leads.",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/d51014d7-19f6-4ed3-9d08-557fd95459c0.webp",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/d51014d7-19f6-4ed3-9d08-557fd95459c0.webp?_wi=2",
               imageAlt: "Video media production"
             }
           ]}
@@ -95,7 +95,7 @@ export default function MaxDemoPage() {
         <MetricsPhotoGrow
           tag="Enterprise Impact Metrics"
           title="Built for Scaling Enterprises"
-          imageSrc="https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/b6fb85b4-f352-4207-b3bd-c1b61fba24a1.webp"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/b6fb85b4-f352-4207-b3bd-c1b61fba24a1.webp?_wi=2"
           imageAlt="Max package metrics dashboard"
           items={[
             { value: 100, suffix: "%", label: "Custom Solution" },

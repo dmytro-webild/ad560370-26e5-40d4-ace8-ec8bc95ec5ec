@@ -31,7 +31,6 @@ const VIEW_TILT = 0.49;
 const OPEN_ANGLE = DISPLAY.lean - VIEW_TILT;
 const CLOSED_ANGLE = Math.PI / 2 + DISPLAY.lean;
 const DISTANCE = 3.4;
-const OPEN_AT = 0.7;
 const SCREEN_RATIO = DISPLAY.width / DISPLAY.height;
 const CORNER = 0.012;
 
@@ -172,39 +171,116 @@ const LaptopScroll = ({ title, tag, imageSrc, videoSrc, imageAlt = "", className
     let loaded = false;
     let dead = false;
     let inView = true;
-    let drawn = -1;
+    let lastOpened = -1;
+    let lastZoom = -1;
     let lastDraw = 0;
     let videoFrame = 0;
 
-    const draw = (opened: number) => {
+    const draw = (opened: number, zoom: number) => {
       if (!renderer || !loaded) return;
-      drawn = opened;
+      lastOpened = opened;
+      lastZoom = zoom;
+
       lid.rotation.x = mix(CLOSED_ANGLE, OPEN_ANGLE, opened);
-      displayMaterial.color.setScalar(smooth(range(opened, 0.2, 0.8)));
+      displayMaterial.color.setScalar(smooth(range(opened, 0.15, 0.75)));
+
+      const stageWidth = stage.clientWidth;
+      const stageHeight = stage.clientHeight;
+      const portrait = stageWidth < stageHeight;
+      const baseHinge = stageHeight * (reduce ? 0.74 : portrait ? 0.6 : 0.62);
+      const defaultHingeOffset = stageHeight / 2 - baseHinge;
+
+      if (zoom > 0) {
+        lid.rotation.x = OPEN_ANGLE;
+        world.updateMatrixWorld(true);
+        display.updateMatrixWorld(true);
+        const displayWorld = new THREE.Vector3();
+        display.getWorldPosition(displayWorld);
+
+        const fovRad = THREE.MathUtils.degToRad(camera.fov);
+        const viewH = 2 * Math.tan(fovRad / 2);
+        const viewW = viewH * camera.aspect;
+        const targetDist = Math.min(DISPLAY.height / viewH, DISPLAY.width / viewW) * 0.98;
+
+        const targetZ = displayWorld.z + targetDist;
+        const targetY = displayWorld.y;
+        const targetX = displayWorld.x;
+
+        camera.position.x = mix(0, targetX, zoom);
+        camera.position.y = mix(0, targetY, zoom);
+        camera.position.z = mix(DISTANCE, targetZ, zoom);
+
+        const currentHinge = mix(defaultHingeOffset, 0, zoom);
+        camera.setViewOffset(stageWidth, stageHeight, 0, currentHinge, stageWidth, stageHeight);
+        camera.updateMatrixWorld();
+      } else {
+        camera.position.set(0, 0, DISTANCE);
+        camera.setViewOffset(stageWidth, stageHeight, 0, defaultHingeOffset, stageWidth, stageHeight);
+        camera.updateMatrixWorld();
+      }
+
       renderer.render(scene, camera);
+    };
+
+    const updateScreenPosition = (opened: number, zoom: number) => {
+      const stageWidth = stage.clientWidth;
+      const stageHeight = stage.clientHeight;
+      display.updateMatrixWorld(true);
+      camera.updateMatrixWorld();
+
+      const corner = (x: number, y: number) => display.localToWorld(new THREE.Vector3((x * DISPLAY.width) / 2, (y * DISPLAY.height) / 2, 0)).project(camera);
+      const a = corner(-1, 1);
+      const b = corner(1, -1);
+
+      let width = ((b.x - a.x) / 2) * stageWidth;
+      let height = ((a.y - b.y) / 2) * stageHeight;
+      let left = ((a.x + 1) / 2) * stageWidth;
+      let top = ((1 - a.y) / 2) * stageHeight;
+      let radius = (CORNER / DISPLAY.width) * width;
+
+      if (zoom > 0.85) {
+        const t = smooth(range(zoom, 0.85, 1.0));
+        left = mix(left, 0, t);
+        top = mix(top, 0, t);
+        width = mix(width, stageWidth, t);
+        height = mix(height, stageHeight, t);
+        radius = mix(radius, 0, t);
+      }
+
+      screen.style.left = `${left.toFixed(2)}px`;
+      screen.style.top = `${top.toFixed(2)}px`;
+      screen.style.width = `${width.toFixed(2)}px`;
+      screen.style.height = `${height.toFixed(2)}px`;
+      screen.style.borderRadius = `${radius.toFixed(2)}px`;
+
+      const settled = loaded ? range(opened, 0.25, 0.55) : 0;
+      screen.style.opacity = String(renderer ? settled : opened);
     };
 
     const render = () => {
       const travel = section.offsetHeight - stage.offsetHeight;
       const progress = reduce ? 1 : clamp01(-section.getBoundingClientRect().top / Math.max(1, travel));
-      const opened = smooth(range(progress, 0, OPEN_AT));
-      const faded = reduce ? 0 : range(progress, 0.07, 0.33);
+      const opened = smooth(range(progress, 0, 0.35));
+      const zoom = reduce ? 0 : smooth(range(progress, 0.35, 0.88));
+      const faded = reduce ? 0 : range(progress, 0.05, 0.28);
 
       heading.style.opacity = String(1 - faded);
       heading.style.transform = `translate3d(0, ${(-faded * 4).toFixed(3)}rem, 0)`;
       canvas.style.opacity = loaded ? "1" : "0";
 
-      if (inView && opened !== drawn) {
+      if (inView && (opened !== lastOpened || zoom !== lastZoom)) {
         const now = performance.now();
         if (renderer && now - lastDraw < 80 && budget.measure(now - lastDraw)) {
           renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2) * budget.scale());
         }
         lastDraw = now;
-        draw(opened);
+        draw(opened, zoom);
       }
 
+      updateScreenPosition(opened, zoom);
+
       if (video && !reduce) {
-        const open = opened > 0.6;
+        const open = opened > 0.4;
         if (open && video.paused) {
           video.currentTime = 0;
           void video.play().catch(() => {});
@@ -213,9 +289,6 @@ const LaptopScroll = ({ title, tag, imageSrc, videoSrc, imageAlt = "", className
           video.currentTime = 0;
         }
       }
-
-      const settled = loaded ? range(progress, OPEN_AT, OPEN_AT + 0.05) : 0;
-      screen.style.opacity = String(renderer ? settled : opened);
     };
 
     const measure = () => {
@@ -231,19 +304,11 @@ const LaptopScroll = ({ title, tag, imageSrc, videoSrc, imageAlt = "", className
       camera.updateMatrixWorld();
       lid.rotation.x = OPEN_ANGLE;
       world.updateMatrixWorld(true);
-      const corner = (x: number, y: number) => display.localToWorld(new THREE.Vector3((x * DISPLAY.width) / 2, (y * DISPLAY.height) / 2, 0)).project(camera);
-      const a = corner(-1, 1);
-      const b = corner(1, -1);
-      const width = ((b.x - a.x) / 2) * stageWidth;
-      screen.style.left = `${((a.x + 1) / 2) * stageWidth}px`;
-      screen.style.top = `${((1 - a.y) / 2) * stageHeight}px`;
-      screen.style.width = `${width}px`;
-      screen.style.height = `${((a.y - b.y) / 2) * stageHeight}px`;
-      screen.style.borderRadius = `${(CORNER / DISPLAY.width) * width}px`;
 
       renderer?.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2) * budget.scale());
       renderer?.setSize(stageWidth, stageHeight, false);
-      drawn = -1;
+      lastOpened = -1;
+      lastZoom = -1;
       render();
     };
 
@@ -259,7 +324,8 @@ const LaptopScroll = ({ title, tag, imageSrc, videoSrc, imageAlt = "", className
       texture.needsUpdate = true;
       displayMaterial.map = texture;
       displayMaterial.needsUpdate = true;
-      drawn = -1;
+      lastOpened = -1;
+      lastZoom = -1;
       render();
     };
     const mediaEvent = video ? "loadeddata" : "load";
@@ -267,8 +333,7 @@ const LaptopScroll = ({ title, tag, imageSrc, videoSrc, imageAlt = "", className
     if (video ? video.readyState >= 2 : (media as HTMLImageElement).complete) showMedia();
 
     const playFrame = () => {
-      const opened = drawn;
-      if (inView && opened > 0.2 && Number(screen.style.opacity) < 1) draw(opened);
+      if (inView && lastOpened > 0.2 && Number(screen.style.opacity) < 1) draw(lastOpened, lastZoom);
       videoFrame = video?.requestVideoFrameCallback?.(playFrame) ?? 0;
     };
     if (video && !reduce) videoFrame = video.requestVideoFrameCallback?.(playFrame) ?? 0;
@@ -305,7 +370,8 @@ const LaptopScroll = ({ title, tag, imageSrc, videoSrc, imageAlt = "", className
           await renderer.compileAsync(scene, camera);
           if (dead) return;
           loaded = true;
-          drawn = -1;
+          lastOpened = -1;
+          lastZoom = -1;
           render();
           ready();
         })
@@ -350,7 +416,7 @@ const LaptopScroll = ({ title, tag, imageSrc, videoSrc, imageAlt = "", className
   }, [imageSrc, videoSrc, ready]);
 
   return (
-    <section ref={sectionRef} className={cn("relative h-[195svh] w-full md:h-[220svh] motion-reduce:h-svh", className)}>
+    <section ref={sectionRef} className={cn("relative h-[260svh] w-full md:h-[300svh] motion-reduce:h-svh", className)}>
       <div ref={stageRef} className="sticky top-0 h-svh w-full overflow-clip">
         <div ref={titleRef} className="absolute inset-x-[6vw] top-[20svh] text-center md:top-[15svh] motion-reduce:top-[7svh]">
           {tag && (
@@ -363,12 +429,52 @@ const LaptopScroll = ({ title, tag, imageSrc, videoSrc, imageAlt = "", className
           </h2>
         </div>
         <canvas ref={canvasRef} aria-hidden="true" className="pointer-events-none absolute inset-0 h-full w-full opacity-0" />
-        <div ref={screenRef} className="absolute overflow-hidden opacity-0">
-          {videoSrc ? (
-            <video src={videoSrc} crossOrigin="anonymous" aria-label={imageAlt || title} muted loop playsInline preload="auto" className="h-full w-full object-cover" />
-          ) : (
-            <img src={imageSrc} crossOrigin="anonymous" alt={imageAlt} draggable={false} className="h-full w-full object-cover" />
-          )}
+        <div ref={screenRef} className="absolute overflow-hidden opacity-0 shadow-2xl">
+          <div className="absolute inset-0 z-0">
+            {videoSrc ? (
+              <video src={videoSrc} crossOrigin="anonymous" aria-label={imageAlt || title} muted loop playsInline preload="auto" className="h-full w-full object-cover" />
+            ) : (
+              <img src={imageSrc} crossOrigin="anonymous" alt={imageAlt} draggable={false} className="h-full w-full object-cover" />
+            )}
+            <div className="absolute inset-0 bg-gradient-to-t from-background via-background/60 to-black/70" />
+          </div>
+
+          <div className="relative z-10 flex h-full w-full flex-col justify-between p-3 sm:p-6 text-foreground font-[family-name:var(--font-body)]">
+            <div className="flex items-center justify-between border-b border-foreground/15 pb-2.5 backdrop-blur-md bg-background/80 px-3.5">
+              <div className="flex items-center space-x-2">
+                <span className="relative flex h-2 w-2">
+                  <span className="animate-ping absolute inline-flex h-full w-full bg-accent opacity-75"></span>
+                  <span className="relative inline-flex h-2 w-2 bg-accent"></span>
+                </span>
+                <span className="font-[family-name:var(--font-label)] text-[10px] sm:text-xs uppercase tracking-[var(--label-tracking)] text-accent font-medium">
+                  CASEY CONSOLIDATED MEDIA
+                </span>
+              </div>
+              <span className="hidden sm:inline-block text-[10px] font-[family-name:var(--font-label)] uppercase text-muted-foreground tracking-[var(--label-tracking)]">
+                Live Interactive Experience
+              </span>
+            </div>
+
+            <div className="my-auto text-center px-4 py-6 max-w-xl mx-auto">
+              <span className="inline-block px-3 py-1 mb-3 text-[10px] sm:text-xs font-[family-name:var(--font-label)] bg-accent/10 text-accent border border-accent/30 uppercase tracking-[var(--label-tracking)]">
+                Scroll to Enter Website
+              </span>
+              <h3 className="text-xl sm:text-3xl lg:text-4xl font-normal tracking-[-0.045em] text-foreground mb-3 font-[family-name:var(--font-heading)]">
+                Website Experience Inside 3D Display
+              </h3>
+              <p className="text-[11px] sm:text-xs md:text-sm text-muted-foreground max-w-md mx-auto leading-relaxed">
+                Explore our digital packages, media creation, and national video production solutions below.
+              </p>
+            </div>
+
+            <div className="flex items-center justify-between pt-2.5 border-t border-foreground/15 px-3.5 text-[10px] sm:text-xs font-[family-name:var(--font-label)] text-muted-foreground">
+              <div className="flex items-center space-x-2">
+                <span className="text-accent animate-bounce">↓</span>
+                <span>Transitioning to site packages</span>
+              </div>
+              <span className="text-accent uppercase tracking-[var(--label-tracking)]">Full Site Portal</span>
+            </div>
+          </div>
         </div>
       </div>
     </section>

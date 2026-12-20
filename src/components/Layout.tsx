@@ -7,7 +7,7 @@ export default function Layout() {
     <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground" data-button="default" data-card="filled" data-pattern="none">
       <header data-webild-section="Header">
         <NavbarMenuPill
-          brand="Casey Consolidated LLC"
+          brand="Casey Consolidated Media"
           navItems={[
             {
               name: "Services",
@@ -41,7 +41,7 @@ export default function Layout() {
       </main>
       <footer data-webild-section="Footer" id="footer" data-section="footer" className="relative z-[45]">
         <FooterWordmarkLanding
-          brand="Casey Consolidated LLC"
+          brand="Casey Consolidated Media"
           links={[
             {
               text: "Services",
@@ -60,8 +60,8 @@ export default function Layout() {
               href: "#contact"
             }
           ]}
-          tagline="See your site before you pay. Clean, fast websites and video ads in Denver."
-          copyright="© 2026 Casey Consolidated LLC. All rights reserved."
+          tagline="See your site before you pay. Clean, fast websites and video ads for ambitious companies."
+          copyright="© 2026 Casey Consolidated Media. All rights reserved."
         />
       </footer>
     </div>

@@ -37,7 +37,7 @@ export default function LaunchDemoPage() {
               Included in the Launch Package
             </h2>
             <p className="text-[length:var(--text-body)] text-muted-foreground max-w-2xl">
-              Everything required to establish an immediate high-converting web presence in Denver.
+              Everything required to establish an immediate high-converting web presence for your business.
             </p>
           </div>
         </div>

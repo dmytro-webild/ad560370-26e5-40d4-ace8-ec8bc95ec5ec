@@ -1,6 +1,7 @@
 import HeroShapeSplit from "@/components/sections/hero/HeroShapeSplit";
 import ServicesGhostList from "@/components/sections/features/ServicesGhostList";
 import PricingScopeColumns from "@/components/sections/pricing/PricingScopeColumns";
+import DemoPreviewSection from "@/components/sections/demo/DemoPreviewSection";
 import GalleryWordPanels from "@/components/sections/gallery/GalleryWordPanels";
 import MetricsPhotoGrow from "@/components/sections/metrics/MetricsPhotoGrow";
 import FaqHairlineIndex from "@/components/sections/faq/FaqHairlineIndex";
@@ -95,15 +96,21 @@ export default function HomePage() {
         />
       </div>
 
+      {/* Component: Client Demo Previews & Feature Integration */}
+      <div id="demo-previews" data-webild-section="DemoPreviewSection" data-webild-section-id="DemoPreviewSection-1" data-section="demo" className="relative z-[45]">
+        <DemoPreviewSection />
+      </div>
+
       <div id="pricing" data-webild-section="PricingScopeColumns" data-webild-section-id="PricingScopeColumns-1" data-section="pricing" className="relative z-[45]">
         <PricingScopeColumns
           tag="Packages"
-          title="Three Website Packages"
+          title="Website Packages"
           description="Select the level that fits your business needs. Preview live interactive demo sites for each package below."
           items={[
             {
               title: "Launch",
               description: "Launch Website Package — Live Interactive Template Demo",
+              price: "$1999",
               specs: [
                 {
                   label: "Design",
@@ -131,6 +138,7 @@ export default function HomePage() {
             {
               title: "Pro",
               description: "Pro Website Package — Live Interactive Template Demo",
+              price: "$3499",
               specs: [
                 {
                   label: "Design",
@@ -152,33 +160,6 @@ export default function HomePage() {
               demoHref: "/demo/pro",
               button: {
                 text: "Select Pro",
-                href: "#contact"
-              }
-            },
-            {
-              title: "Max",
-              description: "Max Website Package — Live Interactive Template Demo",
-              specs: [
-                {
-                  label: "Design",
-                  value: "Full scale build"
-                },
-                {
-                  label: "Performance",
-                  value: "Advanced integrations"
-                },
-                {
-                  label: "Optimization",
-                  value: "Owner dashboard"
-                },
-                {
-                  label: "Review",
-                  value: "Extended support"
-                }
-              ],
-              demoHref: "/demo/max",
-              button: {
-                text: "Select Max",
                 href: "#contact"
               }
             }

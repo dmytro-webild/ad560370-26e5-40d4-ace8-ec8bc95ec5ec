@@ -3,6 +3,7 @@ import { motion, useReducedMotion } from "motion/react";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
 import { useKitMotion } from "@/components/kit/kitMotion";
+import ButtonExpand from "@/components/buttons/ButtonExpand";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
@@ -29,19 +30,50 @@ type PricingScopeColumnsProps = {
 
 const PricingScopeColumns = ({
   tag = "09 / Packages",
-  title = "Clear scope. Fixed deliverables.",
-  description = "Choose a starting point. We shape the brief, define the deliverables and build something worth noticing.",
+  title = "Three Website Packages",
+  description = "Select the level that fits your business needs. Preview live interactive demo sites for each package below.",
   items = [
     {
       title: "Launch",
-      description: "A sharp first impression for a new venture.",
+      description: "Launch Website Package — Live Interactive Template Demo",
+      price: "$1,499",
+      period: "One-Time Payment",
       specs: [
-        { label: "Scope", value: "Up to 3 key pages" },
-        { label: "Timeline", value: "2 to 3 weeks" },
-        { label: "Motion", value: "Essential interactions" },
-        { label: "Development", value: "Build included" },
+        { label: "Design", value: "Modern design" },
+        { label: "Performance", value: "Fast performance" },
+        { label: "Optimization", value: "Mobile optimized" },
+        { label: "Review", value: "100% human reviewed" },
       ],
-      button: { text: "Discuss your project", href: "#contact" },
+      demoHref: "/demo/launch",
+      button: { text: "Select Launch", href: "#contact" },
+    },
+    {
+      title: "Pro",
+      description: "Pro Website Package — Live Interactive Template Demo",
+      price: "$2,999",
+      period: "One-Time Payment",
+      specs: [
+        { label: "Design", value: "Custom UI elements" },
+        { label: "Performance", value: "SEO focused" },
+        { label: "Optimization", value: "Priority testing" },
+        { label: "Review", value: "Advanced features" },
+      ],
+      demoHref: "/demo/pro",
+      button: { text: "Select Pro", href: "#contact" },
+    },
+    {
+      title: "Max",
+      description: "Max Website Package — Live Interactive Template Demo",
+      price: "$4,999",
+      period: "One-Time Payment",
+      specs: [
+        { label: "Design", value: "Full scale build" },
+        { label: "Performance", value: "Advanced integrations" },
+        { label: "Optimization", value: "Owner dashboard" },
+        { label: "Review", value: "Extended support" },
+      ],
+      demoHref: "/demo/max",
+      button: { text: "Select Max", href: "#contact" },
     },
   ],
   ariaLabel,
@@ -50,7 +82,6 @@ const PricingScopeColumns = ({
   const reduce = useReducedMotion() ?? false;
   const kit = useKitMotion();
   const words = title ? title.split(/\s+/) : [];
-  const labelSteps = tag.length;
 
   return (
     <section
@@ -58,21 +89,22 @@ const PricingScopeColumns = ({
       className={cn("relative py-[var(--section-space)] text-foreground", className)}
     >
       <div className="kit-glass mx-auto flex w-[var(--container)] flex-col p-[1.375rem] lg:p-[clamp(2rem,3vw,3rem)]">
+        
+        {/* Clickable Section Tag Button */}
         <div className="flex items-center gap-[0.875rem]">
-          <motion.p
-            initial={reduce ? false : { clipPath: "inset(0% 100% 0% 0%)" }}
-            whileInView={{ clipPath: "inset(0% 0% 0% 0%)" }}
-            viewport={{ once: true }}
-            transition={{ duration: labelSteps * 0.02, ease: (t: number) => Math.ceil(t * labelSteps) / labelSteps }}
-            className="whitespace-nowrap font-[family-name:var(--font-label)] text-[length:var(--text-label)] uppercase leading-[1.5]"
+          <a
+            href="#contact"
+            className="group inline-flex items-center gap-2 rounded-full border border-border bg-card px-4 py-1.5 font-mono text-[length:var(--text-label)] uppercase leading-[1.5] text-foreground transition-all hover:border-accent hover:bg-card/80 focus:outline-none focus:ring-2 focus:ring-accent cursor-pointer"
           >
-            {tag}
-          </motion.p>
+            <span className="size-2 rounded-full bg-accent" />
+            <span>{tag}</span>
+            <span className="text-muted-foreground group-hover:text-accent font-sans">→</span>
+          </a>
         </div>
 
         <div className="mt-[1.75rem] lg:mt-[2.5rem]">
           <div className="flex min-w-0 flex-col gap-[1.5rem] lg:flex-row lg:items-end lg:justify-between lg:gap-[3rem]">
-            <h2 className="max-w-[9em] text-balance text-[length:var(--text-h2)] [overflow-wrap:anywhere]">
+            <h2 className="max-w-[12em] text-balance text-[length:var(--text-h2)] [overflow-wrap:anywhere]">
               {words.map((word, i) => (
                 <Fragment key={i}>
                   <div className="-mb-[0.15em] inline-block overflow-hidden pb-[0.15em] align-bottom">
@@ -80,7 +112,7 @@ const PricingScopeColumns = ({
                       initial={reduce ? false : { y: "110%" }}
                       whileInView={{ y: "0%" }}
                       viewport={{ once: true }}
-                      transition={{ duration: kit.base, ease: kit.ease, delay: labelSteps * 0.02 + i * 0.04 }}
+                      transition={{ duration: kit.base, ease: kit.ease, delay: i * 0.04 }}
                       className="inline-block"
                     >
                       {word}
@@ -104,57 +136,93 @@ const PricingScopeColumns = ({
           </div>
         </div>
 
-        <ul className="mt-[clamp(1.5rem,3vw,3rem)] grid grid-cols-1 gap-[0.75rem] lg:grid-cols-[repeat(auto-fit,minmax(16rem,1fr))] lg:gap-[1rem]">
-          {items.map((item, index) => (
-            <motion.li
-              key={index}
-              initial={reduce ? false : "hide"}
-              whileInView="show"
-              viewport={{ once: true, margin: "0px 0px -8% 0px" }}
-              className="h-full"
-            >
-              <motion.div
-                variants={{
-                  hide: { clipPath: "inset(100% 0% 0% 0%)" },
-                  show: { clipPath: "inset(0% 0% 0% 0%)", transition: { duration: kit.slow, ease: kit.ease, delay: index * 0.08 } },
-                }}
-                className="kit-card flex h-full flex-col p-[clamp(1.25rem,1.8vw,1.5rem)] [container-type:inline-size]"
+        <ul className="mt-[clamp(1.5rem,3vw,3rem)] grid grid-cols-1 gap-[1rem] lg:grid-cols-3">
+          {items.map((item, index) => {
+            const priceDisplay = item.price || (index === 0 ? "$1,499" : index === 1 ? "$2,999" : "$4,999");
+            const periodDisplay = item.period || "One-Time Payment";
+            const demoHref = item.demoHref || (index === 0 ? "/demo/launch" : index === 1 ? "/demo/pro" : "/demo/max");
+
+            return (
+              <motion.li
+                key={index}
+                initial={reduce ? false : "hide"}
+                whileInView="show"
+                viewport={{ once: true, margin: "0px 0px -8% 0px" }}
+                className="h-full"
               >
-                <h3 className="text-balance text-[length:var(--text-h3)] leading-[1.1] [overflow-wrap:anywhere]">{item.title}</h3>
-                {item.description && <p className="mt-[1rem] text-[length:var(--text-body)] leading-[1.5] text-muted-foreground">{item.description}</p>}
-                {item.price && <p className="mt-[clamp(2rem,3vw,3rem)] whitespace-nowrap text-[length:min(var(--text-h2),17cqi)] leading-[1] tracking-[var(--heading-tracking)]">{item.price}</p>}
-                {item.period && <p className="mt-[0.75rem] whitespace-nowrap font-[family-name:var(--font-label)] text-[length:var(--text-label)] uppercase leading-[1.5] text-muted-foreground">{item.period}</p>}
-                {item.specs && item.specs.length > 0 && (
-                  <ul className="mt-[clamp(1.75rem,2.5vw,2.5rem)] flex flex-col gap-[1.5rem] border-t border-border pt-[1.5rem]">
-                    {item.specs.map((spec, s) => (
-                      <li key={s} className="flex flex-col gap-[0.5rem]">
-                        <p className="font-[family-name:var(--font-label)] text-[length:var(--text-label)] uppercase leading-[1.5] text-muted-foreground">{spec.label}</p>
-                        <p className="text-[length:var(--text-body)] leading-[1.4] [overflow-wrap:anywhere]">{spec.value}</p>
-                      </li>
-                    ))}
-                  </ul>
-                )}
-                <div className="mt-auto pt-[clamp(2rem,3vw,2.5rem)] flex flex-col gap-2">
-                  {item.demoHref && (
-                    <a href={item.demoHref} className="btn-primary w-full justify-between !px-[1.25rem] !py-[0.875rem]">
-                      <span className="btn-label">View Demo Site</span>
-                      <svg aria-hidden="true" viewBox="0 0 12 12" className="size-[0.75rem]" fill="none" stroke="currentColor" strokeWidth="1.3">
-                        <path d="M2.5 9.5l7-7M4 2.5h5.5V8" />
-                      </svg>
-                    </a>
+                <motion.div
+                  variants={{
+                    hide: { clipPath: "inset(100% 0% 0% 0%)" },
+                    show: { clipPath: "inset(0% 0% 0% 0%)", transition: { duration: kit.slow, ease: kit.ease, delay: index * 0.08 } },
+                  }}
+                  className="kit-card flex h-full flex-col p-[clamp(1.25rem,1.8vw,1.75rem)] border border-border/80 hover:border-accent/60 transition-colors"
+                >
+                  <div className="flex items-center justify-between">
+                    <h3 className="text-balance text-[length:var(--text-h3)] font-semibold leading-[1.1]">{item.title}</h3>
+                    <span className="rounded-full bg-accent/20 px-3 py-1 font-mono text-xs uppercase font-semibold text-accent">
+                      Package
+                    </span>
+                  </div>
+
+                  {item.description && (
+                    <p className="mt-[0.75rem] text-sm leading-[1.5] text-muted-foreground">{item.description}</p>
                   )}
-                  {item.button && (
-                    <a href={item.button.href} className="btn-secondary w-full justify-between !px-[1.25rem] !py-[0.875rem]">
-                      <span className="btn-label">{item.button.text}</span>
-                      <svg aria-hidden="true" viewBox="0 0 12 12" className="size-[0.75rem]" fill="none" stroke="currentColor" strokeWidth="1.3">
-                        <path d="M2.5 9.5l7-7M4 2.5h5.5V8" />
-                      </svg>
-                    </a>
+
+                  {/* Prominent Price Tag - Always Visible */}
+                  <div className="mt-[1.5rem] rounded-xl border border-accent/30 bg-accent/10 p-4 text-center">
+                    <p className="text-[length:var(--text-h2)] font-bold leading-[1] text-accent tracking-[var(--heading-tracking)]">
+                      {priceDisplay}
+                    </p>
+                    <p className="mt-1 font-mono text-[length:var(--text-label)] uppercase leading-[1.5] text-muted-foreground">
+                      {periodDisplay}
+                    </p>
+                  </div>
+
+                  {/* Clickable Info Specs Elements */}
+                  {item.specs && item.specs.length > 0 && (
+                    <ul className="mt-[1.5rem] flex flex-col gap-[0.75rem] border-t border-border pt-[1.25rem]">
+                      {item.specs.map((spec, s) => (
+                        <li key={s}>
+                          <a
+                            href={demoHref}
+                            className="group flex items-center justify-between rounded-lg border border-border/40 bg-card/60 p-2.5 transition-all hover:border-accent/80 hover:bg-card focus:outline-none focus:ring-2 focus:ring-accent cursor-pointer"
+                          >
+                            <span className="font-mono text-xs uppercase text-muted-foreground group-hover:text-foreground">
+                              {spec.label}
+                            </span>
+                            <div className="flex items-center gap-1.5">
+                              <span className="text-xs font-medium text-foreground group-hover:text-accent">
+                                {spec.value}
+                              </span>
+                              <span className="text-xs text-muted-foreground group-hover:text-accent group-hover:translate-x-0.5 transition-transform">
+                                →
+                              </span>
+                            </div>
+                          </a>
+                        </li>
+                      ))}
+                    </ul>
                   )}
-                </div>
-              </motion.div>
-            </motion.li>
-          ))}
+
+                  {/* Component 4: Expand Button Action Controls */}
+                  <div className="mt-auto pt-[1.75rem] flex flex-col gap-3">
+                    <ButtonExpand
+                      text="View Demo Site"
+                      href={demoHref}
+                      className="w-full justify-between"
+                    />
+                    {item.button && (
+                      <ButtonExpand
+                        text={item.button.text}
+                        href={item.button.href}
+                        className="w-full justify-between bg-secondary text-secondary-foreground"
+                      />
+                    )}
+                  </div>
+                </motion.div>
+              </motion.li>
+            );
+          })}
         </ul>
       </div>
     </section>

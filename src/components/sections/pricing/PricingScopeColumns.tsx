@@ -206,18 +206,20 @@ const PricingScopeColumns = ({
 
                   {/* Component 4: Expand Button Action Controls */}
                   <div className="mt-auto pt-[1.75rem] flex flex-col gap-3">
+                    {item.button && (
+                      <ButtonExpand
+                        variant="primary"
+                        text={item.button.text}
+                        href={item.button.href}
+                        className="w-full justify-between"
+                      />
+                    )}
                     <ButtonExpand
+                      variant="secondary"
                       text="View Demo Site"
                       href={demoHref}
                       className="w-full justify-between"
                     />
-                    {item.button && (
-                      <ButtonExpand
-                        text={item.button.text}
-                        href={item.button.href}
-                        className="w-full justify-between bg-secondary text-secondary-foreground"
-                      />
-                    )}
                   </div>
                 </motion.div>
               </motion.li>

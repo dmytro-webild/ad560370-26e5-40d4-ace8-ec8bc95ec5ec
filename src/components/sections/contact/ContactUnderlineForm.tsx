@@ -144,6 +144,7 @@ const ContactUnderlineForm = ({
                 className="pt-[0.5rem]"
               >
                 <ButtonExpand
+                  variant="accent"
                   text={btnText}
                   type="submit"
                   disabled={form.sent || form.sending}

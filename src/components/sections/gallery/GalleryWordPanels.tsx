@@ -143,7 +143,7 @@ function Header({ label, title, kit, reduce }: { label: string; title: string; k
       </div>
 
       <div className="shrink-0">
-        <ButtonExpand text="View All Package Demos" href="#pricing" />
+        <ButtonExpand variant="accent" text="View All Package Demos" href="#pricing" />
       </div>
     </div>
   );

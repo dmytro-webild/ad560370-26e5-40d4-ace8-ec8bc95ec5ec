@@ -473,7 +473,7 @@ const LaptopScroll = ({ title, tag, imageSrc, videoSrc, imageAlt = "", className
               </p>
               <div className="flex flex-wrap justify-center gap-3">
                 <ButtonExpand text="View Packages" href="#pricing" variant="accent" />
-                <ButtonExpand text="Explore Video Ads" href="#gallery" variant="glass" />
+                <ButtonExpand text="Explore Video Ads" href="#pricing" variant="glass" />
               </div>
             </div>
 

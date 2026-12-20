@@ -10,6 +10,10 @@ export default function Layout() {
           brand="Casey Consolidated Media"
           navItems={[
             {
+              name: "Pricing",
+              href: "#pricing"
+            },
+            {
               name: "Services",
               href: "#services"
             },
@@ -20,14 +24,6 @@ export default function Layout() {
             {
               name: "Demo Previews",
               href: "#demo-previews"
-            },
-            {
-              name: "Pricing",
-              href: "#pricing"
-            },
-            {
-              name: "Work",
-              href: "#gallery"
             },
             {
               name: "Process",
@@ -52,6 +48,10 @@ export default function Layout() {
           brand="Casey Consolidated Media"
           links={[
             {
+              text: "Pricing",
+              href: "#pricing"
+            },
+            {
               text: "Services",
               href: "#services"
             },
@@ -62,14 +62,6 @@ export default function Layout() {
             {
               text: "Demo Previews",
               href: "#demo-previews"
-            },
-            {
-              text: "Pricing",
-              href: "#pricing"
-            },
-            {
-              text: "Work",
-              href: "#gallery"
             },
             {
               text: "Contact",

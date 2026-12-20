@@ -3,13 +3,11 @@ import ServicesGhostList from "@/components/sections/features/ServicesGhostList"
 import AboutFounderSection from "@/components/sections/about/AboutFounderSection";
 import PricingScopeColumns from "@/components/sections/pricing/PricingScopeColumns";
 import DemoPreviewSection from "@/components/sections/demo/DemoPreviewSection";
-import GalleryWordPanels from "@/components/sections/gallery/GalleryWordPanels";
 import MetricsPhotoGrow from "@/components/sections/metrics/MetricsPhotoGrow";
 import FaqHairlineIndex from "@/components/sections/faq/FaqHairlineIndex";
 import ContactUnderlineForm from "@/components/sections/contact/ContactUnderlineForm";
 import NameWipeLoader from "@/components/showcase/NameWipeLoader";
 import LaptopScroll from "@/components/showcase/LaptopScroll";
-import LiquidGlassCarousel from "@/components/showcase/LiquidGlassCarousel";
 
 export default function HomePage() {
   return (
@@ -17,6 +15,61 @@ export default function HomePage() {
       <NameWipeLoader
         name="Casey Consolidated Media"
       />
+
+      {/* Pricing Package Options — First thing viewable on top */}
+      <div id="pricing" data-webild-section="PricingScopeColumns" data-webild-section-id="PricingScopeColumns-1" data-section="pricing" className="relative z-[45]">
+        <PricingScopeColumns
+          tag="Packages"
+          title="Website Packages"
+          description="Select the level that fits your business needs. Preview live interactive demo sites for each package below."
+          items={[
+            {
+              title: "Launch",
+              description: "Launch Package — Clean fast website, mobile app platform, and video ad setup delivered in 7 days.",
+              price: "$1,999",
+              period: "1-Time Payment or $199/mo (12-Month Flex)",
+              specs: [
+                { label: "Web Platform", value: "Custom Fast Website" },
+                { label: "Mobile Apps", value: "Responsive Web & Mobile" },
+                { label: "Video Ads", value: "Promotional Ad Included" },
+                { label: "1-Time Option", value: "$1,999 Pay Once" },
+                { label: "12-Mo Flex Option", value: "$199/mo (12-Month Flex)" },
+                { label: "Turnaround", value: "7 Days Guaranteed" },
+                { label: "Guarantee", value: "100% Money Back If Late" },
+                { label: "Code Review", value: "100% Human Reviewed" },
+                { label: "Consultation", value: "Call with Zach Included" }
+              ],
+              demoHref: "/demo/launch",
+              button: {
+                text: "Book Launch Consultation",
+                href: "#contact"
+              }
+            },
+            {
+              title: "Pro",
+              description: "Pro Package — Custom UI/3D elements, native iOS & Android apps, and monthly video ad campaigns.",
+              price: "$3,499",
+              period: "1-Time Payment or $349/mo (12-Month Flex)",
+              specs: [
+                { label: "Web Platform", value: "Custom 3D & Motion Site" },
+                { label: "Mobile Apps", value: "Native iOS & Android Apps" },
+                { label: "Video Ads", value: "Monthly Video Ad Suite" },
+                { label: "1-Time Option", value: "$3,499 Pay Once" },
+                { label: "12-Mo Flex Option", value: "$349/mo (12-Month Flex)" },
+                { label: "Turnaround", value: "7 Days Guaranteed" },
+                { label: "Guarantee", value: "100% Money Back If Late" },
+                { label: "Code Review", value: "100% Human Reviewed" },
+                { label: "Consultation", value: "Strategy Session Included" }
+              ],
+              demoHref: "/demo/pro",
+              button: {
+                text: "Book Pro Consultation",
+                href: "#contact"
+              }
+            }
+          ]}
+        />
+      </div>
 
       <div id="hero" data-webild-section="HeroShapeSplit" data-webild-section-id="HeroShapeSplit-1" data-section="hero" className="relative z-[45]">
         <HeroShapeSplit
@@ -83,105 +136,6 @@ export default function HomePage() {
       {/* Component: Client Demo Previews & Feature Integration */}
       <div id="demo-previews" data-webild-section="DemoPreviewSection" data-webild-section-id="DemoPreviewSection-1" data-section="demo" className="relative z-[45]">
         <DemoPreviewSection />
-      </div>
-
-      <div id="pricing" data-webild-section="PricingScopeColumns" data-webild-section-id="PricingScopeColumns-1" data-section="pricing" className="relative z-[45]">
-        <PricingScopeColumns
-          tag="Packages"
-          title="Website Packages"
-          description="Select the level that fits your business needs. Preview live interactive demo sites for each package below."
-          items={[
-            {
-              title: "Launch",
-              description: "Launch Package — Clean fast website, mobile app platform, and video ad setup delivered in 7 days.",
-              price: "$1,999",
-              period: "1-Time Payment or $199/mo (12-Month Flex)",
-              specs: [
-                { label: "Web Platform", value: "Custom Fast Website" },
-                { label: "Mobile Apps", value: "Responsive Web & Mobile" },
-                { label: "Video Ads", value: "Promotional Ad Included" },
-                { label: "1-Time Option", value: "$1,999 Pay Once" },
-                { label: "12-Mo Flex Option", value: "$199/mo (12-Month Flex)" },
-                { label: "Turnaround", value: "7 Days Guaranteed" },
-                { label: "Guarantee", value: "100% Money Back If Late" },
-                { label: "Code Review", value: "100% Human Reviewed" },
-                { label: "Consultation", value: "Call with Zach Included" }
-              ],
-              demoHref: "/demo/launch",
-              button: {
-                text: "Book Launch Consultation",
-                href: "#contact"
-              }
-            },
-            {
-              title: "Pro",
-              description: "Pro Package — Custom UI/3D elements, native iOS & Android apps, and monthly video ad campaigns.",
-              price: "$3,499",
-              period: "1-Time Payment or $349/mo (12-Month Flex)",
-              specs: [
-                { label: "Web Platform", value: "Custom 3D & Motion Site" },
-                { label: "Mobile Apps", value: "Native iOS & Android Apps" },
-                { label: "Video Ads", value: "Monthly Video Ad Suite" },
-                { label: "1-Time Option", value: "$3,499 Pay Once" },
-                { label: "12-Mo Flex Option", value: "$349/mo (12-Month Flex)" },
-                { label: "Turnaround", value: "7 Days Guaranteed" },
-                { label: "Guarantee", value: "100% Money Back If Late" },
-                { label: "Code Review", value: "100% Human Reviewed" },
-                { label: "Consultation", value: "Strategy Session Included" }
-              ],
-              demoHref: "/demo/pro",
-              button: {
-                text: "Book Pro Consultation",
-                href: "#contact"
-              }
-            }
-          ]}
-        />
-      </div>
-
-      <div id="gallery" data-webild-section="GalleryWordPanels" data-webild-section-id="GalleryWordPanels-1" data-section="gallery" className="relative z-[45]" data-scene>
-        <GalleryWordPanels
-          label="Selected Work"
-          title="Everything you see is ours."
-          items={[
-            {
-              title: "Dashboard",
-              category: "Web Application",
-              description: "Custom owner dashboard view built for real-time operation tracking and business management.",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/791a8898-d906-4808-8a0f-f34a3d86b112.webp?_wi=2",
-              imageAlt: "The Casey Consolidated Media website on a laptop in a meeting room"
-            },
-            {
-              title: "Mobile",
-              category: "iOS & Android",
-              description: "High-speed mobile app interface designed for seamless client engagement and quick navigation.",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/88149443-0bfc-4e33-b4be-806ee87301a0.webp?_wi=1",
-              imageAlt: "Smartphone displaying a mobile app interface."
-            },
-            {
-              title: "Codebase",
-              category: "AI Development",
-              description: "AI-assisted backend architecture optimized for rapid loading and scalable small business web solutions.",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/4458b096-7c9c-4f73-a518-7340fb2fff39.webp?_wi=3",
-              imageAlt: "A main street of brick shops at golden hour"
-            },
-            {
-              title: "Video",
-              category: "Commercial Ads",
-              description: "Cinematic promotional video assets crafted for high-converting social media and digital ad campaigns.",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/d51014d7-19f6-4ed3-9d08-557fd95459c0.webp?_wi=1",
-              imageAlt: "The Pro demo website on a laptop in an office at dusk"
-            }
-          ]}
-        />
-      </div>
-
-      {/* Component 2: Liquid Glass Carousel */}
-      <div id="glass-lens" data-webild-section="LiquidGlassCarousel" data-webild-section-id="LiquidGlassCarousel-1" data-section="carousel" className="relative z-[45]">
-        <LiquidGlassCarousel
-          tag="04 / Refraction Showcase"
-          heading="Visual Glass Lens Media"
-        />
       </div>
 
       <div id="metrics" data-webild-section="MetricsPhotoGrow" data-webild-section-id="MetricsPhotoGrow-1" data-section="metrics" className="relative z-[45]">

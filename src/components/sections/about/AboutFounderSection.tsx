@@ -38,8 +38,8 @@ export default function AboutFounderSection({
     "Plenty of good local businesses are held back by outdated, slow websites and ineffective marketing. At Casey Consolidated Media, founder Zach Casey bridges the gap by delivering custom web platforms, mobile apps, and video ads with transparent 1-time payment packages and a guaranteed 7-day turnaround.",
     "Every line of code and visual asset is 100% human-reviewed, ensuring high performance, responsive mobile compatibility, and seamless client integration. If we don't deliver your completed project on time, you receive a 100% money-back guarantee."
   ],
-  photoSrc = "photo://Zach Casey founder working at modern tech desk studio workspace",
-  photoAlt = "Zach Casey - Founder and CEO of Casey Consolidated Media",
+  photoSrc = "https://img.b2bpic.net/free-photo/healthy-lifestyle-sustained-home_23-2149362469.jpg",
+  photoAlt = "Healthy lifestyle sustained at home",
   ariaLabel,
   className,
 }: AboutFounderSectionProps) {

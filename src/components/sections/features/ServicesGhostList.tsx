@@ -54,7 +54,7 @@ const ServiceRow = ({ item, index }: { item: Service; index: number }) => {
             {item.description && <p className="max-w-[30em] text-[length:var(--text-body)] leading-[1.45] text-muted-foreground group-hover:text-foreground transition-colors">{item.description}</p>}
             {item.button && (
               <div className="shrink-0 pt-1">
-                <ButtonExpand text={item.button.text} href={item.button.href} />
+                <ButtonExpand variant="accent" text={item.button.text} href={item.button.href} />
               </div>
             )}
           </motion.div>

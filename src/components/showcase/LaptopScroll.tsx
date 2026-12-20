@@ -9,6 +9,7 @@ import { twMerge } from "tailwind-merge";
 import { frameBudget } from "@/components/kit/frameBudget";
 import { localModelSrc } from "@/components/kit/localModelSrc";
 import { useWebildHold } from "@/components/kit/webildReady";
+import ButtonExpand from "@/components/buttons/ButtonExpand";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
@@ -456,15 +457,24 @@ const LaptopScroll = ({ title, tag, imageSrc, videoSrc, imageAlt = "", className
             </div>
 
             <div className="my-auto text-center px-4 py-6 max-w-xl mx-auto">
-              <span className="inline-block px-3 py-1 mb-3 text-[10px] sm:text-xs font-[family-name:var(--font-label)] bg-accent/10 text-accent border border-accent/30 uppercase tracking-[var(--label-tracking)]">
-                Scroll to Enter Website
-              </span>
-              <h3 className="text-xl sm:text-3xl lg:text-4xl font-normal tracking-[-0.045em] text-foreground mb-3 font-[family-name:var(--font-heading)]">
+              <a
+                href="#pricing"
+                className="inline-flex items-center gap-2 px-3.5 py-1.5 mb-3 text-[10px] sm:text-xs font-[family-name:var(--font-label)] bg-black/85 text-accent border border-accent/60 uppercase tracking-[var(--label-tracking)] rounded-full backdrop-blur-md shadow-lg hover:border-accent hover:bg-black transition-all cursor-pointer"
+              >
+                <span className="size-2 rounded-full bg-accent animate-ping" />
+                <span>Scroll to Enter Website</span>
+                <span>→</span>
+              </a>
+              <h3 className="text-xl sm:text-3xl lg:text-4xl font-normal tracking-[-0.045em] text-foreground mb-3 font-[family-name:var(--font-heading)] drop-shadow-md">
                 Website Experience Inside 3D Display
               </h3>
-              <p className="text-[11px] sm:text-xs md:text-sm text-muted-foreground max-w-md mx-auto leading-relaxed">
+              <p className="text-[11px] sm:text-xs md:text-sm text-muted-foreground/90 max-w-md mx-auto leading-relaxed mb-5">
                 Explore our digital packages, media creation, and national video production solutions below.
               </p>
+              <div className="flex flex-wrap justify-center gap-3">
+                <ButtonExpand text="View Packages" href="#pricing" variant="accent" />
+                <ButtonExpand text="Explore Video Ads" href="#gallery" variant="glass" />
+              </div>
             </div>
 
             <div className="flex items-center justify-between pt-2.5 border-t border-foreground/15 px-3.5 text-[10px] sm:text-xs font-[family-name:var(--font-label)] text-muted-foreground">

@@ -232,23 +232,29 @@
   .btn-primary {
     background: var(--accent);
     color: var(--accent-foreground);
+    border: 1px solid var(--accent);
+    box-shadow: 0 4px 14px 0 color-mix(in srgb, var(--accent) 30%, transparent);
   }
 
   .btn-primary:hover,
   .btn-primary:focus-visible {
-    color: var(--accent);
-    color: var(--btn-hover, oklch(from var(--accent) min(l, 0.6) c h));
+    background: var(--primary);
+    color: var(--primary-foreground);
+    border-color: var(--primary);
   }
 
   .btn-secondary {
-    background: color-mix(in srgb, var(--foreground) 5%, transparent);
+    background: var(--card);
     color: var(--foreground);
+    border: 1px solid var(--border);
+    box-shadow: 0 2px 8px 0 rgba(0, 0, 0, 0.4);
   }
 
   .btn-secondary:hover,
   .btn-secondary:focus-visible {
-    color: var(--accent);
-    color: var(--btn-hover, oklch(from var(--accent) min(l, 0.6) c h));
+    background: var(--accent);
+    color: var(--accent-foreground);
+    border-color: var(--accent);
   }
 
   .btn-link {

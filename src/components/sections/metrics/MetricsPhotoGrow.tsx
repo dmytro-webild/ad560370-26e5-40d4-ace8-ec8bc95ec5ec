@@ -126,7 +126,7 @@ const MetricsPhotoGrow = ({
               <span className="text-muted-foreground group-hover:text-accent font-sans">→</span>
             </a>
 
-            <ButtonExpand text="Book Discovery Call" href="#contact" />
+            <ButtonExpand variant="primary" text="Book Discovery Call" href="#contact" />
           </div>
 
           <h2 aria-label={title} className="flex max-w-[14em] flex-wrap gap-x-[0.25em] text-[length:var(--text-h2)]">

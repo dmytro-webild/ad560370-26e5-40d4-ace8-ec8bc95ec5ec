@@ -151,12 +151,14 @@ const HeroShapeSplit = ({
               <div className="mt-[1.75rem] flex w-full flex-wrap gap-4 lg:mt-[2.25rem]">
                 {primaryButton && (
                   <ButtonExpand
+                    variant="primary"
                     text={primaryButton.text}
                     href={primaryButton.href}
                   />
                 )}
                 {secondaryButton && (
                   <ButtonExpand
+                    variant="secondary"
                     text={secondaryButton.text}
                     href={secondaryButton.href}
                   />

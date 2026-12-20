@@ -60,44 +60,44 @@ const DEFAULT_ITEMS: Work[] = [
 
 const MOSAIC_IMAGES: MosaicImage[] = [
   {
-    src: "photo://futuristic digital agency workspace screen dark aesthetic",
-    alt: "Web Platforms Showcase",
+    src: "https://img.b2bpic.net/free-photo/headphones-with-microphone-call-center-office-desk_482257-125977.jpg",
+    alt: "Headphones with microphone on call center office desk",
     title: "Web Platforms",
     href: "/demo/pro"
   },
   {
-    src: "photo://modern mobile app interface on smartphone dark mode",
-    alt: "Mobile Solutions Showcase",
+    src: "https://img.b2bpic.net/free-photo/ui-ux-representations-with-smartphone_23-2150201868.jpg",
+    alt: "Ui and ux representations with smartphone",
     title: "Mobile Solutions",
     href: "/demo/max"
   },
   {
-    src: "photo://sleek web design layout preview on laptop desk",
-    alt: "Launch Tier Showcase ($1999)",
+    src: "https://img.b2bpic.net/free-photo/still-life-graphic-design-office_23-2151345398.jpg",
+    alt: "Still life of graphic design office",
     title: "Launch Tier ($1999)",
     href: "/demo/launch"
   },
   {
-    src: "photo://high performance tech startup website design preview",
-    alt: "Pro Tier Showcase ($3499)",
+    src: "https://img.b2bpic.net/free-photo/online-startup-business_53876-101275.jpg",
+    alt: "Online startup business",
     title: "Pro Tier ($3499)",
     href: "/demo/pro"
   },
   {
-    src: "photo://minimalist office desk with laptop analytics dashboard UI",
-    alt: "Max Tier Showcase",
+    src: "https://img.b2bpic.net/free-photo/close-up-accounting-sales-statistics-computer-display_482257-122982.jpg",
+    alt: "Close up of accounting sales statistics on computer display",
     title: "Max Tier",
     href: "/demo/max"
   },
   {
-    src: "photo://commercial video production camera monitor display screen",
-    alt: "Video Commercial Production",
+    src: "https://img.b2bpic.net/free-photo/press-reporter-fallowing-leads-case_23-2149579746.jpg",
+    alt: "Press reporter fallowing leads in a case",
     title: "Video Ads",
     href: "#contact"
   },
   {
-    src: "photo://creative web developer working at dark minimalist desk",
-    alt: "7-Day Fast Delivery & 100% Guarantee",
+    src: "https://img.b2bpic.net/free-photo/male-programmer-coding-laptop_482257-87912.jpg",
+    alt: "Male programmer coding on laptop",
     title: "7-Day Delivery Guarantee",
     href: "#pricing"
   }

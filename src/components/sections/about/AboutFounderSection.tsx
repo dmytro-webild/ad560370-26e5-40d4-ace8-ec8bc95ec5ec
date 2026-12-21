@@ -23,7 +23,7 @@ type AboutFounderSectionProps = {
 const SOCIAL_LINKS = [
   { name: "Google Maps Profile", icon: MapPin, href: "https://www.google.com/maps?cid=3380308532185065019", badge: "Google Verified" },
   { name: "Twitter / X", icon: Twitter, href: "https://x.com/CCMediaCreation", badge: "Updates" },
-  { name: "Instagram", icon: Instagram, href: "https://www.instagram.com/caseyconsolidatedmediaagency/", badge: "Showcase" },
+  { name: "Instagram", icon: Instagram, href: "https://www.instagram.com/caseycreationsmedia/", badge: "Showcase" },
   { name: "Facebook Page", icon: Facebook, href: "https://www.facebook.com/CaseyConsolidatedMedia", badge: "Community" },
   { name: "YouTube Channel", icon: Youtube, href: "https://www.youtube.com/@caseyconsolidatedmedia", badge: "Video Ads" },
 ];

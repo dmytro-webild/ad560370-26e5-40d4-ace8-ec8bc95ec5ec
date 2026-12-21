@@ -476,3 +476,4 @@ animation-range:entry 0% cover 45%}
 }
 }
 @media(prefers-reduced-motion:reduce){*{transition-duration:.01ms!important}}
+main p,main li,main a{overflow-wrap:anywhere}

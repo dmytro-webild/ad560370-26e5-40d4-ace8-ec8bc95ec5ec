@@ -12,7 +12,7 @@ export const agPart3 = `**(a) How the amounts are set.** The sum of a Payment Pl
 
 **(g) Cancelling.** The right to cancel in Section 6.9 applies to Payment Plans in full. If Client cancels under Section 13.1 before Provider delivers the completed Website for final review, the Payment Plan ends, no further monthly payments are charged, and Provider keeps the payments already made. If Client cancels after that delivery, the unpaid rest of the Plan Total stays due.
 
-**(h) 7-day guarantee on a Payment Plan.** Section 4.7 applies to a Payment Plan. If Client chooses the refund, Provider refunds every payment Client has made and ends the remaining monthly payments.
+**(h) 7-day guarantee on a Payment Plan.** Section 4.7 applies to a Payment Plan, including its limit for Pro. If Client chooses the refund, Provider refunds every payment Client has made and ends the remaining monthly payments.
 
 **(i) Separate from Exhibit B.** The Enhancements by You Package in Exhibit B is separate, is not part of any Payment Plan, and is billed only if Client enrolls in it.
 

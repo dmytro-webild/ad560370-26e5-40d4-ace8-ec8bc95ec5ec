@@ -27,7 +27,7 @@ const NavbarMenuPill = ({
     { name: "Work", href: "#gallery" },
     { name: "Services", href: "#services" },
     { name: "Pricing", href: "#pricing" },
-    { name: "Contact", href: "/book" },
+    { name: "Contact", href: "#contact" },
   ],
   contact = { text: "hello@ostra.studio", href: "mailto:hello@ostra.studio" },
   menuText = "Menu",

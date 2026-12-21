@@ -54,7 +54,7 @@ const DEFAULT_ITEMS: Work[] = [
     description: "Cinematic promotional video assets crafted for high-converting social media and digital ad campaigns.",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/site/d51014d7-19f6-4ed3-9d08-557fd95459c0.webp?_wi=1",
     imageAlt: "Commercial video ads production showcase",
-    href: "/book"
+    href: "#contact"
   }
 ];
 
@@ -93,7 +93,7 @@ const MOSAIC_IMAGES: MosaicImage[] = [
     src: "https://img.b2bpic.net/free-photo/african-american-musician-working-editing-new-music-with-greenscreen_482257-121209.jpg",
     alt: "African american musician working on editing new music with a greenscreen",
     title: "Video Ads",
-    href: "/book"
+    href: "#contact"
   },
   {
     src: "https://img.b2bpic.net/free-photo/close-up-calendar-design_23-2149239462.jpg",
@@ -178,7 +178,7 @@ function Panel({ item, index, total, x, kit, reduce }: { item: Work; index: numb
   const number = String(index + 1).padStart(2, "0");
   const count = String(total).padStart(2, "0");
 
-  const href = item.href || "/book";
+  const href = item.href || "#contact";
 
   return (
     <article className="h-[max(20rem,calc(100svh-30rem))] w-[100vw] px-[var(--gutter)] lg:h-[max(24rem,calc(100svh-18rem))]">
@@ -273,7 +273,7 @@ export default function GalleryWordPanels({
       <div className="mx-auto w-[var(--container)] mb-16 flex flex-col items-center gap-6">
         <div className="flex flex-col items-center text-center gap-2">
           <a
-            href="/book"
+            href="#contact"
             className="group inline-flex items-center gap-2 rounded-full border border-border bg-card px-4 py-1.5 font-mono text-xs uppercase tracking-wider text-accent transition-all hover:border-accent"
           >
             <span className="size-2 rounded-full bg-accent animate-pulse" />
@@ -344,7 +344,7 @@ export default function GalleryWordPanels({
                   100% human-reviewed code • Mobile-first responsive • Lightning fast 7-day delivery • Integrated 3D showcases & video ads.
                 </p>
                 <div className="flex items-center gap-3 pt-1">
-                  <a href="/book" className="rounded-full bg-accent text-black font-semibold text-xs px-4 py-2 flex items-center gap-2 shadow-lg shadow-accent/20 hover:scale-105 transition-transform">
+                  <a href="#contact" className="rounded-full bg-accent text-black font-semibold text-xs px-4 py-2 flex items-center gap-2 shadow-lg shadow-accent/20 hover:scale-105 transition-transform">
                     <span>Book Consultation Call</span>
                     <span>→</span>
                   </a>

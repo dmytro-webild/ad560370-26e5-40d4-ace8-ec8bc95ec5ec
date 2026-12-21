@@ -28,7 +28,7 @@ const ContactUnderlineForm = ({
   fields = [
     { name: "name", label: "Your Name", placeholder: "Zach Casey", required: true },
     { name: "email", label: "Your Email", type: "email", placeholder: "zachcasey@caseyconsolidatedmedia.com", required: true },
-    { name: "phone", label: "Phone Number", type: "tel", placeholder: "+17207727517" },
+    { name: "phone", label: "Phone Number", type: "tel", placeholder: "720-772-7517" },
     { name: "message", label: "Project Details & Goals", type: "textarea", placeholder: "Tell us about your business goals or preferred consultation time.", required: true },
   ],
   servicesLabel = "Select Service",
@@ -173,7 +173,7 @@ const ContactUnderlineForm = ({
             </a>
 
             <a
-              href="tel:+17207727517"
+              href="tel:7207727517"
               className="group flex flex-col gap-1 rounded-xl border border-border bg-card/60 p-4 transition-all hover:border-accent hover:bg-card focus:outline-none focus:ring-2 focus:ring-accent cursor-pointer"
             >
               <span className="font-mono text-xs uppercase text-muted-foreground">Phone</span>

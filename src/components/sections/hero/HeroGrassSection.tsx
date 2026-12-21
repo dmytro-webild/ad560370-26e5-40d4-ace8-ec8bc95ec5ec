@@ -4,7 +4,7 @@ import { Check } from 'lucide-react'
 import GrassHillHero from '../../GrassHillHero'
 
 export default function HeroGrassSection() {
-  const [payMonthly, setPayMonthly] = useState(false)
+  const [payOption, setPayOption] = useState<'once' | '12' | '24'>('once')
 
   return (
     <section id="pricing" data-section="hero-grass" className="relative min-h-screen pt-28 pb-16 px-4 md:px-8 overflow-hidden flex flex-col items-center scroll-mt-28">
@@ -44,28 +44,48 @@ export default function HeroGrassSection() {
           The 7 days start when we have your payment, signed agreement and content, and pause while we wait on you. App store review and domain changes are not counted.
         </p>
 
-        {/* Pay once / 12 months toggle switch */}
-        <div className="bg-white/90 backdrop-blur-md p-1.5 rounded-full border border-slate-200/90 shadow-sm flex items-center gap-2 mb-10">
-          <button
-            onClick={() => setPayMonthly(false)}
-            className={`px-5 py-2.5 rounded-full font-semibold text-sm transition-all min-h-[44px] flex items-center justify-center ${
-              !payMonthly
-                ? 'bg-[#0B6BCB] text-white shadow-sm'
-                : 'text-slate-600 hover:text-[#0C2233]'
-            }`}
-          >
-            Pay once
-          </button>
-          <button
-            onClick={() => setPayMonthly(true)}
-            className={`px-5 py-2.5 rounded-full font-semibold text-sm transition-all min-h-[44px] flex items-center justify-center ${
-              payMonthly
-                ? 'bg-[#0B6BCB] text-white shadow-sm'
-                : 'text-slate-600 hover:text-[#0C2233]'
-            }`}
-          >
-            12 months
-          </button>
+        {/* Pay once / 12 months / 24 months toggle switch */}
+        <div className="flex flex-col sm:flex-row items-center gap-3 mb-10">
+          <div className="bg-white/90 backdrop-blur-md p-1.5 rounded-full border border-slate-200/90 shadow-sm flex items-center gap-2">
+            <button
+              type="button"
+              onClick={() => setPayOption('once')}
+              className={`px-5 py-2.5 rounded-full font-semibold text-sm transition-all min-h-[44px] flex items-center justify-center ${
+                payOption === 'once'
+                  ? 'bg-[#0B6BCB] text-white shadow-sm'
+                  : 'text-slate-600 hover:text-[#0C2233]'
+              }`}
+            >
+              Pay once
+            </button>
+            <button
+              type="button"
+              onClick={() => setPayOption('12')}
+              className={`px-5 py-2.5 rounded-full font-semibold text-sm transition-all min-h-[44px] flex items-center justify-center ${
+                payOption === '12'
+                  ? 'bg-[#0B6BCB] text-white shadow-sm'
+                  : 'text-slate-600 hover:text-[#0C2233]'
+              }`}
+            >
+              12 months
+            </button>
+            <button
+              type="button"
+              onClick={() => setPayOption('24')}
+              className={`px-5 py-2.5 rounded-full font-semibold text-sm transition-all min-h-[44px] flex items-center justify-center ${
+                payOption === '24'
+                  ? 'bg-[#0B6BCB] text-white shadow-sm'
+                  : 'text-slate-600 hover:text-[#0C2233]'
+              }`}
+            >
+              24 months
+            </button>
+          </div>
+          {payOption === '24' && (
+            <span className="text-xs sm:text-sm font-medium text-slate-700 bg-white/90 backdrop-blur-md px-4 py-2 rounded-full border border-slate-200/90 shadow-sm">
+              Hosting is included for the first year.
+            </span>
+          )}
         </div>
 
         {/* Pricing Cards Grid (Launch & Pro) */}
@@ -82,10 +102,14 @@ export default function HeroGrassSection() {
 
               <div className="mb-6 flex flex-col">
                 <span className="font-heading font-extrabold text-3xl sm:text-4xl text-[#0C2233]">
-                  {payMonthly ? '$2,388 total' : '$1,999'}
+                  {payOption === 'once' && '$1,999'}
+                  {payOption === '12' && '$2,004 total'}
+                  {payOption === '24' && '$2,016 total'}
                 </span>
                 <span className="text-sm text-slate-500 font-medium mt-1">
-                  {payMonthly ? 'paid as 12 payments of $199' : 'paid once'}
+                  {payOption === 'once' && 'paid once'}
+                  {payOption === '12' && 'paid as 12 payments of $167'}
+                  {payOption === '24' && 'paid as 24 payments of $84'}
                 </span>
               </div>
 
@@ -141,10 +165,14 @@ export default function HeroGrassSection() {
 
               <div className="mb-6 flex flex-col">
                 <span className="font-heading font-extrabold text-3xl sm:text-4xl text-[#0C2233]">
-                  {payMonthly ? '$4,188 total' : '$3,499'}
+                  {payOption === 'once' && '$3,499'}
+                  {payOption === '12' && '$3,504 total'}
+                  {payOption === '24' && '$3,504 total'}
                 </span>
                 <span className="text-sm text-slate-500 font-medium mt-1">
-                  {payMonthly ? 'paid as 12 payments of $349' : 'paid once'}
+                  {payOption === 'once' && 'paid once'}
+                  {payOption === '12' && 'paid as 12 payments of $292'}
+                  {payOption === '24' && 'paid as 24 payments of $146'}
                 </span>
               </div>
 
@@ -197,7 +225,7 @@ export default function HeroGrassSection() {
         {/* Text Under Both Cards */}
         <div className="mt-10 bg-white/95 backdrop-blur-md p-6 sm:p-8 rounded-3xl border border-slate-200/80 shadow-sm text-sm text-slate-700 font-medium text-left max-w-4xl flex flex-col gap-3 leading-relaxed">
           <p>
-            The website is yours. On the 12-month plan, final files and full rights are handed over after your last payment. Hosting and SSL are included for the first year.
+            The website is yours. On a monthly plan, final files and full rights are handed over after your last payment. Hosting and SSL are included for the first year.
           </p>
           <p>
             Not included: your domain, Apple's developer account ($99 a year) and Google's one-time developer fee. You pay those companies directly.

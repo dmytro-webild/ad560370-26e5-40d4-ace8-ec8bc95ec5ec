@@ -15,7 +15,7 @@ export default function FaqSection() {
     {
       num: '01',
       q: 'Is there a subscription?',
-      a: 'No. Pay once, or split it into 12 monthly payments that stop after the last one. The website is yours. On the 12-month plan, final files and full rights are handed over after your last payment.',
+      a: 'No. Pay once, or split it into 12 or 24 monthly payments that stop after the last one. The website is yours. On a monthly plan, final files and full rights are handed over after your last payment.',
     },
     {
       num: '02',

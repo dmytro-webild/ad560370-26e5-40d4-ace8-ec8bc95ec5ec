@@ -118,10 +118,11 @@ function PageHeadManager() {
         },
         'sameAs': [
           'https://www.instagram.com/caseycreationsmedia/',
-          'https://facebook.com',
-          'https://youtube.com',
-          'https://tiktok.com',
-          'https://x.com',
+          'https://www.facebook.com/CaseyConsolidatedMedia',
+          'https://www.youtube.com/@caseyconsolidatedmedia',
+          'https://www.tiktok.com/@caseyconsolidatedmedia',
+          'https://x.com/CCMediaCreation',
+          'https://www.google.com/maps?cid=3380308532185065019',
         ],
       }
       jsonLdScript.textContent = JSON.stringify(schemaData)
@@ -371,10 +372,11 @@ export default function Layout() {
             </div>
             <div className="flex flex-wrap items-center justify-center gap-4 text-sm text-slate-600 font-medium">
               <a href="https://www.instagram.com/caseycreationsmedia/" target="_blank" rel="noopener noreferrer" className="hover:text-[#0B6BCB] min-h-[44px] inline-flex items-center">Instagram</a>
-              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="hover:text-[#0B6BCB] min-h-[44px] inline-flex items-center">Facebook</a>
-              <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" className="hover:text-[#0B6BCB] min-h-[44px] inline-flex items-center">YouTube</a>
-              <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" className="hover:text-[#0B6BCB] min-h-[44px] inline-flex items-center">TikTok</a>
-              <a href="https://x.com" target="_blank" rel="noopener noreferrer" className="hover:text-[#0B6BCB] min-h-[44px] inline-flex items-center">X</a>
+              <a href="https://www.facebook.com/CaseyConsolidatedMedia" target="_blank" rel="noopener noreferrer" className="hover:text-[#0B6BCB] min-h-[44px] inline-flex items-center">Facebook</a>
+              <a href="https://www.youtube.com/@caseyconsolidatedmedia" target="_blank" rel="noopener noreferrer" className="hover:text-[#0B6BCB] min-h-[44px] inline-flex items-center">YouTube</a>
+              <a href="https://www.tiktok.com/@caseyconsolidatedmedia" target="_blank" rel="noopener noreferrer" className="hover:text-[#0B6BCB] min-h-[44px] inline-flex items-center">TikTok</a>
+              <a href="https://x.com/CCMediaCreation" target="_blank" rel="noopener noreferrer" className="hover:text-[#0B6BCB] min-h-[44px] inline-flex items-center">X</a>
+              <a href="https://www.google.com/maps?cid=3380308532185065019" target="_blank" rel="noopener noreferrer" className="hover:text-[#0B6BCB] min-h-[44px] inline-flex items-center">Google Maps</a>
             </div>
           </div>
         </div>

@@ -25,7 +25,7 @@ export default function BookPage() {
             </p>
           </div>
           <a
-            href="https://calendar.google.com"
+            href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1GVFQunBFAGTVcxNkEb4wsGpI2Sg1wXDKqw9btuqHytJmXCBzP3NN1GCSktfsWqE4RkpUOdzX0"
             target="_blank"
             rel="noopener noreferrer"
             className="w-full bg-[#0B6BCB] text-white font-semibold text-base py-3.5 rounded-full text-center hover:bg-[#0957a5] transition-colors shadow-md block"
@@ -48,7 +48,7 @@ export default function BookPage() {
             </p>
           </div>
           <a
-            href="https://calendar.google.com"
+            href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0jIHXg7E5PbTuYBSIx_v-favqgu3ByhTjF3moehSgHAbjG4MtcK1fedvmuMfFBhuaXnI7ARrfs"
             target="_blank"
             rel="noopener noreferrer"
             className="w-full bg-[#1E7F3E] text-white font-semibold text-base py-3.5 rounded-full text-center hover:bg-[#186832] transition-colors shadow-md block"

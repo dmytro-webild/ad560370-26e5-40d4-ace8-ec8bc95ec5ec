@@ -1,5 +1,5 @@
 import { Component, lazy, Suspense, useEffect, type ErrorInfo, type ReactNode } from 'react'
-import { Routes, Route } from 'react-router-dom'
+import { Routes, Route, Navigate } from 'react-router-dom'
 import { ReactLenis } from 'lenis/react'
 import { routes } from './routes'
 import Layout from './components/Layout'
@@ -174,8 +174,6 @@ function useExternalLinksNewTab() {
   }, [])
 }
 
-const NotFoundPage = lazy(() => import('./pages/NotFoundPage'))
-
 function App() {
   useWebildSelectionBridge()
   useExternalLinksNewTab()
@@ -197,8 +195,8 @@ function App() {
                 if (!Page) return null
                 return <Route key={route.path} path={route.path} element={<Page />} />
               })}
-              <Route path="*" element={<NotFoundPage />} />
             </Route>
+            <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
         </Suspense>
       </RenderErrorBoundary>

@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:ital,wght@0,400..700;1,400..700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&display=swap");
 @import "tailwindcss";
 @import "./styles/animations.css";
 @import "./styles/masks.css";
@@ -9,45 +9,76 @@
 
 /* webild:theme-ai */
 :root {
-  --primary-cta: #0B6BCB;
+  --primary-cta: #0284c7;
   --primary-cta-text: #ffffff;
-  --secondary-cta: #DFF0FD;
-  --secondary-cta-text: #0B6BCB;
-  --background-accent: #1E7F3E;
+  --secondary-cta: #e0f2fe;
+  --secondary-cta-text: #0369a1;
+  --background-accent: #10b981;
 
-  --background: #F5FAFE;
-  --foreground: #0C2233;
+  --background: #fafcff;
+  --foreground: #0f172a;
   --card: #ffffff;
-  --card-foreground: #0C2233;
+  --card-foreground: var(--foreground);
   --popover: var(--card);
   --popover-foreground: var(--foreground);
   --primary: var(--primary-cta);
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #DFF0FD;
+  --muted: #f0fdf4;
   --muted-foreground: #475569;
-  --accent: #1E7F3E;
+  --accent: #10b981;
   --accent-foreground: #ffffff;
-  --deep: #0C2233;
-  --deep-foreground: #ffffff;
+  --deep: #f0fdf4;
+  --deep-foreground: #0f172a;
   --destructive: #dc2626;
   --destructive-foreground: #ffffff;
   --border: #e2e8f0;
   --input: #cbd5e1;
   --ring: var(--primary-cta);
+  --tint-1: #e0f2fe;
+  --tint-2: #dcfce7;
+  --tint-3: #fef3c7;
+  --glow: rgba(2, 132, 199, 0.18);
+  --glass: #ffffff;
+  --accent-glass: color-mix(in srgb, var(--accent) 15%, #ffffff);
+  --model-tone: light;
 
-  --font-heading: "Bricolage Grotesque", sans-serif;
-  --font-body: "Figtree", sans-serif;
-  --font-label: "Figtree", sans-serif;
-  --heading-weight: 700;
-  --heading-tracking: -0.02em;
-  --heading-leading: 1.1;
+  --font-heading: "Outfit", "Plus Jakarta Sans", sans-serif;
+  --font-body: "Plus Jakarta Sans", sans-serif;
+  --font-label: "Plus Jakarta Sans", sans-serif;
+  --heading-weight: 600;
+  --heading-tracking: -0.03em;
+  --heading-leading: 1.05;
+  --text-display: clamp(3.625rem, 1.9071rem + 7.048vw, 8.25rem);
+  --text-h1: clamp(2.9375rem, 1.8rem + 4.667vw, 6rem);
+  --text-h2: clamp(2.9375rem, 2.1714rem + 3.143vw, 5rem);
+  --text-h3: clamp(1.5rem, 1.129rem + 1.524vw, 2.5rem);
+  --text-body-lg: clamp(1.1875rem, 1.0946rem + 0.381vw, 1.4375rem);
+  --text-body: 1rem;
+  --text-small: 0.8125rem;
+  --text-label: 0.75rem;
+  --label-tracking: 0.02em;
+  --label-case: uppercase;
 
-  --radius: 1rem;
-  --radius-card: 1.5rem;
+  --gutter: clamp(0.75rem, 0.4714rem + 1.143vw, 1.5rem);
+  --max-w: 1280px;
+  --container: min(100% - 2 * var(--gutter), var(--max-w));
+  --section-space: clamp(4rem, 3.2571rem + 3.048vw, 6rem);
+  --gap: clamp(1rem, 0.9536rem + 0.19vw, 1.125rem);
+  --grid-columns: 12;
+
+  --radius: 0.75rem;
+  --radius-card: 1rem;
   --radius-button: 9999px;
-  --radius-image: 1rem;
+  --radius-image: 0.75rem;
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.45, 0, 0.1, 1);
+  --dur-fast: 0.25s;
+  --dur-base: 0.5s;
+  --dur-slow: 0.9s;
+  --reveal-distance: 1.75rem;
 }
 
 @theme inline {
@@ -65,15 +96,32 @@
   --color-muted-foreground: var(--muted-foreground);
   --color-accent: var(--accent);
   --color-accent-foreground: var(--accent-foreground);
+  --color-deep: var(--deep);
+  --color-deep-foreground: var(--deep-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
   --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
 
-  --font-sans: "Figtree", sans-serif;
-  --font-heading: "Bricolage Grotesque", sans-serif;
+  --font-sans: var(--font-body);
+  --font-mono: var(--font-label);
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
 }
 
 @layer base {
   * {
     border-color: var(--color-border);
+    outline-color: color-mix(in srgb, var(--color-ring) 30%, transparent);
+  }
+
+  ::selection {
+    background: var(--accent);
+    color: var(--accent-foreground);
   }
 
   html {
@@ -82,18 +130,19 @@
 
   body {
     margin: 0;
-    background-color: #F5FAFE;
-    color: #0C2233;
-    font-family: "Figtree", sans-serif;
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     font-weight: 400;
+    letter-spacing: -0.01em;
     min-height: 100vh;
   }
 
   h1, h2, h3, h4, h5, h6 {
-    font-family: "Bricolage Grotesque", sans-serif;
-    font-weight: 700;
-    color: #0C2233;
-    letter-spacing: -0.02em;
+    font-family: "Outfit", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    font-weight: var(--heading-weight);
+    letter-spacing: var(--heading-tracking);
+    line-height: var(--heading-leading);
   }
 }
 

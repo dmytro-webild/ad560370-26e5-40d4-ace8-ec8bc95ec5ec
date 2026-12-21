@@ -2,10 +2,10 @@ import { Check } from 'lucide-react'
 
 export default function WhatYouGetSection() {
   return (
-    <section id="what-you-get" data-section="what-you-get" className="py-24 px-4 md:px-8 bg-[#F5FAFE]">
+    <section id="what-you-get" data-section="what-you-get" className="py-24 px-4 md:px-8 bg-[#F5FAFE] scroll-mt-28">
       <div className="max-w-5xl mx-auto flex flex-col items-center">
         {/* Section Heading */}
-        <h2 className="font-heading font-extrabold text-4xl sm:text-5xl text-[#0C2233] text-center tracking-tight mb-16">
+        <h2 className="font-heading font-extrabold text-4xl sm:text-5xl text-[#0C2233] text-center tracking-tight mb-16 scroll-mt-28">
           What you get
         </h2>
 

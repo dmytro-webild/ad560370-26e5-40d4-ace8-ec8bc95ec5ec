@@ -29,15 +29,23 @@ export const agPart2 = `**4.4 When the clock pauses.** The clock does not run on
 **6.7 Billing questions.** If Client believes a charge is wrong, Client agrees to tell Provider in writing and give Provider ten (10) business days to fix it. This does not limit any right Client has under law or with its card issuer or bank.
 
 **6.8 No refunds.** All payments under this Agreement are final and non-refundable. The only exceptions are Section 4.7 (the 100% refund if Provider misses the Guarantee Deadline), Section 6.10(h) (the same guarantee for a Payment Plan), Section 6.9 (the right to cancel a telephone sale), Sections 2.6(c), B.5 and D.5 (late or missing ads and updates), Section 13.2 (if Client ends this Agreement because of Provider's uncured material breach), Section 14.2 (if material Provider created infringes someone else's rights) and correcting a charge made in error under Section 6.7. In particular:
+
 **(a) Payment.** The Payment reserves Provider's schedule and pays for the planning, setup and frameworks Provider puts in place at Client's request. Once paid, and except as Section 6.9 allows, the Payment will not be refunded if Client cancels or walks away from the project before it is complete, stops responding, or ends the project for any other reason or for no stated reason.
+
 **(b) Completed Website.** Once the Website is approved or treated as approved under Section 5.2, no refunds or returns are available. Before that approval, Client has seen the exact look and operation of the Website, and Provider has applied the frameworks, features and changes Client requested. The Website is a custom service built for Client and cannot be returned. Any problem found after approval is handled by the fixes in Section 11.1, not by a refund.
+
 **(c) 7-day guarantee.** If Provider misses the Guarantee Deadline, Client may choose a refund of one hundred percent (100%) of the price paid, as Section 4.7 says. For Pro, this applies only if the website itself is late.
+
 **(d) Payment disputes.** By paying, Client confirms it has read this Section 6.8. If Client disputes a payment that this Section makes non-refundable, Provider may share this Agreement with Stripe or Client's card issuer or bank.
 
 **6.9 Right to cancel telephone sales.** This Section applies if Client agrees to buy during a telephone call with Provider, or after a telephone call in which Provider offered the Services.
+
 **(a) Three business days.** Client may cancel for any reason within three (3) business days after the later of the day Client accepts this Agreement and the day Client makes its first payment. Business days are Monday through Friday, not counting federal holidays. Provider refunds every payment in full, as Section 13.4 says, and Client owes nothing more.
+
 **(b) Longer time under Colorado law.** Colorado law on telephone sales (C.R.S. 6-1-304) counts three business days from when the buyer receives the goods or services. Nothing in this Agreement shortens that right. If that law gives Client more time than Section 6.9(a), Client may cancel within that time, and Provider refunds what that law requires.
+
 **(c) How to cancel.** Client tells Provider in writing, including by email to caseyconsolidated@gmail.com, or by phone at (720) 772-7517. A mailed notice counts from its postmark. Provider tells Client about this right during the call.
+
 **(d) Afterwards.** Once these periods end without a cancellation, Section 6.8 applies to every payment.
 
 **6.10 12-Month Flex.** Instead of paying the full price in one Payment under Section 6.1, Client may choose to pay a Launch or Pro package in twelve (12) monthly payments (a "Payment Plan"). A Custom Build may have a Payment Plan only if Exhibit A says so. The monthly amounts are:

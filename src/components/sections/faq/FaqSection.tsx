@@ -1,48 +1,63 @@
-import { useState } from 'react'
+import { useState, type ReactNode } from 'react'
+import { Link } from 'react-router-dom'
 import { ChevronDown } from 'lucide-react'
+
+interface FaqItem {
+  num: string
+  q: string
+  a: ReactNode
+}
 
 export default function FaqSection() {
   const [openIndex, setOpenIndex] = useState<number | null>(0)
 
-  const faqs = [
+  const faqs: FaqItem[] = [
     {
       num: '01',
-      q: 'Can I see it before I pay?',
-      a: "Yes. We make a free mockup of your website first. It needs no card and you owe nothing if you don't like it.",
+      q: 'Is there a subscription?',
+      a: 'No. Pay once, or split it into 12 monthly payments that stop after the last one. The website is yours. On the 12-month plan, final files and full rights are handed over after your last payment.',
     },
     {
       num: '02',
-      q: 'Is there a subscription?',
-      a: 'No. You pay once, or over 12 months. Your website, app and video ads are yours.',
+      q: 'What if you are late?',
+      a: (
+        <span>
+          If your website isn't ready for your review within 7 days of getting everything we need, you can take back 100% of what you paid. On Pro, this covers the website, not the app or video ads. See the{' '}
+          <Link to="/agreement" className="text-[#0B6BCB] font-semibold underline hover:text-[#0957a5]">
+            agreement
+          </Link>{' '}
+          for details.
+        </span>
+      ),
     },
     {
       num: '03',
-      q: 'What if you are late?',
-      a: 'You can take 100% of your money back.',
+      q: 'When do the 7 days start?',
+      a: 'When we have your payment, signed agreement and content. They pause while we wait on you. App store review and domain changes are not counted.',
     },
     {
       num: '04',
-      q: 'When do the 7 days start?',
-      a: 'When we receive your logo, photos and business details.',
+      q: 'Do you use AI?',
+      a: 'Yes, as a tool. A person reviews the work before launch.',
     },
     {
       num: '05',
-      q: 'Do I pay for hosting?',
-      a: 'Hosting and SSL are included for the first year.',
+      q: 'Can I see it before I pay?',
+      a: "Yes. We build a free custom mockup of your website first. You owe nothing and no credit card is required.",
     },
     {
       num: '06',
-      q: 'Do you use AI?',
-      a: 'We use AI tools to draft and build faster, and a person reviews and customizes everything.',
+      q: 'Do I pay for hosting?',
+      a: 'Hosting and SSL are included for the first year.',
     },
   ]
 
   return (
-    <section id="faq" data-section="faq" className="py-24 px-4 md:px-8 bg-[#F5FAFE]">
+    <section id="faq" data-section="faq" className="py-24 px-4 md:px-8 bg-[#F5FAFE] scroll-mt-28">
       <div className="max-w-4xl mx-auto">
         {/* Section Headline */}
-        <h2 className="font-heading font-extrabold text-4xl sm:text-5xl text-[#0C2233] tracking-tight mb-12 text-center md:text-left">
-          Questionspeopleask.
+        <h2 className="font-heading font-extrabold text-4xl sm:text-5xl text-[#0C2233] tracking-tight mb-12 text-center md:text-left scroll-mt-28">
+          Questions people ask.
         </h2>
 
         {/* FAQ Accordion List */}
@@ -53,7 +68,7 @@ export default function FaqSection() {
               <div key={faq.num} className="py-6 transition-colors">
                 <button
                   onClick={() => setOpenIndex(isOpen ? null : index)}
-                  className="w-full flex items-center justify-between text-left gap-4 group"
+                  className="w-full flex items-center justify-between text-left gap-4 group min-h-[44px]"
                 >
                   <div className="flex items-center gap-6">
                     <span className="font-heading font-extrabold text-xl sm:text-2xl text-[#0B6BCB]/80">

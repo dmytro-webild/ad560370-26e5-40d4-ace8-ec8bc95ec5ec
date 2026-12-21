@@ -7,27 +7,27 @@ export default function SamplesSection() {
   const samples = [
     {
       id: 1,
-      badge: 'SAMPLE PROJECT',
+      badge: 'Sample design. Not a real client.',
       title: 'Sunny Slope, a landscaper',
       src: 'https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/uploaded-1797886644069-gfy43p9k.jpg',
     },
     {
       id: 2,
-      badge: 'SAMPLE PROJECT',
+      badge: 'Sample design. Not a real client.',
       title: 'Linden Row, a boutique',
       src: 'https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/uploaded-1797886644070-7nspf7e4.jpg',
     },
   ]
 
   return (
-    <section id="samples" data-section="samples-gallery" className="py-24 px-4 md:px-8 bg-[#F5FAFE]">
+    <section id="samples" data-section="samples-gallery" className="py-24 px-4 md:px-8 bg-[#F5FAFE] scroll-mt-28">
       <div className="max-w-5xl mx-auto flex flex-col items-center">
         {/* Section Headline */}
-        <h2 className="font-heading font-extrabold text-4xl sm:text-5xl text-[#0C2233] text-center tracking-tight mb-3">
+        <h2 className="font-heading font-extrabold text-4xl sm:text-5xl text-[#0C2233] text-center tracking-tight mb-3 scroll-mt-28">
           Samples
         </h2>
         <p className="text-base text-slate-600 font-medium mb-12 text-center">
-          Click any project to view full screen.
+          Click any project to view full screen. Sample design. Not a real client.
         </p>
 
         {/* Grid of Sample Cards */}
@@ -46,12 +46,12 @@ export default function SamplesSection() {
                 />
               </div>
               <div className="p-6 flex flex-col gap-2">
-                <span className="text-xs font-heading font-bold text-[#0B6BCB] tracking-wider uppercase">
+                <span className="text-sm font-heading font-bold text-[#0B6BCB] tracking-wider uppercase">
                   {sample.badge}
                 </span>
                 <h3 className="font-heading font-extrabold text-xl text-[#0C2233] group-hover:text-[#0B6BCB] transition-colors flex items-center justify-between">
                   <span>{sample.title}</span>
-                  <span className="text-xs font-semibold text-[#0B6BCB] flex items-center gap-1">
+                  <span className="text-sm font-semibold text-[#0B6BCB] flex items-center gap-1">
                     Click to view full screen <ExternalLink className="w-3.5 h-3.5" />
                   </span>
                 </h3>

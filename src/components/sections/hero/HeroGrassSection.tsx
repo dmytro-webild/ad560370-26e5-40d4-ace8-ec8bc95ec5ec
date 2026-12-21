@@ -7,43 +7,48 @@ export default function HeroGrassSection() {
   const [payMonthly, setPayMonthly] = useState(false)
 
   return (
-    <section id="pricing" data-section="hero-grass" className="relative min-h-screen pt-28 pb-16 px-4 md:px-8 overflow-hidden flex flex-col items-center">
+    <section id="pricing" data-section="hero-grass" className="relative min-h-screen pt-28 pb-16 px-4 md:px-8 overflow-hidden flex flex-col items-center scroll-mt-28">
       {/* 3D Grass Hill Background */}
       <GrassHillHero />
 
       {/* Hero Content Wrapper */}
       <div className="relative z-10 w-full max-w-5xl mx-auto flex flex-col items-center text-center">
-        {/* Main H1 Headline */}
-        <h1 className="font-heading font-extrabold text-4xl sm:text-5xl md:text-6xl text-[#0C2233] tracking-tight max-w-3xl mb-4 leading-tight">
-          Casey Consolidated Media
+        {/* Main H1 Headline - Only H1 on home page */}
+        <h1 className="font-heading font-extrabold text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-[#0C2233] tracking-tight max-w-3xl mb-4 leading-tight">
+          Your new website, ready for your review in 7 days.
         </h1>
 
         {/* Subtitle */}
         <p className="text-base sm:text-lg md:text-xl text-[#0C2233]/90 font-medium max-w-2xl mb-8 leading-relaxed">
-          We build your website, your app and your video ads. See yours free before you pay, ready in 7 days.
+          We build your website, your app and your video ads. See a free mockup before you pay.
         </p>
 
         {/* CTA Buttons */}
-        <div className="flex flex-wrap items-center justify-center gap-4 mb-10">
+        <div className="flex flex-wrap items-center justify-center gap-4 mb-4">
           <Link
             to="/book"
-            className="bg-[#0B6BCB] text-white font-semibold text-base px-7 py-3 rounded-full hover:bg-[#0957a5] transition-all shadow-md hover:shadow-lg"
+            className="bg-[#0B6BCB] text-white font-semibold text-base px-7 py-3 rounded-full hover:bg-[#0957a5] transition-all shadow-md hover:shadow-lg min-h-[44px] flex items-center justify-center"
           >
             Book a free call
           </Link>
           <Link
             to="/start"
-            className="bg-white text-[#0C2233] font-semibold text-base px-7 py-3 rounded-full hover:bg-slate-50 transition-all shadow-md hover:shadow-lg border border-slate-200"
+            className="bg-white text-[#0C2233] font-semibold text-base px-7 py-3 rounded-full hover:bg-slate-50 transition-all shadow-md hover:shadow-lg border border-slate-200 min-h-[44px] flex items-center justify-center"
           >
             Get my free mockup
           </Link>
         </div>
 
+        {/* Small line under the buttons */}
+        <p className="text-sm text-[#0C2233]/80 font-medium max-w-2xl mb-10 leading-normal">
+          The 7 days start when we have your payment, signed agreement and content, and pause while we wait on you. App store review and domain changes are not counted.
+        </p>
+
         {/* Pay once / 12 months toggle switch */}
         <div className="bg-white/90 backdrop-blur-md p-1.5 rounded-full border border-slate-200/90 shadow-sm flex items-center gap-2 mb-10">
           <button
             onClick={() => setPayMonthly(false)}
-            className={`px-5 py-2 rounded-full font-semibold text-sm transition-all ${
+            className={`px-5 py-2.5 rounded-full font-semibold text-sm transition-all min-h-[44px] flex items-center justify-center ${
               !payMonthly
                 ? 'bg-[#0B6BCB] text-white shadow-sm'
                 : 'text-slate-600 hover:text-[#0C2233]'
@@ -53,7 +58,7 @@ export default function HeroGrassSection() {
           </button>
           <button
             onClick={() => setPayMonthly(true)}
-            className={`px-5 py-2 rounded-full font-semibold text-sm transition-all ${
+            className={`px-5 py-2.5 rounded-full font-semibold text-sm transition-all min-h-[44px] flex items-center justify-center ${
               payMonthly
                 ? 'bg-[#0B6BCB] text-white shadow-sm'
                 : 'text-slate-600 hover:text-[#0C2233]'
@@ -75,12 +80,12 @@ export default function HeroGrassSection() {
                 For a business that needs to look right and be found.
               </p>
 
-              <div className="mb-6 flex items-baseline gap-2">
-                <span className="font-heading font-extrabold text-4xl text-[#0C2233]">
-                  {payMonthly ? '$199' : '$1,999'}
+              <div className="mb-6 flex flex-col">
+                <span className="font-heading font-extrabold text-3xl sm:text-4xl text-[#0C2233]">
+                  {payMonthly ? '$2,388 total' : '$1,999'}
                 </span>
-                <span className="text-sm text-slate-500 font-medium">
-                  {payMonthly ? '/mo for 12 months ($2,388 total)' : 'once'}
+                <span className="text-sm text-slate-500 font-medium mt-1">
+                  {payMonthly ? 'paid as 12 payments of $199' : 'paid once'}
                 </span>
               </div>
 
@@ -99,15 +104,15 @@ export default function HeroGrassSection() {
                 </li>
                 <li className="flex items-start gap-3">
                   <Check className="w-5 h-5 text-[#0B6BCB] shrink-0 mt-0.5" />
-                  <span>Ready in 7 days</span>
+                  <span>Ready for your review in 7 days</span>
                 </li>
                 <li className="flex items-start gap-3">
                   <Check className="w-5 h-5 text-[#0B6BCB] shrink-0 mt-0.5" />
-                  <span>100% money back if we are late</span>
+                  <span>100% money back if your website is late</span>
                 </li>
                 <li className="flex items-start gap-3">
                   <Check className="w-5 h-5 text-[#0B6BCB] shrink-0 mt-0.5" />
-                  <span>Reviewed by a person before launch</span>
+                  <span>A person reviews the work before launch</span>
                 </li>
                 <li className="flex items-start gap-3">
                   <Check className="w-5 h-5 text-[#0B6BCB] shrink-0 mt-0.5" />
@@ -118,7 +123,7 @@ export default function HeroGrassSection() {
 
             <Link
               to="/book"
-              className="w-full bg-[#0B6BCB] text-white text-center font-semibold text-base py-3.5 rounded-full hover:bg-[#0957a5] transition-colors shadow-sm block"
+              className="w-full bg-[#0B6BCB] text-white text-center font-semibold text-base py-3.5 rounded-full hover:bg-[#0957a5] transition-colors shadow-sm block min-h-[44px] flex items-center justify-center"
             >
               Book a Launch call
             </Link>
@@ -134,12 +139,12 @@ export default function HeroGrassSection() {
                 For a business that wants to stand out and sell everywhere.
               </p>
 
-              <div className="mb-6 flex items-baseline gap-2">
-                <span className="font-heading font-extrabold text-4xl text-[#0C2233]">
-                  {payMonthly ? '$349' : '$3,499'}
+              <div className="mb-6 flex flex-col">
+                <span className="font-heading font-extrabold text-3xl sm:text-4xl text-[#0C2233]">
+                  {payMonthly ? '$4,188 total' : '$3,499'}
                 </span>
-                <span className="text-sm text-slate-500 font-medium">
-                  {payMonthly ? '/mo for 12 months ($4,188 total)' : 'once'}
+                <span className="text-sm text-slate-500 font-medium mt-1">
+                  {payMonthly ? 'paid as 12 payments of $349' : 'paid once'}
                 </span>
               </div>
 
@@ -150,7 +155,12 @@ export default function HeroGrassSection() {
                 </li>
                 <li className="flex items-start gap-3">
                   <Check className="w-5 h-5 text-[#0B6BCB] shrink-0 mt-0.5" />
-                  <span>Native iPhone and Android apps</span>
+                  <div>
+                    <div>Native iPhone and Android apps</div>
+                    <div className="text-sm text-slate-500 font-normal mt-0.5">
+                      Ready to submit to the app stores. Apple and Google decide when it goes live.
+                    </div>
+                  </div>
                 </li>
                 <li className="flex items-start gap-3">
                   <Check className="w-5 h-5 text-[#0B6BCB] shrink-0 mt-0.5" />
@@ -158,15 +168,15 @@ export default function HeroGrassSection() {
                 </li>
                 <li className="flex items-start gap-3">
                   <Check className="w-5 h-5 text-[#0B6BCB] shrink-0 mt-0.5" />
-                  <span>Ready in 7 days</span>
+                  <span>Website in 7 days, guaranteed</span>
                 </li>
                 <li className="flex items-start gap-3">
                   <Check className="w-5 h-5 text-[#0B6BCB] shrink-0 mt-0.5" />
-                  <span>100% money back if we are late</span>
+                  <span>100% money back if your website is late. On Pro, this covers the website, not the app or video ads.</span>
                 </li>
                 <li className="flex items-start gap-3">
                   <Check className="w-5 h-5 text-[#0B6BCB] shrink-0 mt-0.5" />
-                  <span>Reviewed by a person before launch</span>
+                  <span>A person reviews the work before launch</span>
                 </li>
                 <li className="flex items-start gap-3">
                   <Check className="w-5 h-5 text-[#0B6BCB] shrink-0 mt-0.5" />
@@ -177,19 +187,28 @@ export default function HeroGrassSection() {
 
             <Link
               to="/book30"
-              className="w-full bg-[#1E7F3E] text-white text-center font-semibold text-base py-3.5 rounded-full hover:bg-[#186832] transition-colors shadow-sm block"
+              className="w-full bg-[#1E7F3E] text-white text-center font-semibold text-base py-3.5 rounded-full hover:bg-[#186832] transition-colors shadow-sm block min-h-[44px] flex items-center justify-center"
             >
               Book a Pro call
             </Link>
           </div>
         </div>
 
-        {/* Agreement Pill Banner */}
-        <div className="mt-8 bg-white/95 backdrop-blur-md px-6 py-3 rounded-full border border-slate-200/80 shadow-sm text-xs sm:text-sm text-slate-600 font-medium">
-          You own your website. Hosting and SSL are included for the first year.{' '}
-          <Link to="/agreement" className="text-[#0B6BCB] font-semibold underline hover:text-[#0957a5]">
-            Read the full agreement.
-          </Link>
+        {/* Text Under Both Cards */}
+        <div className="mt-10 bg-white/95 backdrop-blur-md p-6 sm:p-8 rounded-3xl border border-slate-200/80 shadow-sm text-sm text-slate-700 font-medium text-left max-w-4xl flex flex-col gap-3 leading-relaxed">
+          <p>
+            The website is yours. On the 12-month plan, final files and full rights are handed over after your last payment. Hosting and SSL are included for the first year.
+          </p>
+          <p>
+            Not included: your domain, Apple's developer account ($99 a year) and Google's one-time developer fee. You pay those companies directly.
+          </p>
+          <p>
+            If your website isn't ready for your review within 7 days of getting everything we need, you can take back 100% of what you paid. On Pro, this covers the website, not the app or video ads. See the{' '}
+            <Link to="/agreement" className="text-[#0B6BCB] font-semibold underline hover:text-[#0957a5]">
+              agreement
+            </Link>{' '}
+            for details.
+          </p>
         </div>
       </div>
     </section>

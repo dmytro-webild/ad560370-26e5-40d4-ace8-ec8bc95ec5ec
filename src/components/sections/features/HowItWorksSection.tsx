@@ -27,7 +27,7 @@ export default function HowItWorksSection() {
       ref={containerRef}
       id="how-it-works"
       data-section="how-it-works-sky"
-      className="relative h-[220vh] transition-colors duration-300"
+      className="relative h-[220vh] transition-colors duration-300 scroll-mt-28"
       style={{
         background: `linear-gradient(to bottom, 
           ${scrollProgress < 0.5 ? '#5ca2ec' : '#d9776f'} 0%, 
@@ -47,8 +47,8 @@ export default function HowItWorksSection() {
 
         {/* Section Headline (Always fully below floating menu) */}
         <div className="relative z-10 text-center max-w-4xl mx-auto mt-4">
-          <h2 className="font-heading font-extrabold text-3xl sm:text-5xl text-white drop-shadow-md tracking-tight">
-            From first call to launch in 7 days.
+          <h2 className="font-heading font-extrabold text-3xl sm:text-5xl text-white drop-shadow-md tracking-tight scroll-mt-28">
+            Your website, ready for your review in 7 days.
           </h2>
         </div>
 
@@ -63,7 +63,7 @@ export default function HowItWorksSection() {
             {/* Card 1 */}
             <div className="w-[85vw] max-w-md shrink-0 bg-white rounded-3xl p-8 shadow-2xl border border-slate-100 flex flex-col justify-between min-h-[260px]">
               <div>
-                <span className="inline-block bg-[#DFF0FD] text-[#0B6BCB] font-heading font-bold text-xs uppercase px-3 py-1 rounded-full mb-4">
+                <span className="inline-block bg-[#DFF0FD] text-[#0B6BCB] font-heading font-bold text-sm uppercase px-3 py-1 rounded-full mb-4">
                   Day 1
                 </span>
                 <h3 className="font-heading font-extrabold text-2xl text-[#0C2233] mb-3">
@@ -78,7 +78,7 @@ export default function HowItWorksSection() {
             {/* Card 2 */}
             <div className="w-[85vw] max-w-md shrink-0 bg-white rounded-3xl p-8 shadow-2xl border border-slate-100 flex flex-col justify-between min-h-[260px]">
               <div>
-                <span className="inline-block bg-amber-100 text-amber-800 font-heading font-bold text-xs uppercase px-3 py-1 rounded-full mb-4">
+                <span className="inline-block bg-amber-100 text-amber-800 font-heading font-bold text-sm uppercase px-3 py-1 rounded-full mb-4">
                   Days 2 to 5
                 </span>
                 <h3 className="font-heading font-extrabold text-2xl text-[#0C2233] mb-3">
@@ -93,24 +93,24 @@ export default function HowItWorksSection() {
             {/* Card 3 */}
             <div className="w-[85vw] max-w-md shrink-0 bg-white rounded-3xl p-8 shadow-2xl border border-slate-100 flex flex-col justify-between min-h-[260px]">
               <div>
-                <span className="inline-block bg-emerald-100 text-[#1E7F3E] font-heading font-bold text-xs uppercase px-3 py-1 rounded-full mb-4">
+                <span className="inline-block bg-emerald-100 text-[#1E7F3E] font-heading font-bold text-sm uppercase px-3 py-1 rounded-full mb-4">
                   Days 6 and 7
                 </span>
                 <h3 className="font-heading font-extrabold text-2xl text-[#0C2233] mb-3">
-                  Test and launch
+                  Test and review
                 </h3>
                 <p className="text-slate-600 font-medium text-base leading-relaxed">
-                  We test on real phones and computers, you approve, and we launch.
+                  We test on phones and computers, then you review it. It goes live after you approve.
                 </p>
               </div>
             </div>
           </div>
         </div>
 
-        {/* Guarantee Footnote Banner */}
+        {/* Footnote Banner */}
         <div className="relative z-10 w-full max-w-3xl mx-auto text-center mb-4">
-          <div className="bg-white/95 backdrop-blur-md px-6 py-4 rounded-2xl border border-slate-200/80 shadow-md text-xs sm:text-sm text-slate-700 font-medium leading-relaxed">
-            The 7 days start when we have everything we need from you, and pause while we wait for your answers. If we miss it, you can take 100% of your money back.
+          <div className="bg-white/95 backdrop-blur-md px-6 py-4 rounded-2xl border border-slate-200/80 shadow-md text-sm text-slate-700 font-medium leading-relaxed">
+            The 7 days start when we have your payment, signed agreement and content, and pause while we wait on you. App store review and domain changes are not counted.
           </div>
         </div>
       </div>

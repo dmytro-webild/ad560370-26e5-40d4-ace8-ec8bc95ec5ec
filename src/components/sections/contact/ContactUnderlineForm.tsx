@@ -204,7 +204,7 @@ const ContactUnderlineForm = ({
                   <span className="truncate">Twitter / X</span>
                 </a>
                 <a
-                  href="https://www.instagram.com/caseyconsolidatedmediaagency/"
+                  href="https://www.instagram.com/caseycreationsmedia/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-2 rounded-lg border border-border/60 bg-card/40 p-2.5 text-xs text-foreground hover:border-accent hover:bg-card transition-all"

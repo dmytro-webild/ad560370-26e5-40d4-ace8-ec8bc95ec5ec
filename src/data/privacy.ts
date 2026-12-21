@@ -1,5 +1,5 @@
 export const privacyText = `# Privacy policy
-How Casey Consolidated Media Agency, a trade name of CaseyConsolidated LLC ("we," "us"), handles your information. Effective [START DATE].
+How Casey Consolidated Media Agency, a trade name of CaseyConsolidated LLC ("we," "us"), handles your information. Effective December 21, 2026.
 
 ## What we collect
 **What you give us.** When you fill out a form, book a call, email, call, text or hire us, we receive what you choose to share. That is usually your name, business name, email, phone number, website address, project details and any logos, photos, text or account access you send for your project. If you leave feedback, we keep that too.

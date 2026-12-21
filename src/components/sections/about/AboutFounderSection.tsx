@@ -1,7 +1,7 @@
 import { motion, useReducedMotion } from "motion/react";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
-import { MapPin, Globe, Linkedin, Twitter, Instagram, Facebook, Youtube, Mail } from "lucide-react";
+import { MapPin, Globe, Twitter, Instagram, Facebook, Youtube, Mail, Video } from "lucide-react";
 import { useKitMotion } from "@/components/kit/kitMotion";
 import ButtonExpand from "@/components/buttons/ButtonExpand";
 import Media from "@/components/kit/Media";
@@ -21,12 +21,12 @@ type AboutFounderSectionProps = {
 };
 
 const SOCIAL_LINKS = [
-  { name: "Google Maps Profile", icon: MapPin, href: "https://maps.google.com/?q=Casey+Consolidated+Media", badge: "Google Verified" },
-  { name: "LinkedIn Profile", icon: Linkedin, href: "https://linkedin.com", badge: "Professional" },
-  { name: "Twitter / X", icon: Twitter, href: "https://x.com", badge: "Updates" },
-  { name: "Instagram", icon: Instagram, href: "https://instagram.com", badge: "Showcase" },
-  { name: "Facebook Page", icon: Facebook, href: "https://facebook.com", badge: "Community" },
-  { name: "YouTube Channel", icon: Youtube, href: "https://youtube.com", badge: "Video Ads" },
+  { name: "Instagram", icon: Instagram, href: "https://www.instagram.com/caseycreationsmedia/", badge: "Showcase" },
+  { name: "Facebook", icon: Facebook, href: "https://www.facebook.com/CaseyConsolidatedMedia", badge: "Community" },
+  { name: "YouTube", icon: Youtube, href: "https://www.youtube.com/@caseyconsolidatedmedia", badge: "Video Ads" },
+  { name: "TikTok", icon: Video, href: "https://www.tiktok.com/@caseyconsolidatedmedia", badge: "Shorts" },
+  { name: "X", icon: Twitter, href: "https://x.com/CCMediaCreation", badge: "Updates" },
+  { name: "Google Maps", icon: MapPin, href: "https://www.google.com/maps?cid=3380308532185065019", badge: "Google Verified" },
 ];
 
 export default function AboutFounderSection({

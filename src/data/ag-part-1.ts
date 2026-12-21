@@ -1,11 +1,11 @@
 export const agPart1 = `# Website Design and Development Agreement
-Version 3.5, effective [START DATE]. This agreement covers the Launch ($1,999) and Pro ($3,499) packages from Casey Consolidated Media Agency. Please read it before you pay.
+Version 3.5, effective December 21, 2026. This agreement covers the Launch ($1,999) and Pro ($3,499) packages from Casey Consolidated Media Agency. Please read it before you pay.
 
 ## The short version
 - You see a FREE mockup before you pay anything.
-- You pay once, or over 12 months. Launch is $1,999 once, or $2,388 in total paid as 12 payments of $199. Pro is $3,499 once, or $4,188 in total paid as 12 payments of $349.
+- You pay once, or over 12 or 24 months. Launch is $1,999 once, $2,004 in total paid as 12 payments of $167, or $2,016 in total paid as 24 payments of $84. Pro is $3,499 once, $3,504 in total paid as 12 payments of $292, or $3,504 in total paid as 24 payments of $146.
 - Your website is ready for your review within 7 days of getting everything we need from you. If the website is late, you can take back 100% of what you paid for the package. On Pro, this refund covers the website only, not the app or the video ads (Section 4.2). App store review and domain changes are not counted.
-- The website is yours. If you pay over 12 months, you can use it while your payments are current, and the final files and full rights are handed over after the last payment. If a payment is more than 15 days late, we may take the website offline until you catch up.
+- The website is yours. If you pay monthly, you can use it while your payments are current, and the final files and full rights are handed over after the last payment. If a payment is more than 15 days late, we may take the website offline until you catch up.
 - Hosting is included for the first year. Your domain and any app store accounts are in your name and paid by you.
 - Payments are final once made. The exceptions are in Section 6.8. If you bought during or after a phone call with us, you have at least 3 business days to cancel for a full refund (Section 6.9).
 - The optional monthly plans (Enhancements by You and Media Ads) renew every month until you cancel, and you can cancel online at any time.

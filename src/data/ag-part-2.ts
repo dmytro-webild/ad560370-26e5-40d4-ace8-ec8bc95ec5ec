@@ -48,7 +48,9 @@ export const agPart2 = `**4.4 When the clock pauses.** The clock does not run on
 
 **(d) Afterwards.** Once these periods end without a cancellation, Section 6.8 applies to every payment.
 
-**6.10 12-Month Flex.** Instead of paying the full price in one Payment under Section 6.1, Client may choose to pay a Launch or Pro package in twelve (12) monthly payments (a "Payment Plan"). A Custom Build may have a Payment Plan only if Exhibit A says so. The monthly amounts are:
-| Package | One payment | 12-Month Flex: Plan Total | Paid as |
-| Launch | $1,999 | $2,388 | 12 monthly payments of $199 |
-| Pro | $3,499 | $4,188 | 12 monthly payments of $349 |`
+**6.10 12-Month and 24-Month Flex.** Instead of paying the full price in one Payment under Section 6.1, Client may choose to pay a Launch or Pro package in twelve (12) or twenty-four (24) monthly payments (each a "Payment Plan"). A Custom Build may have a Payment Plan only if Exhibit A says so. The monthly amounts are:
+| Package and plan | One payment | Plan Total | Paid as |
+| Launch, 12 months | $1,999 | $2,004 | 12 monthly payments of $167 |
+| Launch, 24 months | $1,999 | $2,016 | 24 monthly payments of $84 |
+| Pro, 12 months | $3,499 | $3,504 | 12 monthly payments of $292 |
+| Pro, 24 months | $3,499 | $3,504 | 24 monthly payments of $146 |`

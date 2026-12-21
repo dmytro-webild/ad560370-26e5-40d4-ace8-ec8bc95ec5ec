@@ -21,7 +21,7 @@ export default function Book30Page() {
           Select an available slot on Google Calendar. No obligation, no credit card required.
         </p>
         <a
-          href="https://calendar.google.com"
+          href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0jIHXg7E5PbTuYBSIx_v-favqgu3ByhTjF3moehSgHAbjG4MtcK1fedvmuMfFBhuaXnI7ARrfs"
           target="_blank"
           rel="noopener noreferrer"
           className="w-full bg-[#1E7F3E] text-white font-semibold text-base py-4 rounded-full text-center hover:bg-[#186832] transition-colors shadow-md block"

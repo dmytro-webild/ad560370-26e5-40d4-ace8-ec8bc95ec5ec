@@ -1,6 +1,57 @@
-import { useRef, useMemo } from 'react'
+import { useRef, useMemo, useState, Component, type ReactNode, type ErrorInfo } from 'react'
 import { Canvas, useFrame } from '@react-three/fiber'
 import * as THREE from 'three'
+
+function checkWebGLSupport(): boolean {
+  if (typeof document === 'undefined') return false
+  try {
+    const canvas = document.createElement('canvas')
+    const gl = canvas.getContext('webgl2') || canvas.getContext('webgl')
+    return !!gl
+  } catch {
+    return false
+  }
+}
+
+function FallbackGradient() {
+  return (
+    <div
+      className="absolute inset-0 size-full"
+      style={{ background: 'linear-gradient(to bottom, #72b5f9 0%, #bce0ff 40%, #2e7d32 100%)' }}
+    />
+  )
+}
+
+interface ErrorBoundaryProps {
+  fallback: ReactNode
+  children: ReactNode
+}
+
+interface ErrorBoundaryState {
+  hasError: boolean
+}
+
+class CanvasErrorBoundary extends Component<ErrorBoundaryProps, ErrorBoundaryState> {
+  constructor(props: ErrorBoundaryProps) {
+    super(props)
+    this.state = { hasError: false }
+  }
+
+  static getDerivedStateFromError(): ErrorBoundaryState {
+    return { hasError: true }
+  }
+
+  componentDidCatch(error: Error, errorInfo: ErrorInfo) {
+    console.warn('GrassHillHero Canvas failed to render:', error, errorInfo)
+  }
+
+  render() {
+    if (this.state.hasError) {
+      return this.props.fallback
+    }
+    return this.props.children
+  }
+}
 
 // Simple deterministic seeded random generator for React purity
 function seededRandom(seed: number) {
@@ -141,18 +192,26 @@ function HillGround() {
 }
 
 export default function GrassHillHero() {
+  const [webglSupported] = useState(() => checkWebGLSupport())
+
   return (
     <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
-      <Canvas
-        camera={{ position: [0, 3, 16], fov: 45 }}
-        gl={{ antialias: true, alpha: true }}
-        style={{ background: 'linear-gradient(to bottom, #72b5f9 0%, #bce0ff 65%, #F5FAFE 100%)' }}
-      >
-        <ambientLight intensity={1.1} />
-        <directionalLight position={[10, 20, 10]} intensity={1.5} color="#fff6e5" />
-        <Grass />
-        <HillGround />
-      </Canvas>
+      {!webglSupported ? (
+        <FallbackGradient />
+      ) : (
+        <CanvasErrorBoundary fallback={<FallbackGradient />}>
+          <Canvas
+            camera={{ position: [0, 3, 16], fov: 45 }}
+            gl={{ antialias: true, alpha: true }}
+            style={{ background: 'linear-gradient(to bottom, #72b5f9 0%, #bce0ff 65%, #F5FAFE 100%)' }}
+          >
+            <ambientLight intensity={1.1} />
+            <directionalLight position={[10, 20, 10]} intensity={1.5} color="#fff6e5" />
+            <Grass />
+            <HillGround />
+          </Canvas>
+        </CanvasErrorBoundary>
+      )}
     </div>
   )
 }

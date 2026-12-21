@@ -20,7 +20,7 @@ export default function ProDemoPage() {
           description="Designed for growth-focused businesses. Features custom motion components, advanced gallery showcases, and priority testing."
           primaryButton={{
             text: "Choose Pro Plan",
-            href: "/#contact"
+            href: "/book"
           }}
           secondaryButton={{
             text: "View Work Samples",

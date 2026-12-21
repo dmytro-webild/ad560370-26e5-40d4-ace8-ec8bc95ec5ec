@@ -65,7 +65,7 @@ export default function Layout() {
             },
             {
               text: "Contact",
-              href: "#contact"
+              href: "/book"
             }
           ]}
           tagline="See your site before you pay. Clean, fast websites, client demos, and video ads for ambitious companies."

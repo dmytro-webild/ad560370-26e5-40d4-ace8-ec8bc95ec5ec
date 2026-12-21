@@ -50,7 +50,7 @@ const PricingScopeColumns = ({
         { label: "Consultation", value: "Call with Zach Included" },
       ],
       demoHref: "/demo/launch",
-      button: { text: "Book Launch Consultation", href: "#contact" },
+      button: { text: "Book Launch Consultation", href: "/book" },
     },
     {
       title: "Pro",
@@ -69,7 +69,7 @@ const PricingScopeColumns = ({
         { label: "Consultation", value: "Strategy Session Included" },
       ],
       demoHref: "/demo/pro",
-      button: { text: "Book Pro Consultation", href: "#contact" },
+      button: { text: "Book Pro Consultation", href: "/book" },
     },
   ],
   ariaLabel,
@@ -89,7 +89,7 @@ const PricingScopeColumns = ({
         {/* Clickable Section Tag Button */}
         <div className="flex items-center gap-[0.875rem]">
           <a
-            href="#contact"
+            href="/book"
             className="group inline-flex items-center gap-2 rounded-full border border-border bg-card px-4 py-1.5 font-mono text-[length:var(--text-label)] uppercase leading-[1.5] text-foreground transition-all hover:border-accent hover:bg-card/80 focus:outline-none focus:ring-2 focus:ring-accent cursor-pointer"
           >
             <span className="size-2 rounded-full bg-accent" />

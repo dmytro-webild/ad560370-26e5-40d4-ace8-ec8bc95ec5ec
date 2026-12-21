@@ -1,7 +1,7 @@
 import { motion, useReducedMotion } from "motion/react";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
-import { MapPin, Globe, Linkedin, Twitter, Instagram, Facebook, Youtube, Mail } from "lucide-react";
+import { MapPin, Globe, Twitter, Instagram, Facebook, Youtube, Mail } from "lucide-react";
 import { useKitMotion } from "@/components/kit/kitMotion";
 import ButtonExpand from "@/components/buttons/ButtonExpand";
 import Media from "@/components/kit/Media";
@@ -21,12 +21,11 @@ type AboutFounderSectionProps = {
 };
 
 const SOCIAL_LINKS = [
-  { name: "Google Maps Profile", icon: MapPin, href: "https://maps.google.com/?q=Casey+Consolidated+Media", badge: "Google Verified" },
-  { name: "LinkedIn Profile", icon: Linkedin, href: "https://linkedin.com", badge: "Professional" },
-  { name: "Twitter / X", icon: Twitter, href: "https://x.com", badge: "Updates" },
-  { name: "Instagram", icon: Instagram, href: "https://instagram.com", badge: "Showcase" },
-  { name: "Facebook Page", icon: Facebook, href: "https://facebook.com", badge: "Community" },
-  { name: "YouTube Channel", icon: Youtube, href: "https://youtube.com", badge: "Video Ads" },
+  { name: "Google Maps Profile", icon: MapPin, href: "https://www.google.com/maps?cid=3380308532185065019", badge: "Google Verified" },
+  { name: "Twitter / X", icon: Twitter, href: "https://x.com/CCMediaCreation", badge: "Updates" },
+  { name: "Instagram", icon: Instagram, href: "https://www.instagram.com/caseyconsolidatedmediaagency/", badge: "Showcase" },
+  { name: "Facebook Page", icon: Facebook, href: "https://www.facebook.com/CaseyConsolidatedMedia", badge: "Community" },
+  { name: "YouTube Channel", icon: Youtube, href: "https://www.youtube.com/@caseyconsolidatedmedia", badge: "Video Ads" },
 ];
 
 export default function AboutFounderSection({
@@ -38,8 +37,8 @@ export default function AboutFounderSection({
     "Plenty of good local businesses are held back by outdated, slow websites and ineffective marketing. At Casey Consolidated Media, founder Zach Casey bridges the gap by delivering custom web platforms, mobile apps, and video ads with transparent 1-time payment packages and a guaranteed 7-day turnaround.",
     "Every line of code and visual asset is 100% human-reviewed, ensuring high performance, responsive mobile compatibility, and seamless client integration. If we don't deliver your completed project on time, you receive a 100% money-back guarantee."
   ],
-  photoSrc = "https://img.b2bpic.net/free-photo/african-american-it-engineer-programming-binary-code-interface-using-css-html-script-encryption-computer-male-freelancer-coding-security-server-with-software-developer-application_482257-49186.jpg",
-  photoAlt = "African american it engineer programming binary code interface, using css html script and encryption on computer. Male f",
+  photoSrc = "https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/uploaded-1797885789825-y7jumm0a.jpg",
+  photoAlt = "Zach Casey, face fully visible",
   ariaLabel,
   className,
 }: AboutFounderSectionProps) {
@@ -57,7 +56,7 @@ export default function AboutFounderSection({
         {/* Section Header Tag */}
         <div className="flex items-center justify-between flex-wrap gap-4">
           <a
-            href="#contact"
+            href="/book"
             className="group inline-flex items-center gap-2 rounded-full border border-border bg-card px-4 py-1.5 font-mono text-[length:var(--text-label)] uppercase leading-[1.5] text-foreground transition-all hover:border-accent hover:bg-card/80 focus:outline-none focus:ring-2 focus:ring-accent cursor-pointer"
           >
             <span className="size-2 rounded-full bg-accent" />
@@ -123,7 +122,7 @@ export default function AboutFounderSection({
               <ButtonExpand
                 variant="primary"
                 text="Book Consultation Call with Zach"
-                href="#contact"
+                href="/book"
               />
               <a
                 href="mailto:zachcasey@caseyconsolidatedmedia.com"
@@ -149,7 +148,7 @@ export default function AboutFounderSection({
             </h3>
           </div>
 
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
             {SOCIAL_LINKS.map((link) => {
               const Icon = link.icon;
               return (

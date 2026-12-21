@@ -1,6 +1,6 @@
 "use client";
 
-import { Children, useCallback, useEffect, useRef, useState } from "react";
+import { Children, useEffect, useRef, useState } from "react";
 import { motion, useMotionValue, useMotionValueEvent, useReducedMotion, useScroll, type MotionValue } from "motion/react";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
@@ -62,12 +62,12 @@ const HorizontalScene = ({ children, header, className = "", trackClassName = ""
   const { scrollYProgress } = useScroll({ target: outerRef, offset: ["start end", "end start"] });
   usePreloadImages(outerRef, "150%");
 
-  const sync = useCallback(() => {
+  const sync = () => {
     const { travel, view } = geo.current;
     const rel = -(outerRef.current?.getBoundingClientRect().top ?? 0);
     x.set(-distance(rel, travel, view));
     done.set(travel > 0 ? clamp(rel / travel, 0, 1) : 0);
-  }, [done, x]);
+  };
 
   useEffect(() => {
     const box = boxRef.current;
@@ -86,7 +86,7 @@ const HorizontalScene = ({ children, header, className = "", trackClassName = ""
     observer.observe(box);
     observer.observe(track);
     return () => observer.disconnect();
-  }, [sync]);
+  }, []);
 
   useMotionValueEvent(scrollYProgress, "change", sync);
 

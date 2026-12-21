@@ -42,7 +42,7 @@ export default function HomePage() {
               demoHref: "/demo/launch",
               button: {
                 text: "Book Launch Consultation",
-                href: "#contact"
+                href: "/book"
               }
             },
             {
@@ -64,7 +64,7 @@ export default function HomePage() {
               demoHref: "/demo/pro",
               button: {
                 text: "Book Pro Consultation",
-                href: "#contact"
+                href: "/book"
               }
             }
           ]}
@@ -142,7 +142,7 @@ export default function HomePage() {
         <MetricsPhotoGrow
           tag="05 / METRICS & GUARANTEE"
           title="From Consultation Call to Launch in 7 Days"
-          imageSrc="photo://custom responsive client web platform running on desktop laptop"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/uploaded-1797886644067-60xcvc5i.jpg"
           imageAlt="Casey Consolidated Media custom responsive web platform build"
           items={[
             {

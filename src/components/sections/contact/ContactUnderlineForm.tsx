@@ -186,7 +186,7 @@ const ContactUnderlineForm = ({
               <span className="font-mono text-xs uppercase text-accent font-semibold">Business Profile & Socials</span>
               <div className="grid grid-cols-2 gap-2">
                 <a
-                  href="https://maps.google.com/?q=Casey+Consolidated+Media"
+                  href="https://www.google.com/maps?cid=3380308532185065019"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-2 rounded-lg border border-border/60 bg-card/40 p-2.5 text-xs text-foreground hover:border-accent hover:bg-card transition-all"
@@ -195,16 +195,7 @@ const ContactUnderlineForm = ({
                   <span className="truncate">Google Maps</span>
                 </a>
                 <a
-                  href="https://linkedin.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-2 rounded-lg border border-border/60 bg-card/40 p-2.5 text-xs text-foreground hover:border-accent hover:bg-card transition-all"
-                >
-                  <span className="text-accent font-mono">💼</span>
-                  <span className="truncate">LinkedIn</span>
-                </a>
-                <a
-                  href="https://x.com"
+                  href="https://x.com/CCMediaCreation"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-2 rounded-lg border border-border/60 bg-card/40 p-2.5 text-xs text-foreground hover:border-accent hover:bg-card transition-all"
@@ -213,13 +204,31 @@ const ContactUnderlineForm = ({
                   <span className="truncate">Twitter / X</span>
                 </a>
                 <a
-                  href="https://instagram.com"
+                  href="https://www.instagram.com/caseyconsolidatedmediaagency/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-2 rounded-lg border border-border/60 bg-card/40 p-2.5 text-xs text-foreground hover:border-accent hover:bg-card transition-all"
                 >
                   <span className="text-accent font-mono">📸</span>
                   <span className="truncate">Instagram</span>
+                </a>
+                <a
+                  href="https://www.facebook.com/CaseyConsolidatedMedia"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-2 rounded-lg border border-border/60 bg-card/40 p-2.5 text-xs text-foreground hover:border-accent hover:bg-card transition-all"
+                >
+                  <span className="text-accent font-mono">📘</span>
+                  <span className="truncate">Facebook</span>
+                </a>
+                <a
+                  href="https://www.youtube.com/@caseyconsolidatedmedia"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-2 rounded-lg border border-border/60 bg-card/40 p-2.5 text-xs text-foreground hover:border-accent hover:bg-card transition-all"
+                >
+                  <span className="text-accent font-mono">▶️</span>
+                  <span className="truncate">YouTube</span>
                 </a>
               </div>
             </div>

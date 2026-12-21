@@ -19,7 +19,7 @@ export default function LaunchDemoPage() {
           description="Built with Webild's high-speed rendering engine. 100% human-reviewed, mobile-optimized, and ready to launch in 7 days."
           primaryButton={{
             text: "Choose Launch Plan",
-            href: "/#contact"
+            href: "/book"
           }}
           secondaryButton={{
             text: "Explore Features",

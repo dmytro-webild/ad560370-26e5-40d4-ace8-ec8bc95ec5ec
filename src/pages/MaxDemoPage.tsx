@@ -21,7 +21,7 @@ export default function MaxDemoPage() {
           description="The complete digital flagship package for market leaders. Includes custom owner dashboard, monthly AI video ads, mobile app suites, and ongoing support."
           primaryButton={{
             text: "Choose Max Plan",
-            href: "/#contact"
+            href: "/book"
           }}
           secondaryButton={{
             text: "Explore Full Suite",

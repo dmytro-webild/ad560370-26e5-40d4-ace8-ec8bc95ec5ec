@@ -23,8 +23,8 @@ type MetricsPhotoGrowProps = {
 const defaults: Metric[] = [
   { value: 7, suffix: "d", label: "Days to launch", href: "#pricing" },
   { value: 24, suffix: "mo", label: "Payment plan terms", href: "#pricing" },
-  { value: 100, suffix: "%", label: "Human reviewed code", href: "/book" },
-  { value: 100, suffix: "%", label: "Money back if not on time", href: "/book" },
+  { value: 100, suffix: "%", label: "Human reviewed code", href: "#contact" },
+  { value: 100, suffix: "%", label: "Money back if not on time", href: "#contact" },
 ];
 
 const clamp01 = (value: number) => Math.min(1, Math.max(0, value));
@@ -47,7 +47,7 @@ const MetricCell = ({ item, index, count, hold, live }: { item: Metric; index: n
   });
   const settled = formatValue(item.value, item);
 
-  const href = item.href || "/book";
+  const href = item.href || "#contact";
 
   return (
     <motion.li
@@ -113,7 +113,7 @@ const MetricsPhotoGrow = ({
         >
           <div className="flex items-center justify-between flex-wrap gap-4">
             <a
-              href="/book"
+              href="#contact"
               className="group inline-flex items-center gap-2 rounded-full border border-border bg-card px-4 py-1.5 font-mono text-[length:var(--text-label)] uppercase leading-[1.5] text-foreground transition-all hover:border-accent hover:bg-card/80 focus:outline-none focus:ring-2 focus:ring-accent cursor-pointer"
             >
               <span className="size-2 rounded-full bg-accent" />
@@ -126,7 +126,7 @@ const MetricsPhotoGrow = ({
               <span className="text-muted-foreground group-hover:text-accent font-sans">→</span>
             </a>
 
-            <ButtonExpand variant="primary" text="Book Discovery Call" href="/book" />
+            <ButtonExpand variant="primary" text="Book Discovery Call" href="#contact" />
           </div>
 
           <h2 aria-label={title} className="flex max-w-[14em] flex-wrap gap-x-[0.25em] text-[length:var(--text-h2)]">

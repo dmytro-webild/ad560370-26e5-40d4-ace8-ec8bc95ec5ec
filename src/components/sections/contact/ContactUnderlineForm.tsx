@@ -28,7 +28,7 @@ const ContactUnderlineForm = ({
   fields = [
     { name: "name", label: "Your Name", placeholder: "Zach Casey", required: true },
     { name: "email", label: "Your Email", type: "email", placeholder: "zachcasey@caseyconsolidatedmedia.com", required: true },
-    { name: "phone", label: "Phone Number", type: "tel", placeholder: "+17207727517" },
+    { name: "phone", label: "Phone Number", type: "tel", placeholder: "720-772-7517" },
     { name: "message", label: "Project Details & Goals", type: "textarea", placeholder: "Tell us about your business goals or preferred consultation time.", required: true },
   ],
   servicesLabel = "Select Service",
@@ -173,7 +173,7 @@ const ContactUnderlineForm = ({
             </a>
 
             <a
-              href="tel:+17207727517"
+              href="tel:7207727517"
               className="group flex flex-col gap-1 rounded-xl border border-border bg-card/60 p-4 transition-all hover:border-accent hover:bg-card focus:outline-none focus:ring-2 focus:ring-accent cursor-pointer"
             >
               <span className="font-mono text-xs uppercase text-muted-foreground">Phone</span>
@@ -186,7 +186,7 @@ const ContactUnderlineForm = ({
               <span className="font-mono text-xs uppercase text-accent font-semibold">Business Profile & Socials</span>
               <div className="grid grid-cols-2 gap-2">
                 <a
-                  href="https://www.google.com/maps?cid=3380308532185065019"
+                  href="https://maps.google.com/?q=Casey+Consolidated+Media"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-2 rounded-lg border border-border/60 bg-card/40 p-2.5 text-xs text-foreground hover:border-accent hover:bg-card transition-all"
@@ -195,7 +195,16 @@ const ContactUnderlineForm = ({
                   <span className="truncate">Google Maps</span>
                 </a>
                 <a
-                  href="https://x.com/CCMediaCreation"
+                  href="https://linkedin.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-2 rounded-lg border border-border/60 bg-card/40 p-2.5 text-xs text-foreground hover:border-accent hover:bg-card transition-all"
+                >
+                  <span className="text-accent font-mono">💼</span>
+                  <span className="truncate">LinkedIn</span>
+                </a>
+                <a
+                  href="https://x.com"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-2 rounded-lg border border-border/60 bg-card/40 p-2.5 text-xs text-foreground hover:border-accent hover:bg-card transition-all"
@@ -204,31 +213,13 @@ const ContactUnderlineForm = ({
                   <span className="truncate">Twitter / X</span>
                 </a>
                 <a
-                  href="https://www.instagram.com/caseyconsolidatedmediaagency/"
+                  href="https://instagram.com"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-2 rounded-lg border border-border/60 bg-card/40 p-2.5 text-xs text-foreground hover:border-accent hover:bg-card transition-all"
                 >
                   <span className="text-accent font-mono">📸</span>
                   <span className="truncate">Instagram</span>
-                </a>
-                <a
-                  href="https://www.facebook.com/CaseyConsolidatedMedia"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-2 rounded-lg border border-border/60 bg-card/40 p-2.5 text-xs text-foreground hover:border-accent hover:bg-card transition-all"
-                >
-                  <span className="text-accent font-mono">📘</span>
-                  <span className="truncate">Facebook</span>
-                </a>
-                <a
-                  href="https://www.youtube.com/@caseyconsolidatedmedia"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-2 rounded-lg border border-border/60 bg-card/40 p-2.5 text-xs text-foreground hover:border-accent hover:bg-card transition-all"
-                >
-                  <span className="text-accent font-mono">▶️</span>
-                  <span className="truncate">YouTube</span>
                 </a>
               </div>
             </div>

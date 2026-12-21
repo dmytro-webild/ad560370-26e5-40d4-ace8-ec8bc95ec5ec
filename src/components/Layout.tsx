@@ -1,6 +1,137 @@
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import { Outlet, Link, useLocation } from 'react-router-dom'
 import { Phone, Menu, X } from 'lucide-react'
+
+// Page metadata definition helper
+const pageMetaMap: Record<string, { title: string; description: string; path: string }> = {
+  '/': {
+    title: 'Websites, Apps and Video Ads | Casey Consolidated Media',
+    description: 'Custom websites, mobile apps and video ads for growing businesses. Launch $1,999, Pro $3,499. See a free mockup of your website before you pay.',
+    path: '/',
+  },
+  '/start': {
+    title: 'Get Free Mockup | Casey Consolidated Media',
+    description: 'Get a free custom mockup of your website before you pay. Custom websites, mobile apps and video ads for growing businesses.',
+    path: '/start',
+  },
+  '/feedback': {
+    title: 'Project Feedback | Casey Consolidated Media',
+    description: 'Send your thoughts or revision details directly to Zach.',
+    path: '/feedback',
+  },
+  '/agreement': {
+    title: 'Agreement | Casey Consolidated Media',
+    description: 'Master Services Agreement for Casey Consolidated Media.',
+    path: '/agreement',
+  },
+  '/privacy': {
+    title: 'Privacy Policy | Casey Consolidated Media',
+    description: 'Privacy Policy for Casey Consolidated Media.',
+    path: '/privacy',
+  },
+  '/book': {
+    title: 'Book 15-Min Call | Casey Consolidated Media',
+    description: 'Book a free 15-minute consultation call with Zach Casey.',
+    path: '/book',
+  },
+  '/book30': {
+    title: 'Book 30-Min Call | Casey Consolidated Media',
+    description: 'Book a 30-minute strategy session with Zach Casey.',
+    path: '/book30',
+  },
+}
+
+function PageHeadManager() {
+  const location = useLocation()
+
+  useEffect(() => {
+    const meta = pageMetaMap[location.pathname] || {
+      title: 'Websites, Apps and Video Ads | Casey Consolidated Media',
+      description: 'Custom websites, mobile apps and video ads for growing businesses.',
+      path: location.pathname,
+    }
+
+    const canonicalUrl = `https://caseyconsolidatedmedia.com${meta.path === '/' ? '' : meta.path}`
+
+    // Update document title
+    document.title = meta.title
+
+    // Update meta description
+    let descMeta = document.querySelector('meta[name="description"]')
+    if (!descMeta) {
+      descMeta = document.createElement('meta')
+      descMeta.setAttribute('name', 'description')
+      document.head.appendChild(descMeta)
+    }
+    descMeta.setAttribute('content', meta.description)
+
+    // Update canonical link
+    let canonicalLink = document.querySelector('link[rel="canonical"]') as HTMLLinkElement | null
+    if (!canonicalLink) {
+      canonicalLink = document.createElement('link')
+      canonicalLink.setAttribute('rel', 'canonical')
+      document.head.appendChild(canonicalLink)
+    }
+    canonicalLink.setAttribute('href', canonicalUrl)
+
+    // Update Open Graph tags
+    const updateMetaTag = (property: string, content: string) => {
+      let el = document.querySelector(`meta[property="${property}"]`) || document.querySelector(`meta[name="${property}"]`)
+      if (!el) {
+        el = document.createElement('meta')
+        if (property.startsWith('og:')) {
+          el.setAttribute('property', property)
+        } else {
+          el.setAttribute('name', property)
+        }
+        document.head.appendChild(el)
+      }
+      el.setAttribute('content', content)
+    }
+
+    updateMetaTag('og:title', meta.title)
+    updateMetaTag('og:description', meta.description)
+    updateMetaTag('og:url', canonicalUrl)
+    updateMetaTag('twitter:title', meta.title)
+    updateMetaTag('twitter:description', meta.description)
+
+    // Manage ProfessionalService JSON-LD block (on homepage only)
+    let jsonLdScript = document.getElementById('professional-service-jsonld') as HTMLScriptElement | null
+    if (location.pathname === '/') {
+      if (!jsonLdScript) {
+        jsonLdScript = document.createElement('script')
+        jsonLdScript.id = 'professional-service-jsonld'
+        jsonLdScript.type = 'application/ld+json'
+        document.head.appendChild(jsonLdScript)
+      }
+      const schemaData = {
+        '@context': 'https://schema.org',
+        '@type': 'ProfessionalService',
+        'name': 'Casey Consolidated Media',
+        'url': 'https://caseyconsolidatedmedia.com',
+        'telephone': '+1-720-772-7517',
+        'address': {
+          '@type': 'PostalAddress',
+          'addressLocality': 'Denver',
+          'addressRegion': 'CO',
+          'addressCountry': 'US',
+        },
+        'sameAs': [
+          'https://www.instagram.com/caseycreationsmedia/',
+          'https://facebook.com',
+          'https://youtube.com',
+          'https://tiktok.com',
+          'https://x.com',
+        ],
+      }
+      jsonLdScript.textContent = JSON.stringify(schemaData)
+    } else if (jsonLdScript) {
+      jsonLdScript.remove()
+    }
+  }, [location.pathname])
+
+  return null
+}
 
 export default function Layout() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
@@ -19,6 +150,8 @@ export default function Layout() {
 
   return (
     <div className="min-h-screen flex flex-col bg-[#F5FAFE] text-[#0C2233] relative font-sans">
+      <PageHeadManager />
+
       {/* Floating White Pill Navbar */}
       <header className="fixed top-4 left-0 right-0 z-50 px-4 flex justify-center pointer-events-none">
         <div className="bg-white/95 backdrop-blur-md border border-slate-200/80 shadow-lg shadow-slate-200/40 rounded-full px-4 py-2.5 flex items-center justify-between w-full max-w-5xl pointer-events-auto transition-all">
@@ -40,7 +173,7 @@ export default function Layout() {
               <a
                 key={link.label}
                 href={link.href}
-                className="hover:text-[#0B6BCB] transition-colors"
+                className="hover:text-[#0B6BCB] transition-colors py-2 min-h-[44px] flex items-center"
               >
                 {link.label}
               </a>
@@ -51,7 +184,7 @@ export default function Layout() {
           <div className="hidden lg:flex items-center pr-1">
             <Link
               to="/book"
-              className="bg-[#0B6BCB] text-white font-medium text-sm px-5 py-2 rounded-full hover:bg-[#0957a5] transition-colors shadow-sm"
+              className="bg-[#0B6BCB] text-white font-medium text-sm px-5 py-2 rounded-full hover:bg-[#0957a5] transition-colors shadow-sm min-h-[44px] flex items-center justify-center"
             >
               Book a free call
             </Link>
@@ -60,7 +193,7 @@ export default function Layout() {
           {/* Mobile Hamburger Toggle */}
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="lg:hidden p-2 rounded-full hover:bg-slate-100 text-[#0C2233] transition-colors"
+            className="lg:hidden p-2 rounded-full hover:bg-slate-100 text-[#0C2233] transition-colors min-h-[44px] min-w-[44px] flex items-center justify-center"
             aria-label="Toggle menu"
           >
             {mobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
@@ -77,7 +210,7 @@ export default function Layout() {
                 key={link.label}
                 href={link.href}
                 onClick={() => setMobileMenuOpen(false)}
-                className="py-2 border-b border-slate-100 hover:text-[#0B6BCB]"
+                className="py-3 border-b border-slate-100 hover:text-[#0B6BCB] min-h-[44px] flex items-center"
               >
                 {link.label}
               </a>
@@ -87,13 +220,13 @@ export default function Layout() {
             <Link
               to="/book"
               onClick={() => setMobileMenuOpen(false)}
-              className="w-full bg-[#0B6BCB] text-white text-center font-semibold py-3 rounded-full shadow-md text-base"
+              className="w-full bg-[#0B6BCB] text-white text-center font-semibold py-3 rounded-full shadow-md text-base min-h-[44px] flex items-center justify-center"
             >
               Book a free call
             </Link>
             <a
               href="tel:720-772-7517"
-              className="w-full bg-slate-100 text-[#0C2233] text-center font-medium py-3 rounded-full text-base flex items-center justify-center gap-2"
+              className="w-full bg-slate-100 text-[#0C2233] text-center font-medium py-3 rounded-full text-base flex items-center justify-center gap-2 min-h-[44px]"
             >
               <Phone className="w-4 h-4 text-[#0B6BCB]" />
               Call (720) 772-7517
@@ -124,7 +257,7 @@ export default function Layout() {
                 </span>
               </Link>
               <p className="text-sm text-slate-600 max-w-sm leading-relaxed">
-                Custom websites, mobile apps, and video ads built for growing businesses in 7 days.
+                Websites, mobile apps and video ads for growing businesses.
               </p>
             </div>
 
@@ -208,16 +341,6 @@ export default function Layout() {
                   </a>
                 </li>
                 <li>
-                  <Link to="/book" className="inline-flex items-center min-h-[44px] text-sm text-slate-600 hover:text-[#0B6BCB] transition-colors">
-                    Book 15-min Call
-                  </Link>
-                </li>
-                <li>
-                  <Link to="/book30" className="inline-flex items-center min-h-[44px] text-sm text-slate-600 hover:text-[#0B6BCB] transition-colors">
-                    Book 30-min Call
-                  </Link>
-                </li>
-                <li>
                   <Link to="/agreement" className="inline-flex items-center min-h-[44px] text-sm text-slate-600 hover:text-[#0B6BCB] transition-colors font-medium text-[#0B6BCB]">
                     Agreement
                   </Link>
@@ -227,17 +350,27 @@ export default function Layout() {
                     Privacy Policy
                   </Link>
                 </li>
+                <li>
+                  <a
+                    href="https://billing.stripe.com/p/login/5kQ00l9aucQ63ua2dB97G00"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center min-h-[44px] text-sm text-slate-600 hover:text-[#0B6BCB] transition-colors font-medium text-[#0B6BCB]"
+                  >
+                    Manage or cancel a monthly plan
+                  </a>
+                </li>
               </ul>
             </div>
           </div>
 
           {/* Footer Bottom Info Line (No copyright line per instructions) */}
-          <div className="pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-xs md:text-sm text-slate-500 text-center md:text-left">
+          <div className="pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-slate-600 text-center md:text-left">
             <div>
-              Denver, Colorado. Serving businesses across the United States. Call (720) 772-7517 | Text (720) 503-2408 | zachcasey@caseyconsolidatedmedia.com
+              Casey Consolidated Media Agency.
             </div>
-            <div className="flex items-center gap-4 text-slate-600 font-medium">
-              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="hover:text-[#0B6BCB] min-h-[44px] inline-flex items-center">Instagram</a>
+            <div className="flex flex-wrap items-center justify-center gap-4 text-sm text-slate-600 font-medium">
+              <a href="https://www.instagram.com/caseycreationsmedia/" target="_blank" rel="noopener noreferrer" className="hover:text-[#0B6BCB] min-h-[44px] inline-flex items-center">Instagram</a>
               <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="hover:text-[#0B6BCB] min-h-[44px] inline-flex items-center">Facebook</a>
               <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" className="hover:text-[#0B6BCB] min-h-[44px] inline-flex items-center">YouTube</a>
               <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" className="hover:text-[#0B6BCB] min-h-[44px] inline-flex items-center">TikTok</a>
@@ -247,7 +380,7 @@ export default function Layout() {
         </div>
       </footer>
 
-      {/* Mobile Fixed Bottom Action Bar (Picture D) */}
+      {/* Mobile Fixed Bottom Action Bar */}
       <div className="lg:hidden fixed bottom-3 left-4 right-4 z-40 flex items-center justify-between gap-3 bg-white/95 backdrop-blur-md p-2 rounded-full shadow-xl border border-slate-200">
         <a
           href="tel:720-772-7517"

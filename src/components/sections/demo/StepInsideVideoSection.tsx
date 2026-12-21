@@ -28,16 +28,16 @@ export default function StepInsideVideoSection() {
       ref={containerRef}
       id="step-inside"
       data-section="step-inside-video"
-      className="relative h-[160vh] md:h-[250vh] bg-[#0C2233]"
+      className="relative h-[160vh] md:h-[250vh] bg-[#0C2233] scroll-mt-28"
     >
       <div className="sticky top-0 h-screen w-full overflow-hidden flex flex-col justify-between items-center py-8">
         {/* Headline pinned at top of sticky container */}
-        <h2 className="relative z-10 font-heading font-extrabold text-2xl sm:text-4xl text-white text-center tracking-tight px-4 bg-[#0C2233]/40 backdrop-blur-md py-2 px-6 rounded-full border border-white/10 mt-16">
+        <h2 className="relative z-10 font-heading font-extrabold text-2xl sm:text-4xl text-white text-center tracking-tight px-6 py-2.5 rounded-full bg-[#0C2233]/60 backdrop-blur-md border border-white/10 mt-16 scroll-mt-28">
           Step inside your new website
         </h2>
 
-        {/* Video container */}
-        <div className="absolute inset-0 w-full h-full flex items-center justify-center p-2 md:p-6">
+        {/* Video container: desktop fills full width (object-cover max-w-none), mobile whole laptop stays visible (object-contain) */}
+        <div className="absolute inset-0 w-full h-full flex items-center justify-center p-0 md:p-0">
           <video
             ref={videoRef}
             src="https://storage.googleapis.com/webild/users/user_3NkGq2Xr63YrKNj3R7eQd9Hbo1E/uploaded-1797885789822-7327fb2c.mp4"
@@ -46,7 +46,7 @@ export default function StepInsideVideoSection() {
             autoPlay
             loop
             preload="auto"
-            className="w-full h-full object-contain md:object-cover max-w-7xl rounded-2xl md:rounded-3xl shadow-2xl"
+            className="w-full h-auto max-h-[85vh] object-contain md:w-full md:h-full md:max-h-none md:object-cover md:max-w-none shadow-2xl"
           />
         </div>
       </div>

@@ -30,16 +30,16 @@ export default function BeforeAfterSection() {
   )
 
   return (
-    <section id="before-after" data-section="before-after-slider" className="py-24 px-4 md:px-8 bg-white">
+    <section id="before-after" data-section="before-after-slider" className="py-24 px-4 md:px-8 bg-white scroll-mt-28">
       <div className="max-w-5xl mx-auto flex flex-col items-center text-center">
         {/* Section Heading */}
-        <h2 className="font-heading font-extrabold text-4xl sm:text-5xl text-[#0C2233] tracking-tight mb-4">
+        <h2 className="font-heading font-extrabold text-4xl sm:text-5xl text-[#0C2233] tracking-tight mb-4 scroll-mt-28">
           Same shop. New website.
         </h2>
 
         {/* Subtitle */}
         <p className="text-base sm:text-lg text-slate-600 font-medium mb-10">
-          Sample project made by us to show the difference.
+          Sample design. Not a real client.
         </p>
 
         {/* Drag Slider Container */}
@@ -60,7 +60,7 @@ export default function BeforeAfterSection() {
             alt="New website redesign (After)"
             className="absolute inset-0 w-full h-full object-cover"
           />
-          <div className="absolute bottom-6 right-6 z-10 bg-[#0C2233]/80 backdrop-blur-md text-white font-heading font-bold text-xs uppercase tracking-wider px-4 py-1.5 rounded-full shadow">
+          <div className="absolute bottom-6 right-6 z-10 bg-[#0C2233]/80 backdrop-blur-md text-white font-heading font-bold text-sm uppercase tracking-wider px-4 py-1.5 rounded-full shadow">
             AFTER
           </div>
 
@@ -74,7 +74,7 @@ export default function BeforeAfterSection() {
               alt="Old shop website (Before)"
               className="w-full h-full object-cover"
             />
-            <div className="absolute bottom-6 left-6 z-10 bg-[#0C2233]/80 backdrop-blur-md text-white font-heading font-bold text-xs uppercase tracking-wider px-4 py-1.5 rounded-full shadow">
+            <div className="absolute bottom-6 left-6 z-10 bg-[#0C2233]/80 backdrop-blur-md text-white font-heading font-bold text-sm uppercase tracking-wider px-4 py-1.5 rounded-full shadow">
               BEFORE
             </div>
           </div>
@@ -85,7 +85,7 @@ export default function BeforeAfterSection() {
             className="absolute top-0 bottom-0 z-30 transform -translate-x-1/2 flex items-center justify-center pointer-events-none"
           >
             <div className="w-0.5 h-full bg-white shadow" />
-            <div className="absolute w-10 h-10 rounded-full bg-white text-[#0C2233] shadow-xl border border-slate-200 flex items-center justify-center gap-1 font-bold text-xs">
+            <div className="absolute w-10 h-10 rounded-full bg-white text-[#0C2233] shadow-xl border border-slate-200 flex items-center justify-center gap-1 font-bold text-sm">
               ‹ ›
             </div>
           </div>

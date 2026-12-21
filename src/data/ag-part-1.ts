@@ -39,9 +39,13 @@ This summary is for convenience. The full terms below control.
 | Every package | FREE mockup before Client pays, review by a person before launch, 7-day guarantee (Section 4), hosting and SSL for the first year (Section 8.1) | The same |
 
 **2.6 Video ads included in a package.** These ads are part of the package price. They are not a subscription, nothing renews, and they end when the number in the table has been delivered.
+
 **(a) What each ad is.** Each ad is up to 45 seconds, in vertical (9:16) and square (1:1) sizes, with captions and original or licensed music, and includes two (2) rounds of changes.
+
 **(b) When they arrive.** The Launch ad and the first 12 Pro ads are due by the Guarantee Deadline in Section 4.2. Provider delivers the second and third sets of 12 Pro ads within thirty (30) and sixty (60) days after the first set, not counting time spent waiting on Client.
+
 **(c) If a set is late.** If Provider does not deliver a set on time for reasons within its control, Client may choose to receive the missing ads within the next thirty (30) days or to have the value of the missing ads refunded. For this Section, each missing Pro ad is valued at $20.83, which is the $250 monthly price of 12 ads in the Media Ads Pro plan divided by 12. Section 4.7 covers the Launch ad instead. This Section covers every Pro set, including the first.
+
 **(d) Other terms.** Sections D.6 through D.11 of Exhibit D apply. For these ads, Section D.9 is read as if "paid for the billing month in which an Ad was delivered" said "made every package payment then due".
 
 ## 3. Client Responsibilities
